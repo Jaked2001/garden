@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/03-afflussi-idro/","dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[3. Afflussi - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/3.%20Afflussi%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/03-afflussi-idro/","dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[3. Afflussi - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/03 - Afflussi - Idro\|03 - Afflussi - Idro]]
@@ -12,10 +12,10 @@ Occorre pertanto effettuare un [[Università/Triennale/3° Anno/2° Semestre/Idr
 
 ## Ragguaglio spaziale delle piogge
 
-```ad-Definizione
+```ad-definizione
 title: Ragguaglio spaziale delle piogge
 
-Il **ragguaglio spaziale delle piogge** è la valutazione dell’[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Altezza di pioggia\|altezza di pioggia]] media su un area a partire da quella nota in un punto
+Il **ragguaglio spaziale delle piogge** è la valutazione dell’[[02 - Piogge Intense - Idro#Altezza di pioggia|altezza di pioggia]] media su un area a partire da quella nota in un punto
 
 ```
 
@@ -23,21 +23,21 @@ Permette di definire un coefficiente, detto [[Università/Triennale/3° Anno/2°
 
 ### Fattore di ragguaglio
 
-```ad-Definizione
+```ad-definizione
 title: Fattore di ragguaglio ($R$ oppure $C_{R}$)
 
-Il **Fattore - o coefficiente - di ragguaglio** è l'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Altezza di pioggia\|altezza di pioggia]] media sull'area fratto quella misurata sul punto.
-$
+Il **Fattore - o coefficiente - di ragguaglio** è l'[[02 - Piogge Intense - Idro#Altezza di pioggia|altezza di pioggia]] media sull'area fratto quella misurata sul punto.
+$$
 R = \frac{h_{\delta, A}}{h_{\delta}}
-$
+$$
 dove:
-- $h_{\delta, A}:$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Altezza di pioggia\|altezza di pioggia]] media sull'area
-- $h_{\delta}:$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Altezza di pioggia\|altezza di pioggia]] misurata in un punto 
+- $h_{\delta, A}:$ [[02 - Piogge Intense - Idro#Altezza di pioggia|altezza di pioggia]] media sull'area
+- $h_{\delta}:$ [[02 - Piogge Intense - Idro#Altezza di pioggia|altezza di pioggia]] misurata in un punto 
 
 Possiamo anche scrivere:
-$
+$$
 h_{\delta, A} = R \cdot h_{\delta}
-$
+$$
 
 ```
 
@@ -68,14 +68,14 @@ Quando ho a disposizione, in un'area di interesse, più misure, posso usare tre 
 
 Il Metodo della media è un metodo di [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/03 - Afflussi - Idro#Ragguaglio spaziale delle piogge\|#Ragguaglio spaziale delle piogge]]
 
-```ad-Teo
+```ad-teo
 title: Metodo della Media
 
-Si assume come [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Altezza di pioggia\|altezza di pioggia]] la media ($h_{A}$, la media delle altezze misurate ai pluviometri disponibili ($h_{i}$.
+Si assume come [[02 - Piogge Intense - Idro#Altezza di pioggia|altezza di pioggia]] la media ($h_{A}$, la media delle altezze misurate ai pluviometri disponibili ($h_{i}$.
 
-$
+$$
 h_{A} = \frac{1}{N} \sum\limits_{i=1}^{N}h_{i}
-$
+$$
 
 ```
 
@@ -107,7 +107,7 @@ Si assume come [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/0
 
 ### Metodo delle isoiete
 
-```ad-Definizione
+```ad-definizione
 title: Isoiete
 
 Le **isoiete** sono le linee a uguale pioggia

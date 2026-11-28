@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/19-motore-asincrono-trifase-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Motore Asincrono Trifase","MAT"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":["[19 - Il Motore Asincrono Trifase - ET.pdf](/img/user/19%20-%20Il%20Motore%20Asincrono%20Trifase%20-%20ET.pdf)","[19b - Il Motore Asincrono Trifase 2 - ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Appunti/allegati/19b%20-%20Il%20Motore%20Asincrono%20Trifase%202%20-%20ET.pdf)"],"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/19-motore-asincrono-trifase-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Motore Asincrono Trifase","MAT"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[19 - Il Motore Asincrono Trifase - ET.pdf]]","[[19b - Il Motore Asincrono Trifase 2 - ET.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/19 - Motore Asincrono Trifase - ET\|19 - Motore Asincrono Trifase - ET]]

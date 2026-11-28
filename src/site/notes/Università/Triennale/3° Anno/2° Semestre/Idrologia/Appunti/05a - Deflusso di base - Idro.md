@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/05a-deflusso-di-base-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["5a - Deflusso di base - Idro","5a - Deflusso di base"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[5a. Deflusso di base - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/5a.%20Deflusso%20di%20base%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]","[[05 - Deflussi - Idro]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/05a-deflusso-di-base-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["5a - Deflusso di base - Idro","5a - Deflusso di base"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[5a. Deflusso di base - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]","[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/05 - Deflussi - Idro]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/05a - Deflusso di base - Idro\|05a - Deflusso di base - Idro]]
 
-```ad-Definizione
+```ad-definizione
 title: Deflusso di base
 
 Il **deflusso di base** è il deflusso dovuto ai contributi sotterranei delle sorgenti, quello cioè presente sempre, anche nei periodi non influenzati dalle piogge.
@@ -41,7 +41,7 @@ Occorre pertanto la ricostruzione storica dei prelievi.
 
 ## Curve di durata
 
-```ad-Definizione
+```ad-definizione
 title: Curva di durata
 
 Una **curva di durata** è realizzata a partire dal grafico delle portate nel tempo. Di ogni valore di portata si riporta quante volte è stato superato o uguagliato in un anno e la serie così ottenuta è ordinata in ordine decrescente. 

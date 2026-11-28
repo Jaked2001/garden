@@ -1,22 +1,22 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/15-reti-trifasi-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Rete trifase","15 - Reti trifasi","Reti trifasi"],"Materia":"ET","Tipo":"T","Stato":"🟠 Studiare","Slide":null,"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/15-reti-trifasi-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Rete trifase","15 - Reti trifasi","Reti trifasi"],"Materia":"ET","Tipo":"T","Stato":"🟠 Studiare","Slide":null,"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/15 - Reti trifasi - ET\|15 - Reti trifasi - ET]]
 
 # Sistema trifase simmetrico
 
-```ad-Definizione
+```ad-definizione
 title: Sistema trifase simmetrico 
 
 Si definisce **sistema trifase simmetrico** un insieme di 3 grandezze [[13 - Funzioni sinusoidali e fasori - ET#Funzioni sinusoidali isofrequenziali|sinusoidali isofrequenziali]] di uguale ampiezza, sfasate reciprocamente di $\frac{2\pi}{3}$ ($120°$).
-$
+$$
 \begin{cases}
 e_{1}(t) &= \sqrt{2} E\sin(\omega t) \\
 e_{2}(t) &= \sqrt{2} E\sin\left( \omega t \mp \frac{2\pi}{3} \right) \\
 e_{3}(t) &= \sqrt{2} E\sin\left( \omega t \mp \frac{4\pi}{3} \right) \\
 \end{cases}
-$
+$$
 
 ```
 
@@ -24,19 +24,19 @@ $
 Si può dimostrare che:
 
 
-```ad-Teo
+```ad-teo
 title: Teorema
 
-$
+$$
 \sum\limits e_{i}() = 0
-$
+$$
 che riscritta in termini [[13 - Funzioni sinusoidali e fasori - ET#Fasore|fasoriali]]:
-$
+$$
 \begin{align}
 \sum\limits \overline{E} &= 0 \\
 \overline{E}_{1}+ \overline{E}_{2}+ \overline{E}_{3}&= 0
 \end{align}
-$
+$$
 
 ```
 
@@ -124,12 +124,12 @@ Q_{c} = 3 Q_{cY} = -3\omega C_{Y}E^{2} = P(\tan(\varphi) - \tan(\varphi'))
 $$
 Questa formula può essere invertita per ricavare la capacità del singolo condensatore del banco:
 
-```ad-Teo
+```ad-teo
 title:
 
-$
+$$
 C_{Y} = P \frac{\tan(\varphi) - \tan(\varphi')}{3\omega E^{2}}
-$
+$$
 
 ```
 

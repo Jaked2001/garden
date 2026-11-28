@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/02-piogge-intense-idro/","dg-note-properties":{"aliases":["2 - Piogge Intense - Idro","2 - Piogge Intense"],"Materia":"Idro","Tipo":"T","Stato":"🪶🟡 Scrivere","Slide":["[2. Piogge Intense - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/2.%20Piogge%20Intense%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/02-piogge-intense-idro/","dg-note-properties":{"aliases":["2 - Piogge Intense - Idro","2 - Piogge Intense"],"Materia":"Idro","Tipo":"T","Stato":"🪶🟡 Scrivere","Slide":["[[2. Piogge Intense - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro\|02 - Piogge Intense - Idro]]
@@ -22,7 +22,7 @@ Le osservazioni di ogni stazione di misura vengono raccolte in una tabella in cu
 ![Schermata 2024-03-23 alle 19.06.18.png](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/allegati/Schermata%202024-03-23%20alle%2019.06.18.png)
 
 
-```ad-Definizione
+```ad-definizione
 title: Pluviometro
 
 Il **pluviometro** è un recipiente di dimensione assegnata che raccoglie l'acqua in un tempo determinato. L'apertura è solitamente un decimo di $\rm m^{2}$.
@@ -43,13 +43,13 @@ Esistono diversi tipi di pluviometri:
 #### Misure del pluviometro
 ##### Altezza di pioggia
 
-```ad-Definizione
+```ad-definizione
 title: Altezza di pioggia
 
 L'**altezza di pioggia** è data dal rapporto
-$
+$$
 h_{t} = \frac{W_{t}}{A}
-$
+$$
 dove:
 - $W:$ Volume d'acqua precipitato su A
 - $A:$ area della bocca dello strumento
@@ -62,12 +62,12 @@ Misurare l'altezza di pioggia consll'interno di un contenitore attraverso una se
 
 Rapportando l'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Altezza di pioggia\|#Altezza di pioggia]] al tempo $t$ in cui questa è stata misurata, possiamo ottenere l'intensità di pioggia:
 
-```ad-Definizione
+```ad-definizione
 title: Intensità di pioggia
 
-$
+$$
 i_{t} = \frac{h_{t}}{t} \quad \rm \left[ \frac{mm}{h} \right]
-$
+$$
 
 ```
 

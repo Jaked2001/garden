@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/09-trasformazione-afflussi-deflussi-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["9 - Trasformazione flussi deflussi","Trasformazione flussi-deflussi"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[9. Trasformazione Flussi-Deflussi - slide - Idro.pdf](/img/user/9.%20Trasformazione%20Flussi-Deflussi%20-%20slide%20-%20Idro.pdf)","[9. Trasformazione Flussi-Deflussi - slide-app - Idro.pdf](/img/user/9.%20Trasformazione%20Flussi-Deflussi%20-%20slide-app%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/10 - IUH - Idro\|IUH]]","[[11 - GIUH - Idro|GIUH]]"],"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/09-trasformazione-afflussi-deflussi-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["9 - Trasformazione flussi deflussi","Trasformazione flussi-deflussi"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[9. Trasformazione Flussi-Deflussi - slide - Idro.pdf]]","[[9. Trasformazione Flussi-Deflussi - slide-app - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/10 - IUH - Idro|IUH]]","[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/11 - GIUH - Idro|GIUH]]"],"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -31,22 +31,22 @@ La differenza tra tutto quello che entra e tutto quello che esce fornisce la var
 
 ### Modelli lineari e stazionari
 
-```ad-Definizione
+```ad-definizione
 title: Modello lineare
 
 I modelli che sfruttiamo sono, in particolare, **modelli lineari**.
 
 Sia 
-$p = K_{1}p' +K_{2}p''$
+$$p = K_{1}p' +K_{2}p''$$
 l’ingresso al sistema costituito dalla combinazione lineare degli ingressi $p'$  e $p''$, gli corrisponde un’uscita
-$q = K_{1}q' +K_{2}q''$
+$$q = K_{1}q' +K_{2}q''$$
 anch’essa combinazione lineare delle due uscite $q'$ e $q''$.
 
 ```
 
 In realtà ci sono alcuni fenomeni, come l’[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07b - Infiltrazione - Idro\|Infiltrazione]], che non possono essere descritti in forma lineare. Se però consideriamo dei casi in cui l’infiltrazione sia trascurabile – come nel caso di terreni impermeabili - possiamo adoperare il modello lineare senza eccessivi problemi. Negli altri casi i modelli lineari possono ancora essere considerati a patto di ignorare la quota-parte dell’acqua che non può essere descritta con linearità.
 
-```ad-Definizione
+```ad-definizione
 title: Modello stazionario
 
 Si dice **stazionario** un sistema tale che, a due ingressi uguali sfasati di un certo tempo $dt$, corrispondono due uscite anche loro uguali tra loro, sfasate anch’esse dello stesso $dt$.
@@ -66,7 +66,7 @@ Più spesso si ricorre a *[[Università/Triennale/3° Anno/2° Semestre/Idrologi
 
 ### Modelli concettuali
 
-```ad-Definizione
+```ad-definizione
 title: Modelli concettuali
 
 I **modelli concettuali** schematizzano in via semplificata il comportamento del bacino idrografico, o di uno dei sistemi in esso individuati, con il vantaggio di ridurre enormemente il numero di parametri da stimare.
@@ -118,7 +118,7 @@ Da qui in poi leggere direttamente nello [[Università/Triennale/3° Anno/2° Se
 
 ### Pioggia netta
 
-```ad-Definizione
+```ad-definizione
 title: Pioggia netta
 
 La **pioggia netta** è la differenza tra la pioggia e le [[#Perdite idrogeologiche]]:
@@ -131,7 +131,7 @@ dove:
 - $e(t):$ Intensità di [[#Evapotraspirazione]]
 - $\nu(t):$ Intensità di [[#Intercettazione della vegetazione]]
 - $s(t):$ Intensità di [[#Invaso nelle depressioni]]
-- $f(t):$ Intensità di [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07b - Infiltrazione - Idro\|Infiltrazione]]
+- $f(t):$ Intensità di [[07b - Infiltrazione - Idro|Infiltrazione]]
 
 ```
 

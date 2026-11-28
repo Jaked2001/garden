@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/12-propagazione-piene-idro/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟠 Studiare","Slide":["[12. Propagazione piene - slide-App - Idro.pdf](/img/user/12.%20Propagazione%20piene%20-%20slide-App%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/12-propagazione-piene-idro/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[12. Propagazione piene - slide-App - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -48,12 +48,12 @@ $$
 $$
 che diventa, moltiplicando per $g$:
 
-```ad-Teo
+```ad-teo
 title: Eq. dell'alveo prismatico
 
-$
+$$
 \frac{\partial V}{\partial t} + V \frac{\partial V}{\partial x} + g \frac{\partial h}{\partial x} - g(i-J) = 0
-$
+$$
 
 ```
 

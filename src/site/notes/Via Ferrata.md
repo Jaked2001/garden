@@ -71,7 +71,7 @@ views:
       note.Physical effort: 55
   - type: map-view-plugin
     name: Map
-    mapCenter: 46.48539229222161,11.672973632812502
+    mapCenter: 46.46813299215556,11.665077209472658
     mapZoom: 12
   - type: cards
     name: Cards
@@ -91,50 +91,4 @@ views:
 
 
 
-
-```base
-filters:
-  and:
-    - Tipo == "ViaFerrata"
-views:
-  - type: table
-    name: Table
-    order:
-      - file.name
-      - Difficoltà
-      - Environmental Difficulties
-      - Technical Difficulties
-      - Exposure
-      - Physical effort
-      - Stato
-    sort:
-      - property: Stato
-        direction: ASC
-    columnSize:
-      file.name: 248
-      note.Difficoltà: 150
-      note.Environmental Difficulties: 73
-      note.Technical Difficulties: 53
-      note.Exposure: 53
-      note.Physical effort: 55
-  - type: map-view-plugin
-    name: Map
-    mapCenter: 46.48539229222161,11.672973632812502
-    mapZoom: 12
-  - type: cards
-    name: Cards
-    order:
-      - file.name
-      - Difficoltà
-      - Environmental Difficulties
-      - Technical Difficulties
-      - Physical effort
-      - Exposure
-      - URL
-    indentProperties: true
-    image: note.image
-    cardSize: 150
-
-```
-
-
+[[Vie Ferrate.base]]

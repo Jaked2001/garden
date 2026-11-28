@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/04-statistica-idro/","dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[4. Statistica - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/4.%20Statistica%20-%20Idro.pdf)","[[Es 06 - Statistica per l'idrologia - Idro]]"],"PDF":null,"Parents":["[[💧 Idrologia]]","[[💧📔 Diario di Idrologia]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/04-statistica-idro/","dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[4. Statistica - Idro.pdf]]","[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Esercitazioni/Es 06 - Statistica per l'idrologia - Idro]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]","[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧📔 Diario di Idrologia]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro\|04 - Statistica - Idro]]
@@ -16,7 +16,7 @@
 ## Spazio di probabilità
 
 
-```ad-Definizione
+```ad-definizione
 title: Spazio di probabilità
 Uno spazio di probabilità è l'insieme $\Omega$ di tutti i possibili risultati, esaustivi e mutualmente esclusivi, di un dato esperimento casuale.
 
@@ -97,7 +97,7 @@ $$
 
 ### Assiomi
 
-```ad-Teo
+```ad-teo
 title: Assiomi probabilità
 
 **A.1**: Gli eventi sono sottoinsiemi di $\Omega$ e formano $\mathcal{A}$
@@ -120,7 +120,7 @@ title: Assiomi probabilità
 
 ## Evento
 
-```ad-Definizione
+```ad-definizione
 title: Evento
 
 Dato uno [[02. Misura e Probabilità#Spazio di probabilità|Spazio di probabilità]] $\Omega$ relativo ad un [[#Esperimento casuale]], un **evento** è sempre un sottoinsieme di $\Omega$.
@@ -132,7 +132,7 @@ Tuttavia:
 
 ## Variabile casuale
 
-```ad-Definizione
+```ad-definizione
 title: Variabili casuali o aleatoria
 
 Si definisce **variabile casuale o aleatoria** una variabile $X$ associata ad una partizione di [[#Evento|eventi]] $E$ sulla quale è associata una distribuzione di probabilità $P$.
@@ -143,29 +143,29 @@ Si definisce **variabile casuale o aleatoria** una variabile $X$ associata ad un
 
 [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/03. Variabili Aleatorie#Funzione di Ripartizione\|03. Variabili Aleatorie#Funzione di Ripartizione]]
 
-```ad-Definizione
+```ad-definizione
 title: Funzione di ripartizione
 
 La **funzione di ripartizione** o **Funzione delle Probabilità Comulate** (Cumulative Distribuction Function - CDF) è la funzione
-$
+$$
 P(x) = \text{prob}(X \le x)
-$
+$$
 verifica la seguente:
-$
+$$
 0 \le P(x) \le 1
-$
+$$
 
 
 ```
 
 ### Funzione di densità probabilità
 
-```ad-Definizione
+```ad-definizione
 title: Funzione di densità di probabilità
 La **Funzione di densità di probabilità** o pdf (progability density function) è la funzione
-$
+$$
 p(x) = \frac{dP(x)}{dx}
-$
+$$
 
 ```
 
@@ -198,24 +198,24 @@ Gli indici di posizione si dividono in:
 
 #### Valore atteso o media
 
-```ad-Definizione
+```ad-definizione
 title: Media ($\mu$)
 La media di una [[#Variabile casuale]] discreta è
-$
+$$
 \mu = E[z(x)] = \sum\limits_{k=-\infty}^{\infty} z(x_{k})p(x_{k})
-$
+$$
 
 ```
 
 #### Mediana
 
-```ad-Definizione
+```ad-definizione
 title: Mediana ($x_{M}$)
 
 La **mediana** è il valore $x_{M}$ di $X$ cui corrisponde i lvalore 0.5 della funzione di ripartizione. Quello ciè tale per cui:
-$
+$$
 P(x_{M}) = 0.5
-$
+$$
 
 ```
 
@@ -223,7 +223,7 @@ La mediana divide la popolazione in due parti.
 
 #### Moda
 
-```ad-Definizione
+```ad-definizione
 title: Moda ($x_m$)
 
 La **moda** è il valore $x_{m}$ di $X$ cui corrisponde il massimo valore della probabilità (se la variabile è discreta)
@@ -234,7 +234,7 @@ La moda è il valore della popolazione che ha più probabilità di "uscire".
 
 #### Quantili
 
-```ad-Definizione
+```ad-definizione
 title: Quantile
 
 Il **quantile** di ordine $\alpha$ rappresenta il valore che divide il campione *ordinato* in due parti di ampiezza $\alpha$ e $(1-\alpha)$
@@ -248,12 +248,12 @@ Alcuni dei quantili più utilizzati sono
 
 ##### Quartile
 
-```ad-Definizione
+```ad-definizione
 title: Quartili
 
-I **quartili** sono i [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Quantili\|#Quantili]] di ordine:
+I **quartili** sono i [[#Quantili]] di ordine:
 - $\alpha = \dfrac{1}{4}$
-- $\alpha = \dfrac{2}{4}$ ([[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Mediana\|#Mediana]])
+- $\alpha = \dfrac{2}{4}$ ([[#Mediana]])
 - $\alpha = \dfrac{3}{4}$
 
 
@@ -261,10 +261,10 @@ I **quartili** sono i [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Ap
 
 ##### Percentile
 
-```ad-Definizione
+```ad-definizione
 title: Percentili o centili
 
-I **percentili** sono i [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Quantili\|#Quantili]] di ordine $\dfrac{m}{100}$ e dividono la popolazione in 100 parti uguali. Vengono anche detti centili
+I **percentili** sono i [[#Quantili]] di ordine $\dfrac{m}{100}$ e dividono la popolazione in 100 parti uguali. Vengono anche detti centili
 
 ```
 
@@ -276,38 +276,38 @@ I **percentili** sono i [[Università/Triennale/3° Anno/2° Semestre/Idrologia/
 Per definirlo, occorre prima definire la [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Varianza\|#Varianza]] e la [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Deviazione Standard\|#Deviazione Standard]]
 #### Varianza
 
-```ad-Definizione
+```ad-definizione
 title: Varianza ($\sigma^{2}$)
 
 La **varianza** di una [[#Variabile casuale]] discreta è
-$
+$$
 \sigma^{2} = V(X) = \sum\limits_{k=-\infty}^{\infty} (x_{k}-\mu)^{2}p(x_{k})
-$
+$$
 ```
 
 ##### Deviazione Standard
 
-```ad-Definizione
+```ad-definizione
 title: Deviazione standard ($\sigma$)
 
-La deviazione standard è la radice quadrata della [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Varianza\|#Varianza]], $\sigma$
+La deviazione standard è la radice quadrata della [[#Varianza]], $\sigma$
 
 ```
 
 
 #### Coefficiente di variazione
 
-```ad-Definizione
+```ad-definizione
 title: Coefficiente di variazione ($CV$)
 
 Il **Coefficiente di variazione** fornisce una misura del grado di dispersione della [[#Variabile casuale]]:
 
-$
+$$
 VC = \frac{\sigma(x)}{\mu(x)}
-$
+$$
 essendo:
-- $\sigma(x):$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Deviazione Standard\|#Deviazione Standard]]
-- $\mu(x):$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Valore atteso o media\|#Valore atteso o media]]
+- $\sigma(x):$ [[#Deviazione Standard]]
+- $\mu(x):$ [[#Valore atteso o media]]
 ```
 
 
@@ -319,29 +319,29 @@ Gli **indici di forma** sono 2:
 
 #### Coefficiente di asimmetria
 
-```ad-Definizione
+```ad-definizione
 title: Coefficiente di asimmetria ($\gamma(x)$)
 Il **Coefficiente di asimmetria** o **skewness** fornisce l'asimmetria della distribuzione di probabilità rispetto alla distribuzione normale.
-$
+$$
 \gamma(x) = \frac{\mu_{3}(x)}{\sigma^{3}(x)}
-$
+$$
 dove:
 - $\mu_{3}:$ [[03. Variabili Aleatorie#Moment|momento di ordine 3]]
-- $\sigma(x):$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Deviazione Standard\|#Deviazione Standard]]
+- $\sigma(x):$ [[#Deviazione Standard]]
 ```
 
 #### Coefficiente di Curtosi
 
-```ad-Definizione
+```ad-definizione
 title: Coefficiente di curtosi ($CK$)
 
 Il **coefficiente di curtosi** è il grado di appiattimento della [[#Funzione di densità probabilità]] rispetto alla [[#Distribuzione normale]].
-$
+$$
 CK = \frac{\mu_{4}(x)}{\mu_{2}^{2}(x)}
-$
+$$
 dove:
 - $\mu_{4}:$ [[03. Variabili Aleatorie#Moment|momento di ordine 4]]
-- $\mu_{2}^{2}(x)=\sigma^{4}(x):$ Quadrato della [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04 - Statistica - Idro#Varianza\|#Varianza]]
+- $\mu_{2}^{2}(x)=\sigma^{4}(x):$ Quadrato della [[#Varianza]]
 ```
 
 
@@ -362,7 +362,7 @@ dove:
 > - Dell'errore nella misura di una quantità fisica
 
 
-```ad-Definizione
+```ad-definizione
 title: VA Normale o Gaussiana (Continua): $X \sim N(\mu, \sigma^{2})$
 
 $X \sim N(\mu, \sigma^{2})$ con $\mu \in \mathbb{R}, \sigma^{2} > 0$ 
@@ -383,7 +383,7 @@ ___
 
 Per $\mu = 0$ e $\sigma^{2}=1$ si parla di **Normale Standard**: $X \sim N(0, 1)$
 
-![GraficoDistribuzioneNormale 2.png](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/Appunti/allegati/GraficoDistribuzioneNormale%202.png)
+![[GraficoDistribuzioneNormale 2.png]]
 
 ```
 
@@ -434,7 +434,7 @@ $$
 
 #### Media VA Normale
 
-```ad-Teo
+```ad-teo
 title: Media VA Normale
 
 $$
@@ -445,7 +445,7 @@ $$
 
 #### Varianza VA Normale
 
-```ad-Teo
+```ad-teo
 title: Varianza VA Normale
 
 
@@ -502,13 +502,13 @@ Notare che:
 
 ### Distribuzione LogNormale (o di Galton)
 
-```ad-Definizione
+```ad-definizione
 title: Distribuzione LogNormale o di Galton
-$
+$$
 p(x) = \frac{1}{x \sqrt{2 \pi} \sigma(y)} e^{\dfrac{(\ln(x) - \mu(y))^{2}}{2 \sigma(y)^{2}}} \quad 0 \le x \le \infty
-$
+$$
 
-![Schermata 2024-05-02 alle 16.58.52.png](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Esercitazioni/allegati/allegati/Schermata%202024-05-02%20alle%2016.58.52.png)
+![[Schermata 2024-05-02 alle 16.58.52.png]]
 
 ```
 

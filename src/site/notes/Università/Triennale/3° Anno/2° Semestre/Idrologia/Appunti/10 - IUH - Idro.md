@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/10-iuh-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["IUH"],"Tipo":"T","Stato":"🟢 Fatto","Materia":"Idro","Slide":["[10. IUH - slide-app - Idro.pdf](/img/user/10.%20IUH%20-%20slide-app%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/10-iuh-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["IUH"],"Tipo":"T","Stato":"🟢 Fatto","Materia":"Idro","Slide":["[[10. IUH - slide-app - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/10 - IUH - Idro\|10 - IUH - Idro]]
@@ -136,13 +136,13 @@ $$
 $$
 Pertanto la portata $Q$ può essere scritta, operando in mezzo un cambio di variabile che qui è omesso, come:
 
-```ad-Teo
+```ad-teo
 title: Integrale di convoluzione discretizzato
 
 
-$
+$$
 Q_{n} = \sum\limits_{m=1}^{n} P_{m}h_{n-m+1}
-$
+$$
 
 ```
 
@@ -155,13 +155,13 @@ Si ha così l'**integrale di convoluzione discretizzato**
 
 ### Formula razionale - Mulvaney
 
-```ad-Teo
+```ad-teo
 title: Formula razionale o Formula di Mulvaney
 
 La **formula razionale** o di **Mulvaney** è la prima relazione formale impiegata per mettere in relazione la portata di piena al colmo con le precipitazioni. Essa dice che:
-$
+$$
 Q_{c}(T) = 278 \cdot \phi \cdot i(\tau_{b}, T) \cdot A_{b} \qquad \rm \left[  \frac{m^{3}}{s}  \right]
-$
+$$
 dove:
 - 278: per la conversione delle unità di misura
 - $\phi:$ rifiuto del suolo - [[#Coefficiente di deflusso]]
@@ -285,7 +285,7 @@ La portata alla sezione di chiusura continua ad aumentare fino ad eguagliare l'i
 ```ad-attention
 title: Attenzione
 
-La stima del [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Tempo di Corrivazione\|tempo di corrivazione]] è un parametro estremamente importante da stimare correttamente. Sbagliare il tempo di corrivazione, che sia per difetto o per eccesso, porta in ogni caso a stimare erroneamente le portate in chiusura sempre per **difetto**. Questo ovviamente non è cautelativo.
+La stima del [[02 - Piogge Intense - Idro#Tempo di Corrivazione|tempo di corrivazione]] è un parametro estremamente importante da stimare correttamente. Sbagliare il tempo di corrivazione, che sia per difetto o per eccesso, porta in ogni caso a stimare erroneamente le portate in chiusura sempre per **difetto**. Questo ovviamente non è cautelativo.
 
 ```
 
@@ -295,10 +295,10 @@ La stima del [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 
 
 #### Linee isocorrive
 
-```ad-Definizione
+```ad-definizione
 title: Linee isocorrive
 
-Le linee isocorrive sono il luogo dei punti che connettono i punti del bacino ad egual [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/02 - Piogge Intense - Idro#Tempo di Corrivazione\|tempo di corrivazione]].
+Le linee isocorrive sono il luogo dei punti che connettono i punti del bacino ad egual [[02 - Piogge Intense - Idro#Tempo di Corrivazione|tempo di corrivazione]].
 
 ```
 

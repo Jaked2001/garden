@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/06-bipoli-e-potenza-elettrica-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/06-bipoli-e-potenza-elettrica-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/06 - Bipoli e potenza elettrica - ET\|06 - Bipoli e potenza elettrica - ET]]
@@ -13,7 +13,7 @@
 
 ## Bipolo
 
-```ad-Definizione
+```ad-definizione
 title: Bipolo
 
 Il **bipolo** è un componente accessibile da due poli che gode delle seguenti proprietà:
@@ -90,7 +90,7 @@ Essendo $\varphi=0$ poiché tensione e corrente risultano in fase.
 # [[Generatore ideale di tensione\|Generatore ideale di tensione]]
 
 
-```ad-Definizione
+```ad-definizione
 title: Generatore ideale di tensione
 
 Il **generatore ideale di tensione** è un [[00 - Introduzione elettrotecnica#Dipolo|dipolo]] attivo che verifica la relazione:
@@ -119,13 +119,13 @@ $$
 
 ### Cortocircuito
 
-```ad-Definizione
+```ad-definizione
 title: Cortocurcuito
 
-Il cortocircuito è un [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/06 - Bipoli e potenza elettrica - ET#Bipolo\|#Bipolo]] che corrisponde a un [[Resistore\|Resistore]] a [[04 - Fenomeni di conduzione e resistori - ET#Resistenza elettrica|resistenza]] nulla ($R = 0$) e caratterizzato dalla seguente equazione:
-$
+Il cortocircuito è un [[#Bipolo]] che corrisponde a un [[Resistore]] a [[04 - Fenomeni di conduzione e resistori - ET#Resistenza elettrica|resistenza]] nulla ($R = 0$) e caratterizzato dalla seguente equazione:
+$$
 V = 0 \quad \forall I
-$
+$$
 
 ```
 

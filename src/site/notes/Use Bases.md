@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/use-bases/"}
+{"dg-publish":true,"permalink":"/use-bases/","dg-note-properties":{"aliases":null,"Tipo":"Tutorial","Stato":null,"Parents":["[[Obsidian]]"],"Children":null,"Siblings":null,"Cover":null,"tags":null}}
 ---
 
 # [[Use Bases\|Use Bases]]
@@ -14,3 +14,10 @@ if(due_date < now() && status != "Done", "Overdue", "")
 if(Data > now(), Data.relative(), if(Stato != "🟢 Fatto", "OVERDUE", "Done"))
 ```
 
+## Links
+
+Display a url as the link (🔗) emoji.
+
+```js
+html('<a href="' + note.URL + '" target="_blank">🔗</a>')
+```

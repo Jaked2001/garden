@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/11-giuh-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["GIUH"],"Materia":"Idro","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[11. GIUH - slide-app - Idro.pdf](/img/user/11.%20GIUH%20-%20slide-app%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/11-giuh-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["GIUH"],"Materia":"Idro","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[11. GIUH - slide-app - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/11 - GIUH - Idro\|11 - GIUH - Idro]]
@@ -10,21 +10,21 @@ Nello IUH si è adottato un approccio Euleriano (macroscopico): si guardava al s
 
 Applicando invece un approccio Lagrangiano (microscopico) non si guarda più al sistema complessivo ma alle singole particelle all'interno del bacino. Questo permette di dimostrare che:
 
-```ad-Teo
+```ad-teo
 title:
 
-Lo [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/10 - IUH - Idro\|IUH]] è la funzione di probabilità del tempo di residenza (o [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/11 - GIUH - Idro#Tempo di detenzione\|#Tempo di detenzione]]) di una singola particella all'interno del bacino.
-$
+Lo [[10 - IUH - Idro|IUH]] è la funzione di probabilità del tempo di residenza (o [[#Tempo di detenzione]]) di una singola particella all'interno del bacino.
+$$
 IUH = u(t) = f(t^{*})
-$
+$$
 dove:
-- $t^{*}:$ è appunto il [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/11 - GIUH - Idro#Tempo di detenzione\|#Tempo di detenzione]] di una singola particella nel bacino.
+- $t^{*}:$ è appunto il [[#Tempo di detenzione]] di una singola particella nel bacino.
 
 ```
 
 #### Tempo di detenzione
 
-```ad-Definizione
+```ad-definizione
 title: Tempo di detenzione
 
 Il **tempo di detenzione** di una particella in un [[08 - Bacino Imbrifero - Idro|Bacino Imbrifero]] è il tempo che impiega la particella generica ad uscire dalla sezione di chiusura del bacino dopo aver toccato terra.

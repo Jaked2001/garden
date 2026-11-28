@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/07-proprieta-generali-delle-reti-elettriche-et/","tags":["UNI"],"dg-note-properties":{"aliases":["7 - Proprietà generali delle reti elettriche"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/07-proprieta-generali-delle-reti-elettriche-et/","tags":["UNI"],"dg-note-properties":{"aliases":["7 - Proprietà generali delle reti elettriche"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/07 - Proprietà generali delle reti elettriche - ET\|07 - Proprietà generali delle reti elettriche - ET]]
@@ -13,7 +13,7 @@
 
 ## Rete elettrica
 
-```ad-Definizione
+```ad-definizione
 title: Rete elettrica
 
 Una **rete elettrica** o **circuito elettrico** costituisce il modello semplificato di un qualsiasi sistema in cui avvengono fenomeni di tipo elettrico.
@@ -35,7 +35,7 @@ title: Ipotesi di una rete elettrica
 </div></div>
 
 
-```ad-Definizione
+```ad-definizione
 title: Risolvere una rete
 
 **Risolvere una [[03 - Introduzione allo studio delle reti elettriche - ET#Rete elettrica|rete elettrica]]** significa determinare le tensioni e le correnti su tutti i [[03 - Introduzione allo studio delle reti elettriche - ET#Bipolo|bipoli]].
@@ -44,7 +44,7 @@ title: Risolvere una rete
 
 ## Topologia delle reti elettriche
 
-```ad-Definizione
+```ad-definizione
 title: Topologia delle reti elettriche
 
 La **topologia delle [[03 - Introduzione allo studio delle reti elettriche - ET#Rete elettrica|reti elettriche]]** è la descrizione delle interconnessioni esistenti tra i bipoli della rete
@@ -52,7 +52,7 @@ La **topologia delle [[03 - Introduzione allo studio delle reti elettriche - ET#
 ```
 
 ![07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.02.47.excalidraw.png](/img/user/Excalidraw/07%20-%20Propriet%C3%A0%20generali%20delle%20reti%20elettriche%20-%20ET%202024-06-15%2013.02.47.excalidraw.png)
-[[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.08.39.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.10.02.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.11.18.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.13.20.excalidraw\|🖋 Edit in Excalidraw]][[07 - Proprietà generali delle reti elettriche - ET 2024-06-15 17.30.32.excalidraw.md|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 17.35.34.excalidraw\|🖋 Edit in Excalidraw]]%%
+[[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.08.39.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.10.02.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.11.18.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 13.13.20.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 17.30.32.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/07 - Proprietà generali delle reti elettriche - ET 2024-06-15 17.35.34.excalidraw\|🖋 Edit in Excalidraw]]%%
 
 </div></div>
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/topografia-e-positioning/topografia-e-positioning/","dg-note-properties":{"aliases":["Topografia","Positioning","🧭 TP","TP"],"Materia":"TP","Tipo":"Corso","Voto":"28","Stato":"🟢","Anno":3,"Semestre":2,"Professore":"[[Personale/Contatti/Mattia Crespi\|Mattia Crespi]]","Parents":["[[Esami]]"],"Children":["[[Università/Triennale/3° Anno/2° Semestre/Topografia e Positioning/🧭📔 Diario di Topografia e Positioning\|🧭📔 Diario di Topografia e Positioning]]"],"Laurea":"Triennale"}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/topografia-e-positioning/topografia-e-positioning/","dg-note-properties":{"aliases":["Topografia","Positioning","🧭 TP","TP"],"Materia":"TP","Tipo":"Corso","Voto":"28","Stato":"🟢","Anno":3,"Semestre":2,"Professore":"[[Personale/Contatti/Mattia Crespi]]","Parents":["[[Università/Esami]]"],"Children":["[[Università/Triennale/3° Anno/2° Semestre/Topografia e Positioning/🧭📔 Diario di Topografia e Positioning]]"],"Laurea":"Triennale"}}
 ---
 
 
