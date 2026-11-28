@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/mobility-modeling/","tags":["UNI"],"dg-note-properties":{"aliases":["📐 Mobility Modeling","📐 MM"],"Materia":"MM","Professore":"[[Esteve Codina Sancho\|Esteve Codina Sancho]]","Tipo":"Corso","Stato":"🟢","Voto":"9","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/mobility-modeling/","tags":["UNI"],"dg-note-properties":{"aliases":["📐 Mobility Modeling","📐 MM"],"Materia":"MM","Professore":"[[Esteve Codina Sancho]]","Tipo":"Corso","Stato":"🟢","Voto":"9","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -54,15 +54,15 @@ Final mark:
 
 Practical lab exercises: 0,12 Ass0 + 0,44 Ass2 + 0,44 Ass3
 
-$
+$$
 \text{Final Grade} = \frac{1}{2} \cdot (0.12 \cdot A_{0} +  0.44 \cdot A_{2} + 0.44 \cdot A_{3}) + \frac{1}{2} \cdot (0.6 \cdot P + 0.4 \cdot F)
-$
+$$
 
 ### 🗣Assignment
 
-- [x] [[2024-11-06]] - Assgm 0 🔼 ✅ 2024-11-06
-- [x] [[2024-12-11]] - Assgm 2 🔼 ✅ 2024-12-12
-- [x] [[2025-01-23]] - Assgm 3 🔼 ✅ 2025-02-14
+- [x] [[_Giornaliera/2024-11-06\|2024-11-06]] - Assgm 0 🔼 ✅ 2024-11-06
+- [x] [[2024-12-11\|2024-12-11]] - Assgm 2 🔼 ✅ 2024-12-12
+- [x] [[2025-01-23\|2025-01-23]] - Assgm 3 🔼 ✅ 2025-02-14
 
 Can work in group of 2. Even different groups for different assignment.
 
@@ -72,7 +72,7 @@ Can work in group of 2. Even different groups for different assignment.
 
 ### ✍️ Partial Exam
 
-- [x] [[2024-11-20]] - ❗️ **Partial Exam** ⏫ ✅ 2024-11-28
+- [x] [[_Giornaliera/2024-11-20\|2024-11-20]] - ❗️ **Partial Exam** ⏫ ✅ 2024-11-28
 
 2 blocks. If pass, none of this will be in the final.
 
@@ -80,18 +80,18 @@ Pen and paper test.
 
 ### ✍️ Final Exam
 
-- [x] [[2025-01-16]] - ❗️ **Final Exam** ⏫ ✅ 2025-01-16
+- [x] [[2025-01-16\|2025-01-16]] - ❗️ **Final Exam** ⏫ ✅ 2025-01-16
 
 
 ## 💯 Grade
 
 | Parte     | Data           | Voto |
 | --------- | -------------- | ---- |
-| Assgm 0   | [[2024-11-07]] | 10   |
-| Midterm   | [[2024-11-27]] | 9.5  |
-| Assgm 2   | [[2024-12-11]] | 10   |
-| Assgm 3   | [[2025-01-10]] | 10   |
-| Final     | [[2025-01-16]] |      |
+| Assgm 0   | [[_Giornaliera/2024-11-07\|2024-11-07]] | 10   |
+| Midterm   | [[_Giornaliera/2024-11-27\|2024-11-27]] | 9.5  |
+| Assgm 2   | [[2024-12-11\|2024-12-11]] | 10   |
+| Assgm 3   | [[2025-01-10\|2025-01-10]] | 10   |
+| Final     | [[2025-01-16\|2025-01-16]] |      |
 | **Grade** |                | 9.0  |
 
 

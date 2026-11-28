@@ -4,7 +4,7 @@
 
 # [[Time To Accident (TA)\|Time To Accident (TA)]]
 
-```ad-Definizione
+```ad-definizione
 title: Time To Accident (TA)
 
 **TA** is the time that remains to an accident from the moment that one of the road users starts an evasive action, if they had continued with unchanged speed and directions

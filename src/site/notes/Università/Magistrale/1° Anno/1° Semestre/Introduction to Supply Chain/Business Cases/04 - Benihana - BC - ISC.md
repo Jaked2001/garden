@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/business-cases/04-benihana-bc-isc/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/business-cases/04-benihana-bc-isc/","dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[[4 - Case Benihana Business Case - ISC.pdf]]"],"Data":"2024-11-18","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/🚚 Introduction to Supply Chain|🚚 ISC]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/assgm-mm/assgm-0-introductory-excercise-mm/","dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[0 - Introductory Ex - MM 1.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Assgm%20-%20MM/Allegati/0%20-%20Introductory%20Ex%20-%20MM%201.pdf)"],"Data":"2024-11-01","Parents":["[[📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/assgm-mm/assgm-0-introductory-excercise-mm/","dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[[0 - Introductory Ex - MM 1.pdf]]"],"Data":"2024-11-01","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 

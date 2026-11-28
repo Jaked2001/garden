@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/04-vehicle-routing-problem-mm/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/04-vehicle-routing-problem-mm/","tags":["UNI"],"dg-note-properties":{"aliases":["Vehicle Routing Problem","VRP","Capacitated Vehicle Routing Problem","CVRP"],"Materia":"MM","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[4.1 - Introduction to Vehicle Routing Problmes.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/04 - Vehicle Routing problem - MM\|04 - Vehicle Routing problem - MM]]
@@ -12,12 +12,7 @@
 In a system, we identify 1 **depot** and many **clients**. Given $k$ trucks (or delivery vehicle in general), we want to assign every client to a track and then define a cycle route from and to the depot, that the truck has to follow in order to deliver to every client, minimizing the total cost.
 
 ![04 - Vehicle Routing problem - MM 2024-12-23 17.27.34.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Notes/Allegati/04%20-%20Vehicle%20Routing%20problem%20-%20MM%202024-12-23%2017.27.34.excalidraw.png)
-%%[[04 - Vehicle Routing problem - MM 2024-12-23 17.27.34.excalidraw|🖋 Edit in Excalidraw]]%%
-
-for example, given the situation above (imaiginig that all points are nods of a [[07. Schematizzazione dell'offerta di trasporto#Completezza di un grafo|complete graph]]), we wnat to get a solution like:
-
-![04 - Vehicle Routing problem - MM 2024-12-23 17.29.01.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Notes/Allegati/04%20-%20Vehicle%20Routing%20problem%20-%20MM%202024-12-23%2017.29.01.excalidraw.png)
-%%[[04 - Vehicle Routing problem - MM 2024-12-23 17.29.01.excalidraw|🖋 Edit in Excalidraw]]%%
+[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/Allegati/04 - Vehicle Routing problem - MM 2024-12-23 17.29.01.excalidraw\|🖋 Edit in Excalidraw]]%%
 
 In the graph above, each color represent a transportation unit.
 
@@ -33,7 +28,7 @@ Since the CVRP is a quite difficult problem to both formulate and solve, the com
 
 ```ad-danger
 
-Before continuining reading this note, it is higly suggested to read the [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/Traveling Salesman Problem\|Traveling Salesman Problem]], if you're not yet familiar with it and with the methods to solve it.
+Before continuining reading this note, it is higly suggested to read the [[Traveling Salesman Problem]], if you're not yet familiar with it and with the methods to solve it.
 
 ```
 
@@ -50,7 +45,7 @@ Before continuining reading this note, it is higly suggested to read the [[Unive
 We will give several formulations of the [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/04 - Vehicle Routing problem - MM\|Capacitated Vehicle Routing Problem]].
 
 Conceptually we could define the problem in 2 parts:
-- Assigning clients to trucks - [[#CVRP formulation in terms of linear generalised assignment problem]]
+- Assigning clients to trucks - [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/04 - Vehicle Routing problem - MM#CVRP formulation in terms of linear generalised assignment problem\|#CVRP formulation in terms of linear generalised assignment problem]]
 - Optimizing routes
 
 ### CVRP formulation in terms of linear generalised assignment problem
@@ -79,7 +74,7 @@ $$
 $$
 \sum\limits_{k} f(y_{k})
 $$
-where $f(y_{k})$ is the cost of an optimal [[Traveling Salesman Problem]] tour for all clients served by truck $k$. We are not able to provide an explicit formulation of the objective function without solving the problem first, since it requires the clients to be assigned already and tours to have been made.
+where $f(y_{k})$ is the cost of an optimal [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/Traveling Salesman Problem\|Traveling Salesman Problem]] tour for all clients served by truck $k$. We are not able to provide an explicit formulation of the objective function without solving the problem first, since it requires the clients to be assigned already and tours to have been made.
 
 The formulation of the problem would therefore become:
 $$
@@ -97,11 +92,11 @@ K, \quad i = 0 \qquad &\text{Depot} \\
 & y_{ik} = \{0,1\}, \quad i= 0,...n,\,\, k = 1,...,K
 \end{align}
 $$
-A formulation for this problem, with an [[Heuristic\|Heuristic]] method to solve it, is provided by Fisher and Jaikumar. They defined a way to calculate the objective function: [[#Fisher & Jaikumar's Heuristic]]
+A formulation for this problem, with an [[Heuristic\|Heuristic]] method to solve it, is provided by Fisher and Jaikumar. They defined a way to calculate the objective function: [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/04 - Vehicle Routing problem - MM#Fisher & Jaikumar's Heuristic\|#Fisher & Jaikumar's Heuristic]]
 
 #### Fisher & Jaikumar's Heuristic
 
-To solve the problem in [[#CVRP formulation in terms of linear generalised assignment problem]] that we don't know how to write the objective function explicitly, we can try to brute force it to be a linear function, making the problem the following:
+To solve the problem in [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/04 - Vehicle Routing problem - MM#CVRP formulation in terms of linear generalised assignment problem\|#CVRP formulation in terms of linear generalised assignment problem]] that we don't know how to write the objective function explicitly, we can try to brute force it to be a linear function, making the problem the following:
 $$
 \min_{y_{k}} \sum\limits_{k}\sum\limits_{i}  d_{ik} y_{ik}
 $$

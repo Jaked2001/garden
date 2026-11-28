@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/02-procurement-and-planning-isc/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"T","Stato":"🟠 Studiare","Slide":["[2 - Supply planning - SC.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Introduction%20to%20Supply%20Chain/Notes/Allegati/2%20-%20Supply%20planning%20-%20SC.pdf)"],"PDF":null,"Parents":["[[🚚 Introduction to Supply Chain|🚚 SC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/02-procurement-and-planning-isc/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[2 - Supply planning - SC.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/🚚 Introduction to Supply Chain|🚚 SC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/02 - Procurement and Planning - ISC\|02 - Procurement and Planning - ISC]]
@@ -10,7 +10,7 @@
 
 ### Postponement
 
-```ad-Definizione
+```ad-definizione
 title: Postponement
 
 Postponement is the delay or defer of the final part of production process untile the latest time possible. 
@@ -35,7 +35,7 @@ Postponement is the delay or defer of the final part of production process until
 
 ### Customization
 
-```ad-Definizione
+```ad-definizione
 title: Customization
 
 **Customization** is a production/preparation process where the output is tailored to the requirements of the customer.
@@ -69,7 +69,7 @@ Dell allows you to fully customize your computer upon purchase: processor, memor
 
 ## Demand planning
 
-```ad-Definizione
+```ad-definizione
 title: Demand planning
 
 Demand planning is the science of planning customer demand to give visibiity to business and [[01 - Introduction to supply chain - ISC|SC]].
@@ -85,13 +85,13 @@ It is important to keep in mind that the **forecast will NEVER be correct**.
 
 #### SSP1/SSP3
 
-```ad-Definizione
+```ad-definizione
 title: SSP
 
 It's the ratio between the actual units sold and the forecast minus 1. It's calculated at 1 month and 3 months:
-$
+$$
 SSP_{n}= \frac{\sum\limits \text{n month actual}}{\sum\limits \text{n month forecast}} - 1 \quad [\%]
-$
+$$
 - Perfect SSP = 0%
 
 ```
@@ -126,7 +126,7 @@ SELL-OUT - What the costumer sells to the final consumer
 
 ## Bullwhip effect
 
-```ad-Definizione
+```ad-definizione
 title: 
 
 The **bullwhip effect** is a demand distortion that travels upstream in the [[01 - Introduction to supply chain - ISC#Supply chain|supply chain]] from the customer to the wholesaler, manufacturer and supplier due to the variance of orders which may be larger than that of sales.
@@ -194,7 +194,7 @@ Other causes:
 
 # Sales and Operation Planning
 
-```ad-Definizione
+```ad-definizione
 title: Sales and Operation Planning (S&OP)
 
 The **Sales and Operation Planning** (**S&OP**) is a process that efficiently manages launches, demand & supply to meet the needs of customers and consumers

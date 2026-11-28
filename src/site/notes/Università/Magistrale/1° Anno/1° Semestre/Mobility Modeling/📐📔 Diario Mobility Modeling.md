@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/diario-mobility-modeling/","dg-note-properties":{"aliases":["Diario MM"],"Tipo":"Diario","Materia":"MM","Parents":["[[📐 Mobility Modeling|📐 MM]]"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/diario-mobility-modeling/","dg-note-properties":{"aliases":["Diario MM"],"Tipo":"Diario","Materia":"MM","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐📔 Diario Mobility Modeling\|📐📔 Diario Mobility Modeling]]

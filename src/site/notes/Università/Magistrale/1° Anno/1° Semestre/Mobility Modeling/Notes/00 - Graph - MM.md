@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/00-graph-mm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🟠 Studiare","Slide":["[0 - Introduction to graphs - MM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Notes/Allegati/0%20-%20Introduction%20to%20graphs%20-%20MM.pdf)"],"PDF":null,"Parents":["[[📐 Mobility Modeling]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/00-graph-mm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[0 - Introduction to graphs - MM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/00 - Graph - MM\|00 - Graph - MM]]
@@ -11,16 +11,16 @@ Graphs are useful mathematical models for representing urban and transportation 
 
 ## Directed graph
 
-```ad-Definizione
+```ad-definizione
 title: Directed Graph
 
 A **directed graph** is a set of $N$ nodes and a set of $A$ arcs or links whose elements are ordered pairs of distinct nodes.
 
 It is represented as
 
-$
+$$
 G = (N, A)
-$
+$$
 
 ```
 

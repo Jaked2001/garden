@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/lab-ampl/lab-1-introduction-to-ampl/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/lab-ampl/lab-1-introduction-to-ampl/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[L1 - Introduction to AMPL - MM 1.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/LAB - AMPL/Lab 1 - Introduction to AMPL\|Lab 1 - Introduction to AMPL]]

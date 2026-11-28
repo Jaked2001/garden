@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/data-analysis-in-transport-systems/data-analysis-in-transport-systems/","tags":["UNI"],"dg-note-properties":{"aliases":["📊 DATS","Data Analysis in Transport Systems","DATS"],"Materia":"DATS","Professore":"[[Lídia Montero\|Lídia Montero]]","Tipo":"Corso","Stato":"🟢","Voto":"7.6","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/data-analysis-in-transport-systems/data-analysis-in-transport-systems/","tags":["UNI"],"dg-note-properties":{"aliases":["📊 DATS","Data Analysis in Transport Systems","DATS"],"Materia":"DATS","Professore":"[[Lídia Montero]]","Tipo":"Corso","Stato":"🟢","Voto":"7.6","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -46,7 +46,7 @@ sort by description
 
 - Assgn 1 - IDA ($L_1$)
 - Assgn 2 - LR ($L_2$)
-- Midterm Exam [[2024-11-14]] ($F_1$)
+- Midterm Exam [[_Giornaliera/2024-11-14\|2024-11-14]] ($F_1$)
 - Final Exam (pen & paper) ($F_2$)
 
 ${\rm Final \,\,mark} = 0.65F + 0.35L$
@@ -55,18 +55,18 @@ ${\rm Final \,\,mark} = 0.65F + 0.35L$
 
 ### 🗣 Assignment 1
 
-- [x] [[2024-11-10]] - **Assgm 1** 🔼 ✅ 2024-11-09
+- [x] [[_Giornaliera/2024-11-10\|2024-11-10]] - **Assgm 1** 🔼 ✅ 2024-11-09
 
 We have a set of data generated from a distribution.
 We have to guess what distribution this sample is drown from.
 
 ### 🗣 Assignment 2
 
-- [x] [[2025-01-12]] - **Assgm 2** 🔼 ✅ 2025-01-12
+- [x] [[2025-01-12\|2025-01-12]] - **Assgm 2** 🔼 ✅ 2025-01-12
 
 ### ✍️ MidTerm Exam
 
-- [x] [[2024-11-19]] - **MidTerm** ⏫ ✅ 2024-11-20
+- [x] [[_Giornaliera/2024-11-19\|2024-11-19]] - **MidTerm** ⏫ ✅ 2024-11-20
 
 Laboratory test: have to use R
 
@@ -75,16 +75,16 @@ Have to turn in a pdf with answers of the exam.
 
 ### ✍️ Final Exam
 
-- [x] [[2025-01-14]] - **Final Exam** ⏫ ✅ 2025-01-14
+- [x] [[2025-01-14\|2025-01-14]] - **Final Exam** ⏫ ✅ 2025-01-14
 
 ## 💯 Grade
 
 | Parte     | Data           | Voto |
 | --------- | -------------- | ---- |
-| Assgm 1   | [[2024-11-10]] | 7    |
-| Midterm   | [[2024-11-19]] | 8.75 |
-| Assgm 2   | [[2025-01-12]] | 5.5  |
-| Final     | [[2025-01-14]] |      |
+| Assgm 1   | [[_Giornaliera/2024-11-10\|2024-11-10]] | 7    |
+| Midterm   | [[_Giornaliera/2024-11-19\|2024-11-19]] | 8.75 |
+| Assgm 2   | [[2025-01-12\|2025-01-12]] | 5.5  |
+| Final     | [[2025-01-14\|2025-01-14]] |      |
 | **Grade** |                | 7.6  |
 
 

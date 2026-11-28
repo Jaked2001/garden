@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/01-introduction-to-supply-chain-isc/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/01-introduction-to-supply-chain-isc/","tags":["UNI"],"dg-note-properties":{"aliases":["Supply Chain","SC"],"Materia":"ISC","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[01 - Supply Chain and Operations Strategy - ISC.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/🚚 Introduction to Supply Chain|🚚 ISC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC\|01 - Introduction to supply chain - ISC]]
 
-```ad-Definizione
+```ad-definizione
 title: Supply chain
 
 **Supply Chain** is all the steps necessary to bring a product from the first supplier to the consumer.
@@ -83,11 +83,11 @@ The **Supply Chain** is our business model
 ## Key elements
 
 Departments of [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC\|Supply Chain]]:
-- [[#Procurement]] & materials planning
-- [[#Production & logistics]]
-- [[#Warehousing]], transport & logistics
-- [[#Demand & supply planning]]
-- [[#Costumer service]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Procurement\|#Procurement]] & materials planning
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Production & logistics\|#Production & logistics]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Warehousing\|#Warehousing]], transport & logistics
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Demand & supply planning\|#Demand & supply planning]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Costumer service\|#Costumer service]]
 
 ### Procurement
 
@@ -123,39 +123,7 @@ Roles:
 ```ad-note
 title: Indipendent vs dependent demand
 
-
-<div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/independent-and-dependent-demand/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
-
-
-
-
-# [[Independent and dependent demand]]
-
-- [[#Independent demand]]
-- [[#Dependent demand]]
-## Independent demand
-
-```ad-Definizione
-title: Independent demand
-
-**Independent demand** is the demand of the product itself. The product that we want to sell.
-
-```
-
-## Dependent demand
-
-```ad-Definizione
-title: Dependent demand
-
-Dependent demand is the demand of all the things needed to produce the final product.
-
-```
-
-
-
-
-</div></div>
-
+![[Independent and dependent demand]]
 ```
 
 3. Technical packaging
@@ -214,8 +182,8 @@ If we only have a total stock of 500, we can't deliver to everyone. How we choos
 ## Push & Pull SC
 
 Depending on weather the production is on demand or the company simply keeps producing the product anyway, the [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC\|Supply Chain]] can be categorized as a:
-- [[#Push SC]]
-- [[#Pull SC]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Push SC\|#Push SC]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Pull SC\|#Pull SC]]
 
 ```ad-example
 
@@ -226,7 +194,7 @@ Expensive cars: is a pull product
 
 ### Push SC
 
-```ad-Definizione
+```ad-definizione
 title: Push SC
 
 In a **Push SC**, we never wait for orders in order to produce the product. We have to produce a lot of it.
@@ -249,7 +217,7 @@ A push SC has the following characteristics:
 
 ### Postponement
 
-```ad-Definizione
+```ad-definizione
 title: Postponement
 
 Postponement is the delay or defer of the final part of production process untile the latest time possible. 
@@ -276,13 +244,13 @@ Postponement is the delay or defer of the final part of production process until
 </div></div>
 
 
-Postponement is a production system based moostly (about 70%) on a [[#Push SC]], that, just for the final part, holds the product and personalizes it according to an order.
+Postponement is a production system based moostly (about 70%) on a [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Push SC\|#Push SC]], that, just for the final part, holds the product and personalizes it according to an order.
 
-It basically convert to a [[#Pull SC]] just for the final part.
+It basically convert to a [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Pull SC\|#Pull SC]] just for the final part.
 
 ### Pull SC
 
-```ad-Definizione
+```ad-definizione
 title: Pull SC
 
 In a **Pull SC**, we wait for an order prior to producing a product.
@@ -296,9 +264,9 @@ It has the following characteristics:
 - Reactive
 - Customized (receive order with specific characteristics to produce)
 - Long lead times
-Postponement is a production system based moostly (about 70%) on a [[#Push SC]], that, just for the final part, holds the product and personalizes it according to an order.
+Postponement is a production system based moostly (about 70%) on a [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Push SC\|#Push SC]], that, just for the final part, holds the product and personalizes it according to an order.
 
-It basically convert to a [[#Pull SC]] just for the final part.
+It basically convert to a [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/01 - Introduction to supply chain - ISC#Pull SC\|#Pull SC]] just for the final part.
 
 Examples:
 
@@ -379,7 +347,7 @@ ERP - Enterprise Resources Planning. The software that manages day to day activi
 
 ### Systems: MPS & MRP
 
-```ad-Definizione
+```ad-definizione
 title: Enterprise Resource Planning (ERP)
 
 **Enterprise Resource Planning** is the software that manages day to day activities across all functions in a company. It centralizes all company information making it more standard and accessible.
@@ -393,7 +361,7 @@ MRP II: Material + Resources
 
 ### Distribution Requirements Planning (DRP)
 
-```ad-Definizione
+```ad-definizione
 title: Distribution Requirements Planning (DRP)
 
 

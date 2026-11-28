@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/project-finance-vs-corporate-finance/"}
+{"dg-publish":true,"permalink":"/project-finance-vs-corporate-finance/","dg-note-properties":{"aliases":null,"Tipo":"Definizione","Stato":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/06 - Public Private Partnership - DME]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Project Finance VS Corporate Finance\|Project Finance VS Corporate Finance]]
@@ -15,9 +15,9 @@
 
 
 
-# [[Project Finance]]
+# [[Project Finance\|Project Finance]]
 
-```ad-Definizione
+```ad-definizione
 title: Project Finance
 
 **Project finance** involves funding a specific project (like infrastructure, power plants, or real estate) where the project's cash flows and assets are used to repay the debt and earn returns on equity.
@@ -42,9 +42,9 @@ Since the structure of project finance is more complex, it is difficult to restr
 
 
 
-# [[Corporate Finance]]
+# [[Corporate Finance\|Corporate Finance]]
 
-```ad-Definizione
+```ad-definizione
 title: Corporate Finance
 
 **Corporate finance** deals with the financial activities of a corporation, including capital structure, funding, and actions taken to increase shareholder value

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/qgis/","dg-note-properties":{"aliases":null,"Tipo":"Software","Stato":null,"Parents":null,"Children":["[[🌍 GIS 1 & 2]]"],"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/qgis/","dg-note-properties":{"aliases":null,"Tipo":"Software","Stato":null,"Parents":null,"Children":["[[Università/Triennale/2° anno/2° Semestre/GIS/🌍 GIS 1 & 2]]"],"Siblings":null,"tags":null}}
 ---
 
  # [[QGIS\|QGIS]]

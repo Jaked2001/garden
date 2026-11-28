@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/notes/02-appraisal-and-cost-benefit-analysis-dme/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"DME","Tipo":"T","Stato":"🟠 Studiare","Slide":["[2 - Appraisal and Cost-Benefit Analysis - DME.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Decision%20Making%20&%20Economy%20in%20Urban%20Mobility/Notes/Allegati/2%20-%20Appraisal%20and%20Cost-Benefit%20Analysis%20-%20DME.pdf)"],"PDF":null,"Parents":["[[💼 Decision making & Economy in Urban Mobility|💼 DME]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/notes/02-appraisal-and-cost-benefit-analysis-dme/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"DME","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[2 - Appraisal and Cost-Benefit Analysis - DME.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/💼 Decision making & Economy in Urban Mobility|💼 DME]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/02 - Appraisal and Cost-Benefit Analysis - DME\|02 - Appraisal and Cost-Benefit Analysis - DME]]
@@ -8,7 +8,7 @@ Every time we're about to build or design a new transportation project, we shoul
 
 # Appraisal
 
-```ad-Definizione
+```ad-definizione
 title: Appraisal
 
 **Appraisal** is the act of evaluationg if the project (investment, program, policies...) proposed to be carried out will be *beneficial*

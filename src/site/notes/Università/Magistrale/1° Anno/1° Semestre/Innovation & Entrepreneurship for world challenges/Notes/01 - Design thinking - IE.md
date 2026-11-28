@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/innovation-and-entrepreneurship-for-world-challenges/notes/01-design-thinking-ie/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"IE","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[💡 Innovation & Entrepreneurship for world challenges|💡 IE]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/innovation-and-entrepreneurship-for-world-challenges/notes/01-design-thinking-ie/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"IE","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Innovation & Entrepreneurship for world challenges/💡 Innovation & Entrepreneurship for world challenges|💡 IE]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Innovation & Entrepreneurship for world challenges/Notes/01 - Design thinking - IE\|01 - Design thinking - IE]]
@@ -17,7 +17,7 @@ It's always an **iterative project**.
 
 ![Schermata 2024-10-25 alle 11.23.44.png](/img/user/Schermata%202024-10-25%20alle%2011.23.44.png)
 
-```ad-Definizione
+```ad-definizione
 title: Design Thinking (DT)
 
 **Design Thinking** is a framework for innovation.

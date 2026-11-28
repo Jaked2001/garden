@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/03-logistics-isc/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[03 - Logistics.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Introduction%20to%20Supply%20Chain/Notes/Allegati/03%20-%20Logistics.pdf)"],"PDF":null,"Parents":["[[🚚 Introduction to Supply Chain|🚚 SC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/03-logistics-isc/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[03 - Logistics.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/🚚 Introduction to Supply Chain|🚚 SC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/03 - Logistics - ISC\|03 - Logistics - ISC]]
 
-```ad-Definizione
+```ad-definizione
 title: Logistic
 
 **Logistic** is defined as the commercial activity of transporting goods to costumers.
@@ -110,7 +110,7 @@ Main activities
 
 ## Reverse logistics
 
-```ad-Definizione
+```ad-definizione
 title: Reverse logistic
 
 **Reverse logistic** is the [[#03 - Logistics - ISC|logistic]] necesseray to take back the product from the point of consumption to the distributor.

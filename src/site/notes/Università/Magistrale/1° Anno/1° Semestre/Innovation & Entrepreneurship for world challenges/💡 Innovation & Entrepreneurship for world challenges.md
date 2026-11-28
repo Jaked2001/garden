@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/innovation-and-entrepreneurship-for-world-challenges/innovation-and-entrepreneurship-for-world-challenges/","tags":["UNI"],"dg-note-properties":{"aliases":["💡 IE","Innovation & Entrepreneurship for world challenges"],"Materia":"IE","Professore":"[[Saul Garcia\|Saul Garcia]]","Tipo":"Corso","Stato":"🟢","Voto":"8.3","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/innovation-and-entrepreneurship-for-world-challenges/innovation-and-entrepreneurship-for-world-challenges/","tags":["UNI"],"dg-note-properties":{"aliases":["💡 IE","Innovation & Entrepreneurship for world challenges"],"Materia":"IE","Professore":"[[Saul Garcia]]","Tipo":"Corso","Stato":"🟢","Voto":"8.3","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -51,8 +51,8 @@ No final exam.
 
 The course is project based.
 
-- [x] [[2024-11-29]] - Challenge 2 presentation 🔼 ✅ 2024-11-29
-- [x] [[2025-01-17]] - Challenge 3 presentation 🔼 ✅ 2025-01-17
+- [x] [[_Giornaliera/2024-11-29\|2024-11-29]] - Challenge 2 presentation 🔼 ✅ 2024-11-29
+- [x] [[_Giornaliera/2025-01-17\|2025-01-17]] - Challenge 3 presentation 🔼 ✅ 2025-01-17
 
 ### ✍️ Final Exam
 

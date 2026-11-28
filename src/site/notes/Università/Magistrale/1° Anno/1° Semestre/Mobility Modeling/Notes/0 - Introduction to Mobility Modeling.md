@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/0-introduction-to-mobility-modeling/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🟡 Finire","Slide":["[1.1 - Network flows basic concepts - MM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Notes/Allegati/1.1%20-%20Network%20flows%20basic%20concepts%20-%20MM.pdf)"],"PDF":null,"Parents":["[[📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/0-introduction-to-mobility-modeling/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🟡 Finire","Slide":["[[1.1 - Network flows basic concepts - MM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/01.1 - Network flows - MM\|01.1 - Network flows - MM]]
@@ -23,7 +23,7 @@ We work under the assumption that the **Horizon of time** is much grater than th
 
 ### Open flows
 
-```ad-Definizione
+```ad-definizione
 title: Open flows
 
 **Open flows** are the ones where units originate at a source (**ORIGIN**) and disappear at a *sink* (**DESTINATION**).

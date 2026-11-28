@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/introduction-to-supply-chain/","tags":["UNI"],"dg-note-properties":{"aliases":["Introduction to Supply Chain","🚚 SC","🚚 ISC","ISC"],"Materia":"ISC","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"8.8","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/introduction-to-supply-chain/","tags":["UNI"],"dg-note-properties":{"aliases":["Introduction to Supply Chain","🚚 SC","🚚 ISC","ISC"],"Materia":"ISC","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"8.8","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -48,7 +48,7 @@ sort by description
 
 ### ✍️ Final exam
 
-- [x] [[2025-01-13]] - ❗️ Final Exam ⏫ ✅ 2025-01-13
+- [x] [[_Giornaliera/2025-01-13\|2025-01-13]] - ❗️ Final Exam ⏫ ✅ 2025-01-13
 
 Key concepts. no little details.
 - Difference between logistics and supply chain (example question)
@@ -67,7 +67,7 @@ Only do slides we discussed in class
 
 ### 🗣 Business case study
 
-- [x] [[2024-12-09]] - BC Presentation 🔼 ✅ 2024-12-10
+- [x] [[_Giornaliera/2024-12-09\|2024-12-09]] - BC Presentation 🔼 ✅ 2024-12-10
 
 Max 6 people per group.
 Present 1 business case in class (20-25 min)
@@ -81,8 +81,8 @@ Presentation + questions 1 week in advance.
 
 | Parte           | Data           | Voto |
 | --------------- | -------------- | ---- |
-| BC presentation | [[2024-12-09]] | 9    |
-| Final exam      | [[2025-01-13]] | 8.6  |
+| BC presentation | [[_Giornaliera/2024-12-09\|2024-12-09]] | 9    |
+| Final exam      | [[_Giornaliera/2025-01-13\|2025-01-13]] | 8.6  |
 | Partacipation   |                | 10   |
 | **Grade**       |                | 8.8  |
 

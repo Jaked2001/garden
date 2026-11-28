@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/business-cases/pros-and-cons-of-the-strategic-alliance-la-bc-isc/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/business-cases/pros-and-cons-of-the-strategic-alliance-la-bc-isc/","dg-note-properties":{"aliases":null,"Tipo":null,"Stato":"🟢 Fatto","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Business Cases/06 - Laura Ashley - BC - ISC]]"],"Children":null,"Siblings":null,"tags":null,"Progetto":"LA-BC"}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Business Cases/Pros & Cons of the strategic alliance - LA BC - ISC\|Pros & Cons of the strategic alliance - LA BC - ISC]]

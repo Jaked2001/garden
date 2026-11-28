@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/assgm-mm/assgm-2-traffic-assignment-problem-mm/","dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"Es","Stato":"🟢 Fatto","PDF":null,"Data":"2024-12-04","Parents":["[[📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/assgm-mm/assgm-2-traffic-assignment-problem-mm/","dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"Es","Stato":"🟢 Fatto","PDF":null,"Data":"2024-12-04","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 

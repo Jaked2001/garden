@@ -4,7 +4,7 @@
 
 # [[Precision\|Precision]]
 
-```ad-Definizione
+```ad-definizione
 title: Precision
 
 **Precision** describes how minute a maeasure can be or how close togheter are estimates.

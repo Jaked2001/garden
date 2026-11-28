@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/quartile/","dg-note-properties":{"aliases":null,"Tipo":null,"Stato":null,"Parents":null,"Siblings":["[[Percentile\|Percentile]]"],"Children":["[[Median\|Median]]","[[Interquartile Range\|Interquartile Range]]"],"tags":null}}
+{"dg-publish":true,"permalink":"/quartile/","dg-note-properties":{"aliases":null,"Tipo":null,"Stato":null,"Parents":null,"Siblings":["[[Percentile]]"],"Children":["[[Median]]","[[Interquartile Range]]"],"tags":null}}
 ---
 
 # [[Quartile\|Quartile]]
@@ -8,7 +8,7 @@ Quartiles are special [[Percentile\|percentiles]]: the 1st quartile, $Q_{1}$, is
 
 To calculate quartiles, the data must be ordered from smallest to largest.
 
-```ad-Definizione
+```ad-definizione
 title: Quartile
 
 **Quartiles** divide ordered data into *quarters*.
@@ -42,7 +42,7 @@ Median is a number that measures the center of the data. It can be thought of as
 
 It separates ordered data into halves.
 
-```ad-Definizione
+```ad-definizione
 title: Median
 
 The **Median** is the value of a sample $X$ such that the probability of getting a value less than the median is equal to the prbability of getting a value greater than the median and is equal to 0.5.

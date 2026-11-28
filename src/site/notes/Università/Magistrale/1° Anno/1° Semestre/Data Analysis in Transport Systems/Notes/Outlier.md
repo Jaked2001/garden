@@ -5,7 +5,7 @@
 # [[Università/Magistrale/1° Anno/1° Semestre/Data Analysis in Transport Systems/Notes/Outlier\|Outlier]]
 
 
-```ad-Definizione
+```ad-definizione
 title: Outlier
 *According to [[Douglas Hawkins]]*
 
@@ -17,13 +17,13 @@ An **outlier** is an observation which deviates so much from the other observati
 
 ### Mild outlier
 
-```ad-Definizione
+```ad-definizione
 title: Mild Outlier
 
 $x_{0}$ is a **Mild [[#Outlier]]** if:
-$
+$$
 x_{0} \not\in \left[ Q1 - 1.5\,IQR; Q3 + 1.5 \, IQR\right]
-$
+$$
 
 
 ```

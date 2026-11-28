@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/workshop/eval-socio-economical-dossier-h-l15-e/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/workshop/eval-socio-economical-dossier-h-l15-e/","dg-note-properties":{"aliases":null,"Tipo":null,"Stato":"👁","Progetto":"GPE-DME","PDF":["[[Eval Socio Economical - Dossier H - L15E.pdf]]"],"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Workshop/Grand Paris Express Line 15 - DME]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Workshop/Eval Socio-Economical - Dossier H - L15E\|Eval Socio-Economical - Dossier H - L15E]]

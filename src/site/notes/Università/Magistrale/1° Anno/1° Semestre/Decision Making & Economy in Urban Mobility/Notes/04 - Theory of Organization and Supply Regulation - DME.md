@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/notes/04-theory-of-organization-and-supply-regulation-dme/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/notes/04-theory-of-organization-and-supply-regulation-dme/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"DME","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/💼 Decision making & Economy in Urban Mobility|💼 DME]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME\|04 - Theory of Organization and Supply Regulation - DME]]
@@ -13,14 +13,14 @@
 ### Levels of organization
 
 Every transportation system can be thought of being made up of 3 levels:
-- [[#Infrastructure level]]
-- [[#Info structure level]]
-- [[#Service level]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME#Infrastructure level\|#Infrastructure level]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME#Info structure level\|#Info structure level]]
+- [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME#Service level\|#Service level]]
 
 
 #### Infrastructure level
 
-```ad-Definizione
+```ad-definizione
 title: Infrastructure level
 
 The **infrastructure level** is the most material and physical part of a transportation system
@@ -33,7 +33,7 @@ The **infrastructure level** is the most material and physical part of a transpo
 
 #### Info structure level
 
-```ad-Definizione
+```ad-definizione
 title: Info structure
 
 The **info structure** is the part of the transportation system that ensures the safe and optimized use of the [[#Infrastructure level]].
@@ -49,7 +49,7 @@ It could be:
 
 #### Service level
 
-```ad-Definizione
+```ad-definizione
 title: Service level
 
 The **service level** is the part of a transportation system that touch the final consumer. It's what it purchased by the final consumer and is characterized by price, frequency and quality of service.
@@ -58,7 +58,7 @@ The **service level** is the part of a transportation system that touch the fina
 
 ### Coordination
 
-The 3 [[#Levels of organization]] can be articulated in several ways.
+The 3 [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME#Levels of organization\|#Levels of organization]] can be articulated in several ways.
 - Each level is managed by different operators
 - Same operators for 2 f the 3 individual levels
 - Different enterprises working together
@@ -67,7 +67,7 @@ The 3 [[#Levels of organization]] can be articulated in several ways.
 
 ### Perfect competition
 
-```ad-Definizione
+```ad-definizione
 title: Perfect competition
 
 A market with perfect competition has to meet the following criteria:
@@ -79,16 +79,16 @@ A market with perfect competition has to meet the following criteria:
 In a perfect competition, there are infinitly many agents all infinitly small.
 ```
 
-In reality though, there usually only is [[#Imperfect competition]]
+In reality though, there usually only is [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME#Imperfect competition\|#Imperfect competition]]
 
 ### Imperfect competition
 
-Imperfect competition is one where there is no [[#Perfect competition]]. There can be 3 types of imperfect competition:
+Imperfect competition is one where there is no [[Università/Magistrale/1° Anno/1° Semestre/Decision Making & Economy in Urban Mobility/Notes/04 - Theory of Organization and Supply Regulation - DME#Perfect competition\|#Perfect competition]]. There can be 3 types of imperfect competition:
 
 
 #### Monopolistic competition
 
-```ad-Definizione
+```ad-definizione
 title: Monopolistic competition
 
 In a **monopolistic competition** there are several agents making the same product but each have they're unique characteristic. (ex: many companies making phones, but the phones are all different).
@@ -98,7 +98,7 @@ In a **monopolistic competition** there are several agents making the same produ
 
 #### Oligopoly
 
-```ad-Definizione
+```ad-definizione
 title: Oligopoly
 
 In a **oligopoly** there are only a few agents providing the same product or service.
@@ -110,7 +110,7 @@ In a **oligopoly** there are only a few agents providing the same product or ser
 
 #### Monopoly
 
-```ad-Definizione
+```ad-definizione
 title: Monopoly
 
 In a **monopoly**, there is only 1 single agent providing one product or service

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/standard-normal-distribution/"}
+{"dg-publish":true,"permalink":"/standard-normal-distribution/","dg-note-properties":{"aliases":["z Distribution"],"Tipo":"ProbabilityDistribution","Stato":null,"Parents":["[[Normal distribution]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Standard Normal Distribution\|Standard Normal Distribution]]
@@ -14,12 +14,12 @@ The standard normal distribution is often used to estimate a [[Confidence Interv
 
 The [[Probability Density Function\|Probability Density Function]] for the standard normal distribution is:
 
-```ad-Teo
+```ad-teo
 title: Pdf for Standard Normal Distribution
 
-$
+$$
 f_{X}(x) = \frac{1}{\sqrt{2 \pi}}e^{\frac{x^{2}}{2}}
-$
+$$
 
 ```
 
@@ -34,7 +34,7 @@ skewness:: 1
 
 ## Statistical tables
 
-There are mainly 2 kind of statistical tables for the [[#Standard Normal Distribution]].
+There are mainly 2 kind of statistical tables for the [[Standard Normal Distribution#Standard Normal Distribution\|#Standard Normal Distribution]].
 
 ### Area from 0 to z
 
@@ -62,9 +62,9 @@ We want $\alpha = 0.05$. This means that we need a degree of confidence equal to
 For that value, we can see that in the first column we find 1.9 and in the first row we find 0.06.
 
 This means that our value of $z$ is
-$
+$$
 z = 1.96
-$
+$$
 
 ```
 
@@ -90,13 +90,13 @@ We look on the table for the cell containing the value $\frac{\alpha}{2}$ then r
 
 ```ad-example
 We want $\alpha = 0.05$. This means that we need a degree of confidence equal to 0.95 (95%). On the table we have to look for:
-$
+$$
 \frac{\alpha }{2}= \frac{0.05}{2} = 0.025
-$
+$$
 Ignoring the sign for now, we can see from the table that the unit and first decimal digit of $z$ are 1.9 and the second decimal digit is 0.06. Therefore,
-$
+$$
 z = 1.96
-$
+$$
 
 ```
 

@@ -4,12 +4,12 @@
 
 # [[Time-To-Collision (TTC)\|Time-To-Collision (TTC)]]
 
-```ad-Definizione
+```ad-definizione
 title: Time To Collision (TTC)
 
 The time that remains until a collision between two vehicles would have occured if the collision course and speed difference are maintained ([a time-based analysis of read user behaviour in normal and critical encounters](https://resolver.tudelft.nl/uuid:8fb40be7-fae1-4481-bc37-12a7411b85c7))
 
-**TTC** is the time until a colllision between the vehicles would occur if they kept their present course at their present rates ([[Università/Magistrale/Master Thesis/Literature/Intersection Safety Assessment Using Video-Based Traffic Conflict Analysis - The Case Study of Thailand\|Intersection Safety Assessment Using Video-Based Traffic Conflict Analysis - The Case Study of Thailand]])
+**TTC** is the time until a colllision between the vehicles would occur if they kept their present course at their present rates ([[Intersection Safety Assessment Using Video-Based Traffic Conflict Analysis - The Case Study of Thailand]])
 ```
 
 
@@ -45,9 +45,9 @@ TTC = 0 --> the vehicles have collided
 Car travelling at 90km/h (25 m/s). Approaching a truck at 36 km/h (10 m/s). Distance is 50 m. 
 
 $\Delta v = 15 \frac{m}{s}$
-$
+$$
 TTC = \frac{D}{\Delta v} = \frac{50}{15} = 3.3 \rm{s}
-$
+$$
 
 ```
 

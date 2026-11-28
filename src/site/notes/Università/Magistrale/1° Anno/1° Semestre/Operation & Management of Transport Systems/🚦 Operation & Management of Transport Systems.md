@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/operation-and-management-of-transport-systems/","tags":["UNI"],"dg-note-properties":{"aliases":["Operation & Management of Transport Systems","🚦 OMT"],"Materia":"OMT","Professore":"[[Francesc Soriguera\|Francesc Soriguera]]","Tipo":"Corso","Stato":"🟢","Voto":"9","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/operation-and-management-of-transport-systems/","tags":["UNI"],"dg-note-properties":{"aliases":["Operation & Management of Transport Systems","🚦 OMT"],"Materia":"OMT","Professore":"[[Francesc Soriguera]]","Tipo":"Corso","Stato":"🟢","Voto":"9","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/🚦 Operation & Management of Transport Systems\|🚦 Operation & Management of Transport Systems]]
@@ -57,16 +57,16 @@ During exam can only have 1 A4 sheet of **hand written** notes.
 
 ### Graded Assignments
 
-- [x] [[2024-10-21]] - Graded Assgm 1 ⏫ ✅ 2024-10-30
-- [x] [[2024-11-18]] - Graded Assgm 2 ⏫ ✅ 2024-11-18
-- [x] [[2024-12-10]] - **Graded Assgm 3** ⏫ ✅ 2024-12-12
-- [x] [[2024-12-16]] - **Graded Assgm 4** ⏫ ✅ 2024-12-16
+- [x] [[2024-10-21\|2024-10-21]] - Graded Assgm 1 ⏫ ✅ 2024-10-30
+- [x] [[_Giornaliera/2024-11-18\|2024-11-18]] - Graded Assgm 2 ⏫ ✅ 2024-11-18
+- [x] [[_Giornaliera/2024-12-10\|2024-12-10]] - **Graded Assgm 3** ⏫ ✅ 2024-12-12
+- [x] [[_Giornaliera/2024-12-16\|2024-12-16]] - **Graded Assgm 4** ⏫ ✅ 2024-12-16
 
 4 problems each worth 10%, But will only take the best 3.
 
 ### 🗣 Mini project
 
-- [x] [[2025-01-13]] - MP Presentation 🔼 ✅ 2025-01-12
+- [x] [[_Giornaliera/2025-01-13\|2025-01-13]] - MP Presentation 🔼 ✅ 2025-01-12
 
 - 30% - Calculation/accuracy
 - 40% - Presentation
@@ -79,7 +79,7 @@ Only 5 will perform live. The others will be evaluated in the office
  
 ### ✍️ Final
 
-- [x] [[2025-01-07]] - ❗️ **Final Exam** ⏫ ✅ 2025-01-07
+- [x] [[2025-01-07\|2025-01-07]] - ❗️ **Final Exam** ⏫ ✅ 2025-01-07
 
 **🕒 Time:** 15 min + 30 min + 60 min
 1. 26 True or False (15 min) - 26 points
@@ -103,10 +103,10 @@ Description:
 
 | Part           | Date           | Grade (/10) |
 | -------------- | -------------- | ----------- |
-| Graded Assgm 1 | [[2024-10-21]] | 10          |
-| Graded Assgm 2 | [[2024-11-18]] | 9           |
-| Graded Assgm 3 | [[2024-12-10]] | 10          |
-| Graded Assgm 4 | [[2024-12-16]] | 9           |
+| Graded Assgm 1 | [[2024-10-21\|2024-10-21]] | 10          |
+| Graded Assgm 2 | [[_Giornaliera/2024-11-18\|2024-11-18]] | 9           |
+| Graded Assgm 3 | [[_Giornaliera/2024-12-10\|2024-12-10]] | 10          |
+| Graded Assgm 4 | [[_Giornaliera/2024-12-16\|2024-12-16]] | 9           |
 | MiniProject    |                | 7.8         |
 | Final          |                | 8.3         |
 | **Grade**      |                | 9           |
@@ -120,7 +120,7 @@ ___
 
 | File                                                                                                                                                                                          | Tipo     | Stato       |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | ----------- |
-| [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Mini-Project/Mini Project presentation - OMT.md\|Mini Project presentation - OMT]]                    | Discorso | 🟡 Finire   |
+| [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Mini-Project/Mini Project presentation - OMT\|Mini Project presentation - OMT]]                    | Discorso | 🟡 Finire   |
 | [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/04 - Microscopic traffic flow modeling - OMT\|04 - Microscopic traffic flow modeling - OMT]] | T        | 🪶 Scrivere |
 
 { .block-language-dataview}

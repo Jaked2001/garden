@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/notes/01-introduction-to-trajectories-analysis-omt/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"OMT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[1 - Trajectories and space-time diagrams - OMT.pdf](/img/user/1%20-%20Trajectories%20and%20space-time%20diagrams%20-%20OMT.pdf)"],"Parents":["[[🚦 Operation & Management of Transport Systems|🚦 OMT]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/notes/01-introduction-to-trajectories-analysis-omt/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"OMT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[[1 - Trajectories and space-time diagrams - OMT.pdf]]"],"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/🚦 Operation & Management of Transport Systems|🚦 OMT]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -21,8 +21,8 @@ At that moment, the 3 friends have completed a basic cycle of their strategy, wh
 Solution: $v_{m} = 10 \,\rm \frac{km}{h}$
 
 
-![Introduction to trajectories Analysis 2024-10-01 18.15.47.excalidraw.png](/img/user/Excalidraw/Excalidraw-2/Introduction%20to%20trajectories%20Analysis%202024-10-01%2018.15.47.excalidraw.png)
-[[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-01 17.52.02.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-01 17.59.18.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-01 18.20.11.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-01 18.40.19.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-07 17.03.13.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-07 17.09.52.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-07 17.19.26.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-07 17.27.14.excalidraw\|🖋 Edit in Excalidraw]][[Excalidraw/Excalidraw-2/Introduction to trajectories Analysis 2024-10-07 17.38.34.excalidraw\|🖋 Edit in Excalidraw]]%%
+![[Introduction to trajectories Analysis 2024-10-01 18.15.47.excalidraw.png]]
+[[Introduction to trajectories Analysis 2024-10-01 17.52.02.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-01 17.59.18.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-01 18.20.11.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-01 18.40.19.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-07 17.03.13.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-07 17.09.52.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-07 17.19.26.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-07 17.27.14.excalidraw|🖋 Edit in Excalidraw]][[Introduction to trajectories Analysis 2024-10-07 17.38.34.excalidraw|🖋 Edit in Excalidraw]]%%
 
 $$
 q = \frac{m}{T} \qquad k = \frac{n}{L}

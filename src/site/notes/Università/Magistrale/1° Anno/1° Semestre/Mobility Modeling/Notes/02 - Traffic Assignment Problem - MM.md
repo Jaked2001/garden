@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/02-traffic-assignment-problem-mm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🟢 Fatto","Slide":["[2.2 - Traffic Assignment problem - MM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Notes/Allegati/2.2%20-%20Traffic%20Assignment%20problem%20-%20MM.pdf)","[2.3 - TAP formulation - MM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Mobility%20Modeling/Notes/Allegati/2.3%20-%20TAP%20formulation%20-%20MM.pdf)"],"PDF":null,"Parents":["[[📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/notes/02-traffic-assignment-problem-mm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"MM","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[2.2 - Traffic Assignment problem - MM.pdf]]","[[2.3 - TAP formulation - MM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/02 - Traffic Assignment Problem - MM\|02 - Traffic Assignment Problem - MM]]
@@ -11,7 +11,7 @@ We work under the following assumptions:
 - Users have **perfect information** on network conditions
 - Operational conditions on the network are stable during the period of time under analysis
 
-```ad-Teo
+```ad-teo
 title: Wardrop's equilibrium principle
 In a transportation network, to go from origin $p$ to destination $q$, travelers choose their routes unilaterally and flows split between different available routes $p \to q$, in a way such that, if a traveller would commute to another route, its own O-D trip time would be worse, while other users, also from $p \to q$, would benefit from this decision.
 ```
@@ -49,16 +49,16 @@ The Traffic Assignment Problem (TAP) can be written as follow:
 
 Minimize the total cumulative cost in the network subject to the usual network constraints (those that define the links and the demand). In maths terms:
 
-```ad-Teo
+```ad-teo
 title: Traffic Assignment problem
 
-$
+$$
 \min_{\mathbf{x}} f(\mathbf{x})
-$
+$$
 subjet to
-$
+$$
 \mathbf{A} \mathbf{x} = \mathbf{b}, \quad \mathbf{x} \ge 0
-$
+$$
 from which we get the solution $\mathbf{\hat{x}}$.
 
 ```

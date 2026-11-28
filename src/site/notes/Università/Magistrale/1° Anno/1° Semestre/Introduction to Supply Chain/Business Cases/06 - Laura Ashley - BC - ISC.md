@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/business-cases/06-laura-ashley-bc-isc/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/business-cases/06-laura-ashley-bc-isc/","dg-note-properties":{"aliases":["Laura Ashley BC"],"Materia":"ISC","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[[6 - Laura Ashley Business Case - ISC.pdf]]"],"Data":"2024-12-09","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/🚚 Introduction to Supply Chain|🚚 ISC]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Business Cases/06 - Laura Ashley - BC - ISC\|06 - Laura Ashley - BC - ISC]]

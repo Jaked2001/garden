@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/past-exams/2020-final-exam-mm-1/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Tipo":"Esame","Data":null,"Materia":"MM","Stato":"🟢 Fatto","PDF":[],"Parents":["[[📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/mobility-modeling/past-exams/2020-final-exam-mm-1/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Tipo":"Esame","Data":null,"Materia":"MM","Stato":"🟢 Fatto","PDF":[],"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 

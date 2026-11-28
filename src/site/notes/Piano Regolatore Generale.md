@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/piano-regolatore-generale/","tags":["Urbanistica"],"dg-note-properties":{"aliases":["PRG"],"Tipo":null,"Stato":null,"PDF":["[5. Piano Urbano Regolatore - Salzano.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/5.%20Piano%20Urbano%20Regolatore%20-%20Salzano.pdf)"],"Parents":["[[Legge 17 agosto 1942, n. 1150\|Legge 17 agosto 1942, n. 1150]]"],"Children":null,"Siblings":null,"tags":["Urbanistica"]}}
+{"dg-publish":true,"permalink":"/piano-regolatore-generale/","tags":["Urbanistica"],"dg-note-properties":{"aliases":["PRG"],"Tipo":null,"Stato":null,"PDF":["[[5. Piano Urbano Regolatore - Salzano.pdf]]"],"Parents":["[[Legge 17 agosto 1942, n. 1150]]"],"Children":null,"Siblings":null,"tags":["Urbanistica"]}}
 ---
 
 # [[Piano Regolatore Generale\|Piano Regolatore Generale]]
@@ -60,10 +60,10 @@ A livello comunale:
 
 ## Formazione del PRG
 
-```ad-Definizione
+```ad-definizione
 title: Formazione
 
-Si definisce **formazione** del [[Piano Regolatore Generale\|PRG]] l'intero procedimento nell'ambito del quale il piano, da intenzione e decisione, diventa un atto amministrativo vigente e operante (e non la mera redazione tecnica del piano)
+Si definisce **formazione** del [[Piano Regolatore Generale|PRG]] l'intero procedimento nell'ambito del quale il piano, da intenzione e decisione, diventa un atto amministrativo vigente e operante (e non la mera redazione tecnica del piano)
 
 ```
 

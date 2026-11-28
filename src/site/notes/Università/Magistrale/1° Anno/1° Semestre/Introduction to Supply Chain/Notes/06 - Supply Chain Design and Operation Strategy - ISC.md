@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/06-supply-chain-design-and-operation-strategy-isc/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"T","Stato":"🟠 Studiare","Slide":null,"PDF":null,"Parents":["[[🚚 Introduction to Supply Chain|🚚 ISC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/introduction-to-supply-chain/notes/06-supply-chain-design-and-operation-strategy-isc/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ISC","Tipo":"T","Stato":"🟠 Studiare","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/🚚 Introduction to Supply Chain|🚚 ISC]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Introduction to Supply Chain/Notes/06 - Supply Chain Design and Operation Strategy - ISC\|06 - Supply Chain Design and Operation Strategy - ISC]]
@@ -14,7 +14,7 @@ Strategies define what to do in the next 5, 10 maybe 15 years time.
 
 ## Business strategy
 
-```ad-Definizione
+```ad-definizione
 title: Business strategy
 
 Long term plan to reach your desired future state starting where you are, which actions/plans do you have to do to get your envision point
@@ -27,7 +27,7 @@ Long term plan to reach your desired future state starting where you are, which 
 ## Supply chain strategy
 
 
-```ad-Definizione
+```ad-definizione
 title: Business strategy
 
 Long term plan to reach your desired future state where SC is aligned contribute support and enable....
@@ -70,7 +70,7 @@ The definition of what we would like to be in the future or how would like to be
 
 #### Values
 
-```ad-Definizione
+```ad-definizione
 title: Values
 
 The deeply ingrained trends within the organization that are demostrated through the daily behavior of all of its employees

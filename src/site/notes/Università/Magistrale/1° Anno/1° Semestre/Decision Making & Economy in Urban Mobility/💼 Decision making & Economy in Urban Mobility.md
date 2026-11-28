@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/decision-making-and-economy-in-urban-mobility/","tags":["UNI"],"dg-note-properties":{"aliases":["💼 DME","Decision making & Economy in Urban Mobility"],"Materia":"DME","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"7.3","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/decision-making-and-economy-in-urban-mobility/decision-making-and-economy-in-urban-mobility/","tags":["UNI"],"dg-note-properties":{"aliases":["💼 DME","Decision making & Economy in Urban Mobility"],"Materia":"DME","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"7.3","Anno":1,"Semestre":1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -37,8 +37,8 @@ sort by description
 
 ## Evaluation Structure
 
-- [x] [[2024-12-04]] - P1 - **Partial Exam 1** (35%) ✅ 2024-12-05
-- [x] [[2025-01-17]] - P2 - **Partial Exam 2** (35%) ✅ 2025-01-18
+- [x] [[_Giornaliera/2024-12-04\|2024-12-04]] - P1 - **Partial Exam 1** (35%) ✅ 2024-12-05
+- [x] [[_Giornaliera/2025-01-17\|2025-01-17]] - P2 - **Partial Exam 2** (35%) ✅ 2025-01-18
 
 Workshop (30%)
 
@@ -50,7 +50,7 @@ Workshop (30%)
 
 ### 🗣 Workshop 
 
-- [x] [[2025-01-20]] - **Workshop delivery** (30%) ✅ 2025-01-20
+- [x] [[2025-01-20\|2025-01-20]] - **Workshop delivery** (30%) ✅ 2025-01-20
 
 Analyse a case in Urban Mobility (we can choose. We are given some examples).
 
@@ -77,7 +77,7 @@ Evaluate the case from a double perspective:
 
 | Parte     | Data           | Voto |
 | --------- | -------------- | ---- |
-| Partial   | [[2024-12-04]] | 6.75 |
+| Partial   | [[_Giornaliera/2024-12-04\|2024-12-04]] | 6.75 |
 | Final     |                | 7.75 |
 | Workshop  |                | 7.5  |
 | **GRADE** |                | 7.3  |

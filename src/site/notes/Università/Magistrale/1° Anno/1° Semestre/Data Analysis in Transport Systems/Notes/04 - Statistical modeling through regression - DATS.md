@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/data-analysis-in-transport-systems/notes/04-statistical-modeling-through-regression-dats/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"DATS","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[4.1 - Modeling through Regression - DATS.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Data%20Analysis%20in%20Transport%20Systems/Notes/Allegati/4.1%20-%20Modeling%20through%20Regression%20-%20DATS.pdf)"],"PDF":null,"Parents":["[[📊 Data Analysis in Transport Systems|📊 DATS]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/data-analysis-in-transport-systems/notes/04-statistical-modeling-through-regression-dats/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"DATS","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[4.1 - Modeling through Regression - DATS.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Data Analysis in Transport Systems/📊 Data Analysis in Transport Systems|📊 DATS]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Data Analysis in Transport Systems/Notes/04 - Statistical modeling through regression - DATS\|04 - Statistical modeling through regression - DATS]]
