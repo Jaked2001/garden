@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/decision-making-in-transport-and-mobility/assgnments/assgm-02-dmtm/","dg-note-properties":{"aliases":[],"Tipo":"Assgm","Materia":"DMTM","Stato":"🟢 Fatto","Data":"2025-12-15T13:00:00","PDF":["[1CM110_Assignment2.pdf](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q2/Decision%20Making%20in%20Transport%20and%20Mobility/Assgnments/Allegati/1CM110_Assignment2.pdf)"],"Parents":["[[🧩 Decision Making in Transport and Mobility|🧩 DMTM]]"],"Children":null,"Siblings":null,"tags":null,"Voto":"81/100"}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/decision-making-in-transport-and-mobility/assgnments/assgm-02-dmtm/","dg-note-properties":{"aliases":[],"Tipo":"Assgm","Materia":"DMTM","Stato":"🟢 Fatto","Data":"2025-12-15T13:00:00","PDF":["[[1CM110_Assignment2.pdf]]"],"Parents":["[[Università/Magistrale/2° Anno/Q2/Decision Making in Transport and Mobility/🧩 Decision Making in Transport and Mobility|🧩 DMTM]]"],"Children":null,"Siblings":null,"tags":null,"Voto":"81/100"}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q2/Decision Making in Transport and Mobility/Assgnments/Assgm 02 - DMTM\|Assgm 02 - DMTM]]

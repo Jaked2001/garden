@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/08-partecipazione/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/08-partecipazione/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/08 - Partecipazione\|08 - Partecipazione]]

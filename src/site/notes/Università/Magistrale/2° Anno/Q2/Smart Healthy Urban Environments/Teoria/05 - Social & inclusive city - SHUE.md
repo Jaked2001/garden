@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/smart-healthy-urban-environments/teoria/05-social-and-inclusive-city-shue/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SHUE","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[🛰️ Smart Healthy Urban Environments|🛰️ SHUE]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/smart-healthy-urban-environments/teoria/05-social-and-inclusive-city-shue/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SHUE","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q2/Smart Healthy Urban Environments/🛰️ Smart Healthy Urban Environments|🛰️ SHUE]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q2/Smart Healthy Urban Environments/Teoria/05 - Social & inclusive city - SHUE\|05 - Social & inclusive city - SHUE]]
@@ -29,7 +29,7 @@ Information age:
 
 ### Increasing loneliness
 
-[[SIRE]] commercials: showing the **unknowingly antisocial**. They try to make people aware of these issues: people that are alone without noticing it.
+[[SIRE\|SIRE]] commercials: showing the **unknowingly antisocial**. They try to make people aware of these issues: people that are alone without noticing it.
 
 ## Social cohesion
 
@@ -59,7 +59,7 @@ Very important for aging population.
 
 ## Loneliness and the built environment
 
-```ad-Definizione
+```ad-definizione
 title: Loneliness
 
 **Loneliness** is a situation experienced by the individual as one where there is an unpleasant or inadmissible lack of (quality of) certain relationships.

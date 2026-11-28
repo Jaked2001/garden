@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/smart-healthy-urban-environments/01-sustainable-transportation-and-gps-processing-shue/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SHUE","Tipo":"T","Stato":"🟢 Fatto","Slide":["[01 - Sustainable Transportation and GPS Processing - Slides - SHUE.pdf](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q2/Smart%20Healthy%20Urban%20Environments/Allegati/01%20-%20Sustainable%20Transportation%20and%20GPS%20Processing%20-%20Slides%20-%20SHUE.pdf)"],"PDF":null,"Parents":["[[🛰️ Smart Healthy Urban Environments|🛰️ SHUE]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/smart-healthy-urban-environments/01-sustainable-transportation-and-gps-processing-shue/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SHUE","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[01 - Sustainable Transportation and GPS Processing - Slides - SHUE.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q2/Smart Healthy Urban Environments/🛰️ Smart Healthy Urban Environments|🛰️ SHUE]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q2/Smart Healthy Urban Environments/01 - Sustainable Transportation and GPS processing - SHUE\|01 - Sustainable Transportation and GPS processing - SHUE]]
@@ -18,7 +18,7 @@ Goals:
 
 ### Sustainable transportation
 
-```ad-Definizione
+```ad-definizione
 title: Sustainable Transportation
 
 **Sustainable transportation** fulfil needs of present population without comprising needs of future popoulations.
@@ -38,7 +38,7 @@ This is necessary because there is an increasing impact of transport on economy,
 	- Generate the money needed to support other two pillars: guarantee economic prosperity
 
 Tools:
-- [[Sustainable Urban Mobility Plan]]s (SUMPs)
+- [[Sustainable Urban Mobility Plan\|Sustainable Urban Mobility Plan]]s (SUMPs)
 	- Needed to create a sustainable urban transport system based on existing planning practice covering the mobility needs of individuals today and in the future
 
 There are 12 objectives:
@@ -61,7 +61,7 @@ https://www.mccourier.com
 
 ### Smart mobility
 
-```ad-Definizione
+```ad-definizione
 title: Smart mobility
 
 **Smartness** includes monitoring, controlling, and optimizing to bring in efficiency and bottom-line benefits as well as environmental improvements

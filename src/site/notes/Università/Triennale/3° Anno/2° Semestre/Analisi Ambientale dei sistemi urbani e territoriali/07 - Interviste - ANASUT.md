@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/07-interviste-anasut/","tags":["UNI","UNI/ANASUT"],"dg-note-properties":{"aliases":null,"Tipo":"T","Stato":"🟢 Fatto","Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"Materia":"ANASUT","Slide":["[[7. Interviste - slide - ANASUT.pdf]]"],"PDF":null,"tags":["UNI","UNI/ANASUT"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/07-interviste-anasut/","tags":["UNI","UNI/ANASUT"],"dg-note-properties":{"aliases":null,"Tipo":"T","Stato":"🟢 Fatto","Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"Materia":"ANASUT","Slide":["[[7. Interviste - slide - ANASUT.pdf]]"],"PDF":null,"tags":["UNI","UNI/ANASUT"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/07 - Interviste - ANASUT\|07 - Interviste - ANASUT]]

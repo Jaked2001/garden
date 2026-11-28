@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/04-dinamica-dei-veicoli-vit/"}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/04-dinamica-dei-veicoli-vit/","dg-note-properties":{"aliases":["4. Dinamica dei veicoli","Dinamica dei Veicoli"],"Materia":"VIT","Tipo":"T","Stato":"🟢 Fatto","PDF":["[[4. Dinamica dei Veicoli - VIT.pdf]]"],"Slide":["[[4. Dinamica dei veicoli - Slide - VIT.pdf]]"],"Parents":["[[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/🚲 Veicoli e impianti di trasporto]]"]}}
 ---
 
 
@@ -62,12 +62,12 @@ T_{1} + T_{2} = m \frac{v^{2}}{R} \le \varphi(R_{1}+R_{2})
 $$
 Da cui si ottiene il **limite** imposto alla velocità dallo **sbandamento**:
 
-```ad-Teo
+```ad-teo
 title: Limite allo sbandamento - senza sovralzo
 
-$
+$$
 \frac{v^{2}}{R} \le \varphi g
-$
+$$
 
 ```
 
@@ -79,7 +79,7 @@ R_{1} = P \left( \dfrac{1}{2} - \dfrac{v^{2}h}{Rsg} \right) \\
 R_{2} = P \left( \dfrac{1}{2} + \dfrac{v^{2}h}{Rsg} \right)
 \end{cases}
 $$
-da cui si evince che il carico aumenta all'esterno e diminuisce all'interno. Occorre quindi imporre un ulteriore limite, al fine di evitare il [[#Stabilità al ribaltamento - senza sovralzo|ribaltamento]]
+da cui si evince che il carico aumenta all'esterno e diminuisce all'interno. Occorre quindi imporre un ulteriore limite, al fine di evitare il [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/04 - Dinamica dei veicoli - VIT#Stabilità al ribaltamento - senza sovralzo\|ribaltamento]]
 
 ### Stabilità al ribaltamento - senza sovralzo
 
@@ -103,12 +103,12 @@ $$
 $$
 Si osservi che $\dfrac{s}{2h}$ può essere riscritto come la tangente dell'angolo $\alpha$:
 
-```ad-Teo
+```ad-teo
 title: Limite al ribaltamento - senza sovralzo
 
-$
+$$
 \frac{v^{2}}{R} \le g\tan\alpha 
-$
+$$
 
 ```
 
@@ -116,12 +116,12 @@ $
 
 ![Schermata 2024-02-06 alle 16.13.36.png](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/Schermata%202024-02-06%20alle%2016.13.36.png)
 
-```ad-Teo
+```ad-teo
 title: Limite allo sbandamento - con sovralzo
 
-$
+$$
 \frac{v^{2}}{R} \le g\varphi \frac{1+ \tan\left( \frac{\gamma}{\varphi} \right)}{1- \varphi\tan\left( \gamma \right)}
-$
+$$
 
 ```
 
@@ -131,18 +131,18 @@ $
 
 ![Schermata 2024-02-06 alle 16.13.36.png](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/Schermata%202024-02-06%20alle%2016.13.36.png)
 
-```ad-Teo
+```ad-teo
 title: Limite allo sbandamento - con sovralzo
 
-$
+$$
 \frac{v^{2}}{R} \le g \tan(\alpha+\gamma)
-$
+$$
 
 ```
 
 ## Sovralzo
 
-```ad-Definizione
+```ad-definizione
 title: Sovralzo
 
 Il **sovralzo** è una sopraelevazione della rotaia esterna rispetto a quella interna. In curva si realizza elevando la quota della rotaia esterna in modo che la forza peso possa compensare la forza centrifuga.
@@ -174,7 +174,7 @@ Fissato il valore massimo di accelerazione non compensata che può subire un pas
 $$
 v = \sqrt{a_{nc} + g \frac{h}{s}} \cdot \sqrt{R}
 $$
-Sulla base di queste considerazioni, in funzione dell'accelerazione max che il treno può subire, si definisce il [[#Rango]] del treno.
+Sulla base di queste considerazioni, in funzione dell'accelerazione max che il treno può subire, si definisce il [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/04 - Dinamica dei veicoli - VIT#Rango\|#Rango]] del treno.
 
 ### Rango
 
@@ -190,7 +190,7 @@ I treni ad assetto variabile permettono infatti l'inclinazione di un ulteriore a
 
 ## Stabilità allo svio
 
-In ferrovia, più che alla [[#Stabilità a sbandamento e ribaltamento|stabilità allo sbandamento]] si è interessati alla stabilità allo svio.
+In ferrovia, più che alla [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/04 - Dinamica dei veicoli - VIT#Stabilità a sbandamento e ribaltamento\|stabilità allo sbandamento]] si è interessati alla stabilità allo svio.
 Nella [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/03 - Architettura dei veicoli ferroviari - VIT#Ruota Ferroviaria\|ruota ferroviaria]] infatti il bordino rappresenta un fine corsa nello spostamento laterale della [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/03 - Architettura dei veicoli ferroviari - VIT#Sala montata\|sala montata]].
 
 ![Schermata 2024-02-06 alle 16.53.13.png](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/Schermata%202024-02-06%20alle%2016.53.13.png)
@@ -238,11 +238,11 @@ Y \cos{\beta} - Q\sin\beta \ge f
 $$
 la quale può essere espressa nella forma:
 
-```ad-Teo
+```ad-teo
 title: Formula di Pochet-Nadal
-$
+$$
 \frac{Y}{Q} \le \frac{\tan\beta-f}{1+f \tan\beta}
-$
+$$
 dove $\frac{Y}{Q}$ è detto **coefficiente di svio**
 ```
 
@@ -330,52 +330,13 @@ Nelle auto tradizionali il rapporto $\alpha$ è fisso e imposto dal costruttore.
 
 ![04 - Dinamica dei veicoli - VIT 2024-02-07 16.32.29.excalidraw.png](/img/user/Excalidraw/04%20-%20Dinamica%20dei%20veicoli%20-%20VIT%202024-02-07%2016.32.29.excalidraw.png)
 
-
-In celeste è mostrato l'andamento della decelerazione massima idealmente ottenibile quando il coefficiente di aderenza reale ($\varphi$) coincide con quello di progetto ($\varphi_{p}$)
-
-- $\varphi<\varphi_{p}$ - decelerazione limitata dall'asse posteriore: slitta prima
-- $\varphi>\varphi_{p}$ - decelerazione limitata dall'asse anteriore
-
-Nella realtà quindi la decelerazione effettiva risulta sempre minore rispetto alla teorica massima ottenibile.
-
-Per ovviare a questo problema ci sono dispositivi che **modificano dinamicamente il rapporto di frenatura**.
-
-Un ulteriore problema è dovuto allo squilibrio dei carichi generato dal **rallentamento delle masse rotanti**. Anche l'enegia di queste masse va dissipata dai freni. Non ha effetto sull'aderenza ma per l'equilibrio va considerata nel calcolo di $\alpha$.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-___
-___
-___
-- [?] Il pendolante, trascurando il problema dell'interoperabilità dell'infrastruttura, permetterebbe sovralzi maggiori?
-- [ ] Vedere deragliamento AV Spagna (santiago de compostela)
-
-metropolitana di norimberga, automatica, non ha le porte di banchina ma ha laser che individuano ostacoli sui binari e mandano in frenatura il treno.
-
-
+[[_Giornaliera/2023-11-09\|2023-11-09]] - [[Personale/Contatti/Luca Rizzetto\|Luca Rizzetto]]
+![[Recording 20231109182610.webm\|Recording 20231109182610.webm]]
+%%
 
 - [?] Stiamo lavorando sempre senza altre resistenza?
 
-[[4. Dinamica dei Veicoli - VIT.pdf#page=10&selection=153,0,153,26|4. Dinamica dei Veicoli - VIT, page 10]]
+[4. Dinamica dei Veicoli - VIT, page 10](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/4.%20Dinamica%20dei%20Veicoli%20-%20VIT.pdf)
 Passando da rettilineo (acc centripeta = 0), in curva c'è accelarazione. Se passiamo direttamente in curva avremmo una variazione di acc. nel tempo praticmaente infinito portando a disconfort molto alto. Il raggio della curva a livello planimetrico non è direttamente pari a R ma passa gradualmente.
 Ci sono dei raccordi planimetrici. In ambito stradale di solito si usa la clodoide. In campo ferroviario la parabola cubica.
 Nel caso ferroviario servirebbe anche un raccordo altimetrico per raccordare il sovralzo. 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/fondamenti-di-geotecnica/fondamenti-di-geotecnica/"}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/fondamenti-di-geotecnica/fondamenti-di-geotecnica/","dg-note-properties":{"aliases":["Geotecnica","Fondamenti di Geotecnica"],"Materia":"Geotecnica","Tipo":"Corso","Voto":"30","Stato":"🟢","Anno":3,"Semestre":1,"CFU":9,"Professore":"[[Personale/Contatti/Salvatore Miliziano]]","Parents":["[[Università/Esami]]"],"Laurea":"Triennale"}}
 ---
 
 
@@ -15,14 +15,14 @@
 🅿️ Programma: [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Programma - Fondamenti di Geotecnica\|Programma - Fondamenti di Geotecnica]]
 
 📚 Libri: 
-- [[toaz.info-lancellotta-geotecnica-1987pdf-pr_d524a0b21aaa5a835f0380136a046aeb (1).pdf|Lancellotta R. - Geotecnica, ed. Zanichelli; ed. 1987]] (capitoli 1, 2 e 3)
+- [Lancellotta R. - Geotecnica, ed. Zanichelli; ed. 1987](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Fondamenti%20di%20Geotecnica/allegati/toaz.info-lancellotta-geotecnica-1987pdf-pr_d524a0b21aaa5a835f0380136a046aeb%20(1).pdf) (capitoli 1, 2 e 3)
 	- Solo la prima parte riguardante le prime lezioni
 - Dispense
 	- [[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Comportamento meccanico delle terre - Miliziano.pdf\|Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Comportamento meccanico delle terre - Miliziano.pdf]]
 	- [[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Processi di Consolidazione - De Lillis.pdf\|Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Processi di Consolidazione - De Lillis.pdf]]
-	- [[Prove di Laboratorio - Dispensa - Geotecnica 1.pdf]]
+	- [Prove di Laboratorio - Dispensa - Geotecnica 1.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Fondamenti%20di%20Geotecnica/allegati/Prove%20di%20Laboratorio%20-%20Dispensa%20-%20Geotecnica%201.pdf)
 - Miliziano S. - Moti di filtrazione, ed. Hevelius ([pdf](<[[Moti di filtrazione - Miliziano.pdf]]>))
-[[Moti di filtrazione - Miliziano.pdf]]
+[Moti di filtrazione - Miliziano.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Fondamenti%20di%20Geotecnica/allegati/Moti%20di%20filtrazione%20-%20Miliziano.pdf)
 
 Avremo come compito principale di studiare dal punto di vista sperimentale il comportamento dei terreni.
 
@@ -51,7 +51,7 @@ Tutti i lunedì: Esercitazioni.
 ```ad-attention
 title: Date esami
 
-- [[_Giornaliera/2024-01-16\|2024-01-16]]: I appello
+- [[2024-01-16]]: I appello
 - [[2024-02-23]]: II appello
 
 ```
@@ -60,8 +60,8 @@ title: Date esami
 
 ## Struttura esame
 
-- Una prova [[#✍️ Scritto|scritta]] necessario per l'orale
-- Prova [[#🗣 Orale]]
+- Una prova [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/🪨 Fondamenti di Geotecnica#✍️ Scritto\|scritta]] necessario per l'orale
+- Prova [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/🪨 Fondamenti di Geotecnica#🗣 Orale\|#🗣 Orale]]
 
 ### ✍️ Scritto
 
@@ -106,17 +106,17 @@ ___
 | File                                                                                                                                                                                                                                  | Stato             | PDF                                                                                                                                                                                                                                                |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/00. Caratteristiche generali delle terre\|00. Caratteristiche generali delle terre]]                                                                   | 🟢 Fatto          | \-                                                                                                                                                                                                                                                 |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/01. Meccanica del continuo\|01. Meccanica del continuo]]                                                                                               | 🟢 Fatto          | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/allegati/Comportamento meccanico delle terre - Miliziano.pdf\\|Comportamento meccanico delle terre - Miliziano.pdf]]</li></ul>                                   |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/01. Meccanica del continuo\|01. Meccanica del continuo]]                                                                                               | 🟢 Fatto          | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/allegati/Comportamento meccanico delle terre - Miliziano.pdf\|Comportamento meccanico delle terre - Miliziano.pdf]]</li></ul>                                   |
 | [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/Moti di filtrazione/02. Moti di Filtrazione\|02. Moti di Filtrazione]]                                                                                 | 🟢 Fatto          | <ul><li>[[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/Moti di filtrazione/allegati/Moti di filtrazione - Miliziano.pdf\\|Moti di filtrazione - Miliziano.pdf]]</li></ul>                                             |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/03. Legame costitutivo - appunti\|03. Legame costitutivo - appunti]]                                                                                   | 🪶 Scrivere       | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 26 selection 2 0 6 14\\|Comportamento meccanico delle terre - Miliziano, page 26]]</li></ul>           |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/03. Legame costitutivo - studio\|03. Legame costitutivo - studio]]                                                                                     | 🟢 Fatto          | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 26 selection 2 0 6 14\\|Comportamento meccanico delle terre - Miliziano, page 26]]</li></ul>           |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/03. Legame costitutivo - appunti\|03. Legame costitutivo - appunti]]                                                                                   | 🪶 Scrivere       | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 26 selection 2 0 6 14\|Comportamento meccanico delle terre - Miliziano, page 26]]</li></ul>           |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/03. Legame costitutivo - studio\|03. Legame costitutivo - studio]]                                                                                     | 🟢 Fatto          | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 26 selection 2 0 6 14\|Comportamento meccanico delle terre - Miliziano, page 26]]</li></ul>           |
 | [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/Moti di filtrazione/03. Processi di Consolidazione\|03. Processi di Consolidazione]]                                                                   | 🟢 Fatto          | <ul><li>[[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/Moti di filtrazione/allegati/Processi di Consolidazione - De Lillis 2.pdf\\|Processi di Consolidazione - De Lillis 2.pdf]]</li></ul>                           |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04. Evidenze sperimentali del comportamento meccanico delle terre\|04. Evidenze sperimentali del comportamento meccanico delle terre]]                 | 🟡 Finire         | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 35 selection 2 0 15 2\\|Comportamento meccanico delle terre - Miliziano, page 35]]</li></ul>   |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04.1 - Prova edometrica\|04.1 - Prova edometrica]]                                                                                                     | 🟢 Fatto          | <ul><li>[[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Prove di Laboratorio - Dispensa - Geotecnica 1.pdf#page 2 selection 2 0 4 10\\|Prove di Laboratorio - Dispensa - Geotecnica 1, page 2]]</li></ul>             |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04.2 - Prova di Taglio diretto\|04.2 - Prova di Taglio diretto]]                                                                                       | 🟢 Fatto          | <ul><li>[[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Prove di Laboratorio - Dispensa - Geotecnica 1.pdf#page 19 selection 2 0 8 7\\|Prove di Laboratorio - Dispensa - Geotecnica 1, page 19]]</li></ul>            |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04.3 - Prova di Compressione Triassiale\|04.3 - Prova di Compressione Triassiale]]                                                                     | 🟢 Fatto          | <ul><li>[[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/allegati/Prove di Laboratorio - Dispensa - Geotecnica 1.pdf#page 31 selection 2 0 4 10\\|Prove di Laboratorio - Dispensa - Geotecnica 1, page 31]]</li></ul>           |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04. Evidenze sperimentali del comportamento meccanico delle terre\|04. Evidenze sperimentali del comportamento meccanico delle terre]]                 | 🟡 Finire         | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 35 selection 2 0 15 2\|Comportamento meccanico delle terre - Miliziano, page 35]]</li></ul>   |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04.1 - Prova edometrica\|04.1 - Prova edometrica]]                                                                                                     | 🟢 Fatto          | <ul><li>[Prove di Laboratorio - Dispensa - Geotecnica 1, page 2](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Fondamenti%20di%20Geotecnica/allegati/Prove%20di%20Laboratorio%20-%20Dispensa%20-%20Geotecnica%201.pdf)</li></ul>             |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04.2 - Prova di Taglio diretto\|04.2 - Prova di Taglio diretto]]                                                                                       | 🟢 Fatto          | <ul><li>[Prove di Laboratorio - Dispensa - Geotecnica 1, page 19](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Fondamenti%20di%20Geotecnica/allegati/Prove%20di%20Laboratorio%20-%20Dispensa%20-%20Geotecnica%201.pdf)</li></ul>            |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/04.3 - Prova di Compressione Triassiale\|04.3 - Prova di Compressione Triassiale]]                                                                     | 🟢 Fatto          | <ul><li>[Prove di Laboratorio - Dispensa - Geotecnica 1, page 31](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Fondamenti%20di%20Geotecnica/allegati/Prove%20di%20Laboratorio%20-%20Dispensa%20-%20Geotecnica%201.pdf)</li></ul>           |
 | [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/05. Comportamento meccanico delle terre a piccoli livelli di deformazione\|05. Comportamento meccanico delle terre a piccoli livelli di deformazione]] | 🟢 Fatto/scrivere | \-                                                                                                                                                                                                                                                 |
-| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/05. Risoluzione di problemi al finito\|05. Risoluzione di problemi al finito]]                                                                         | 🪶🟡 Scrivere     | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 104 selection 2 0 5 13\\|Comportamento meccanico delle terre - Miliziano, page 104]]</li></ul> |
+| [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/05. Risoluzione di problemi al finito\|05. Risoluzione di problemi al finito]]                                                                         | 🪶🟡 Scrivere     | <ul><li>[[Università/2° anno/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunti/allegati/Comportamento meccanico delle terre - Miliziano.pdf#page 104 selection 2 0 5 13\|Comportamento meccanico delle terre - Miliziano, page 104]]</li></ul> |
 
 { .block-language-dataview}
 

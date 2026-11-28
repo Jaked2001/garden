@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/02-urbanistica-anasut/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/02-urbanistica-anasut/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Tipo":"T","Stato":"🟢 Fatto","Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"Materia":"ANASUT","Slide":["[[2 - Urbanistica - slide - ANASUT.pdf]]"],"PDF":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT\|02 - Urbanistica - ANASUT]]
@@ -9,25 +9,12 @@
 
 ![2024-03-07 - ASSENTE.excalidraw.png](/img/user/Excalidraw/2024-03-07%20-%20ASSENTE.excalidraw.png)
 
+[[_Giornaliera/2024-03-12\|2024-03-12]] - [[Personale/Contatti/Giovanni Attili\|Giovanni Attili]]
+🎤 [[Recording 20240312131900.webm\|Recording 20240312131900.webm]]
+%%
 
 
-L'urbanistica consiste in Analisi e Progettazione
-
-L'**analisi** è la disciplina del produrre [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/00 - Inizio ANASUT#Conoscenza\|conoscenza]] del [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/01 - Ruolo dell'analisi nella pianificazione urbana e territoriale - ANASUT#Territorio\|territorio]]. Uno studio necessario a produrre azioni trasformative.
-
-Le trasformazioni tentano di avvicinare lo stato attuale ad uno *stato desiderabile*.
-
-Si deve pertanto individuare cosa ci allontana da tale situazione. 
-
-La **progettazione** è l'insieme delle azioni trasformative che regolano la possibilità della vita all'interno della città
-
-
-L'**obiettivo** dell'urbanistica è la migliorazione della qualità della vita.
-
-
-
-
-```ad-Definizione
+```ad-definizione
 title: Urbanistica
 
 Disciplina che deve conoscere quali sono le caratteristiche del territorio.
@@ -41,16 +28,16 @@ Disciplina intrinsecamente trasformativa: vuole migliorare la qualità della vit
 ## Definizione di urbanistica
 
 Esistono una molteplicità di definizioni di urbanistica che vengono di seguito riportate:
-- [[#Urbanistica secondo Astengo]]
-- [[#Urbanistica secondo Quaroni]]
-- [[#Urbanistica secondo Secchi]]
-- [[#Urbanistica secondo Treccani]]
-- [[#Urbanistica secondo Gabellini]]
-- [[#Urbanistica secondo Gaudo]]
+- [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT#Urbanistica secondo Astengo\|#Urbanistica secondo Astengo]]
+- [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT#Urbanistica secondo Quaroni\|#Urbanistica secondo Quaroni]]
+- [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT#Urbanistica secondo Secchi\|#Urbanistica secondo Secchi]]
+- [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT#Urbanistica secondo Treccani\|#Urbanistica secondo Treccani]]
+- [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT#Urbanistica secondo Gabellini\|#Urbanistica secondo Gabellini]]
+- [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/02 - Urbanistica - ANASUT#Urbanistica secondo Gaudo\|#Urbanistica secondo Gaudo]]
 
 Facendo una sintesi di tutte queste definizioni possiamo dire, dell'urbanistica:
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica
 
 L'urbanistica è la scienza che studia i **fenomeni urbani** nella loro complessa interezza. 
@@ -80,7 +67,7 @@ Essa specifica in che modo avviene la trasformazione, sotto gli aspetti
 
 [[Personale/Contatti/Giovanni Astengo\|Giovanni Astengo]]
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica secondo Astengo (1966)
 
 L'**urbanistica** è *la scienza che studia i fenomeni urbani in tutti i loro aspetti* avendo come proprio fine *la pianificazione del loro sviluppo storico*, sia attraverso l'interpretazione, il riordinamento, il risanamento, l'adattamento di aggregfati urbani già esistenti e *la disciplina della loro crescita*, sia attraverso l'eventuale progettazione di nuovi aggregati, sia infine attraverso la riforma e l'organizzazione ex novo dei sistemi di raccordo degli aggregati con l'ambiente naturale.
@@ -99,7 +86,7 @@ Nel '66 viene posta l'attenzione su come raccordare gli aggregati urbani con l'a
 
 [[Ludovico Quaroni\|Ludovico Quaroni]]
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica secondo Ludovico Quaroni (1969)
 
 Per Quaroni, l'**Urbanistica** è *la disciplina che studia il fenomeno urbano nella sua complessa interezza*, onde fornire su di esso dati conoscitivi interessanti, i singoli suoi aspetti e le recirproche loro interazioni, *perché possano eventualmente venire utilizzati per meglio orientare le molte azioni di carattare politico, legislativo, amministrativo e tecnico* che continuamente vengono a modificare la realtà di un territorio
@@ -120,7 +107,7 @@ Specifica in che modo può avvenire l'azione trasformativa, attraverso dispositi
 
 [[Bernardo Secchi\|Bernardo Secchi]]
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica secondo Secchi (2000)
 
 Secondo [[Bernardo Secchi]] l'**urbanistica** si occupa delle trasformazioni del territorio, dei modi nei quali avvengono e sono avvenute, dei soggetti che le promuovono, delle loro interazioni, delle tecniche che utilizzano , dei risultati che si attendono, degli esiti che ne conseguono, dei problemi che, di volta in volta, sollevano inducendo a nuove trasformazioni.
@@ -133,7 +120,7 @@ La trasformazione avviene attraverso energie più o meno formali sia dall'alto c
 
 [[Enciclopedia Treccani\|Enciclopedia Treccani]]
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica secondo Enciclopedia Treccani
 
 L’insieme delle misure tecniche, amministrative, economiche finalizzate al [controllo](https://www.treccani.it/enciclopedia/controllo/) e all’[organizzazione](https://www.treccani.it/enciclopedia/organizzazione/) dell’habitat urbano.
@@ -153,7 +140,7 @@ Analisi per progettare la trasformazione dello spazio fisico.
 
 [[Patrizia Gabellini\|Patrizia Gabellini]]
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica seconndo Gabellini
 
 Per [[Patrizia Gabellini]] l'**Urbanistica** è il [[#Sapere Pratico]] applicato al [[#Progetto di trasformazione]] di uno specifico territorio urbanizzato 
@@ -179,7 +166,7 @@ La pratica ha la sua dignità e i suoi eroi, può anche portare alla saggezza, m
 
 [[Giovanni Gaudo\|Giovanni Gaudo]] - Ass. urbanistica Roma, docente di Urbanistica a Roma Tre
 
-```ad-Definizione
+```ad-definizione
 title: Urbanistica secodno Giovanni Gaudo
 
 Secondo [[Giovanni Gaudo]] l'**Urbanistica** consiste nel *progettare il miglior adattamento possibile tra spazio e società* per il benessere di quest'utlimo

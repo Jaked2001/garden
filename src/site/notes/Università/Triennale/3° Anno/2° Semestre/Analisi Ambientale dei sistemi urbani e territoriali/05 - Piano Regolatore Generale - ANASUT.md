@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/05-piano-regolatore-generale-anasut/","dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[5 - Piano Regolatore Generale - slide - ANASUT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/5%20-%20Piano%20Regolatore%20Generale%20-%20slide%20-%20ANASUT.pdf)"],"PDF":["[5. Piano Urbano Regolatore - Salzano.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/5.%20Piano%20Urbano%20Regolatore%20-%20Salzano.pdf)"],"Parents":null,"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/05-piano-regolatore-generale-anasut/","dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[5 - Piano Regolatore Generale - slide - ANASUT.pdf]]"],"PDF":["[[5. Piano Urbano Regolatore - Salzano.pdf]]"],"Parents":null,"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/05 - Piano Regolatore Generale - ANASUT\|05 - Piano Regolatore Generale - ANASUT]]
@@ -89,10 +89,10 @@ A livello comunale:
 
 ## Formazione del PRG
 
-```ad-Definizione
+```ad-definizione
 title: Formazione
 
-Si definisce **formazione** del [[Piano Regolatore Generale\|PRG]] l'intero procedimento nell'ambito del quale il piano, da intenzione e decisione, diventa un atto amministrativo vigente e operante (e non la mera redazione tecnica del piano)
+Si definisce **formazione** del [[Piano Regolatore Generale|PRG]] l'intero procedimento nell'ambito del quale il piano, da intenzione e decisione, diventa un atto amministrativo vigente e operante (e non la mera redazione tecnica del piano)
 
 ```
 

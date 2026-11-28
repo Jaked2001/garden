@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/smart-healthy-urban-environments/teoria/04-green-city-and-virtual-reality-shue/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/smart-healthy-urban-environments/teoria/04-green-city-and-virtual-reality-shue/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SHUE","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q2/Smart Healthy Urban Environments/🛰️ Smart Healthy Urban Environments|🛰️ SHUE]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q2/Smart Healthy Urban Environments/Teoria/04 - Green city & Virtual Reality - SHUE\|04 - Green city & Virtual Reality - SHUE]]
@@ -9,12 +9,12 @@
 ## Relevance of urban green
 
 ![04 - Green city & Virtual Reality 2025-12-03 13.37.03.excalidraw.png](/img/user/Excalidraw/04%20-%20Green%20city%20&%20Virtual%20Reality%202025-12-03%2013.37.03.excalidraw.png)
-%%[[04 - Green city & Virtual Reality 2025-12-03 13.37.03.excalidraw.md|🖋 Edit in Excalidraw]]%%
+
 
 ## Urban green definitions
 
 
-```ad-Definizione
+```ad-definizione
 title: Urban greenspace
 For al lnatural spaces in cities, mostly including water bodies
 
@@ -22,7 +22,7 @@ For al lnatural spaces in cities, mostly including water bodies
 
 More accurate:
 
-```ad-Definizione
+```ad-definizione
 title: Urban green
 
 All natural areas and elements in cities:
@@ -97,7 +97,7 @@ We could use different locations with different conditions. There are still some
 - Different background (visual, sound, street activity, possibly weather)
 - Different route to location
 
-A possible solution is making use of technology: [[Virtual Reality|VR]]. It can't measure every aspect (temperature) but it keeps every condition consistent.
+A possible solution is making use of technology: [[Virtual Reality\|VR]]. It can't measure every aspect (temperature) but it keeps every condition consistent.
 - Easy to change conditions
 - Full control of different conditions
 
@@ -119,7 +119,7 @@ A possible solution is making use of technology: [[Virtual Reality|VR]]. It can'
 		- A mix of all above
 
 
-```ad-Definizione
+```ad-definizione
 title: VE, VR and AR
 - **VE**: **Virtual environment**: a computer generated environment
 - **VR**: **Virtual Reality**: a VE with interactivity

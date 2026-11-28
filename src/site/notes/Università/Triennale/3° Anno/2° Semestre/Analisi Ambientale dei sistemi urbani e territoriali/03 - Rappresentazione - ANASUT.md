@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/03-rappresentazione-anasut/","tags":["UNI","UNI/ANASUT"],"dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[3 - Rappresentazioni - slide - ANASUT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/3%20-%20Rappresentazioni%20-%20slide%20-%20ANASUT.pdf)"],"PDF":null,"Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"tags":["UNI","UNI/ANASUT"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/03-rappresentazione-anasut/","tags":["UNI","UNI/ANASUT"],"dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[3 - Rappresentazioni - slide - ANASUT.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"tags":["UNI","UNI/ANASUT"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/03 - Rappresentazione - ANASUT\|03 - Rappresentazione - ANASUT]]
@@ -54,7 +54,7 @@ Le rappresentazioni parziali sono intrinsecamente politiche. Il nostro sguardo, 
 
 ## Rappresentare
 
-```ad-Teo
+```ad-teo
 title: Etimologia di Rappresentare
 **Rappresentare** deriva da *re praesentare* = rendere presente ciò che è assente
 ```
@@ -84,7 +84,7 @@ Gli uomini non hanno mai abitato il mondo ma sempre e solo la descrizione che di
 ```ad-quote
 title: De Matteis
 
-Le rappresentazioni cambiano il [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/01 - Ruolo dell'analisi nella pianificazione urbana e territoriale - ANASUT#Territorio\|territorio]] spesso più dei processi reali.
+Le rappresentazioni cambiano il [[01 - Ruolo dell'analisi nella pianificazione urbana e territoriale - ANASUT#Territorio|territorio]] spesso più dei processi reali.
 
 ```
 
@@ -268,7 +268,7 @@ La società, dice [[Georg Simmel\|Georg Simmel]], ha bisogno, per assumere una d
 [[Georg Simmel\|Georg Simmel]] cerca di distringuere le **società statiche** da quelle **conflittuali**.
 
 ```ad-quote
-title: [[Georg Simmel\|Georg Simmel]]
+title: [[Georg Simmel]]
 Come l’universo, per conseguire una qualsiasi forma, ha bisogno di amore e odio, vale a dire, di forze di attrazione e di repulsione, così la società, per assumere una determinata configurazione, ha bisogno di quantitativi variabili di armonia e disarmonia, associazione e competizione, tendenze favorevoli e sfavorevoli.
 ```
 

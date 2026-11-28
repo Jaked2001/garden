@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/01-introduzione-vit/","dg-note-properties":{"aliases":null,"Materia":"VIT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[1. Introduzione - Slide - VIT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/1.%20Introduzione%20-%20Slide%20-%20VIT.pdf)"],"PDF":["[1. Introduzione - VIT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/1.%20Introduzione%20-%20VIT.pdf)"],"Parents":["[[🚲 Veicoli e impianti di trasporto]]"],"permalink":"/universita/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/01-introduzione-vit/"}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/01-introduzione-vit/","dg-note-properties":{"aliases":null,"Materia":"VIT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[1. Introduzione - Slide - VIT.pdf]]"],"PDF":["[[1. Introduzione - VIT.pdf]]"],"Parents":["[[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/🚲 Veicoli e impianti di trasporto]]"],"permalink":"/universita/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/01-introduzione-vit/"}}
 ---
 
 
@@ -9,7 +9,7 @@
 
 L'obiettivo di Veicoli e Impianti di Trasporto è di fornire le conoscenze teoriche di base relative sia all'**architettura**, la **dinamica** e la **locomozione dei veicoli** utilizzati nei **sistemi di trasporto terrestri**.
 
-```ad-Definizione
+```ad-definizione
 title: Veicolo
 
 Per **veicolo** si intende qualunque contenitore mobile in grado di trasportare passeggeri o merci (funzione commerciale).
@@ -40,7 +40,7 @@ Si può avere:
 
 ### Classificazione per sostentazione
 
-```ad-Definizione
+```ad-definizione
 title: Sostentazione
 
 La **sostentazione** è la funzione che consente al veicolo di scambiare le forze con l'ambiente esterno.
@@ -54,7 +54,7 @@ La **sostentazione** è la funzione che consente al veicolo di scambiare le forz
 
 #### Sostentazione statica
 
-```ad-Definizione
+```ad-definizione
 title: Sostentazione statica
 
 Non è necessaria energia per garantire la sostentazione. Non è necessario moto relativo tra ambiente e veicolo.
@@ -65,7 +65,7 @@ Ad esempio veicoli terrestri, [[Università/Triennale/3° Anno/1° Semestre/Tecn
 
 #### Sostentazione dinamica
 
-```ad-Definizione
+```ad-definizione
 title: Sostentazione dinamica
 
 La **Sostentazione dinamica** è quella realizzata attraverso un moto relativo tra veicolo e fluido ambiente con produzione di energia cinetica
@@ -85,7 +85,7 @@ La **Sostentazione dinamica** è quella realizzata attraverso un moto relativo t
 
 #### Levitazione magnetica
 
-```ad-Definizione
+```ad-definizione
 title: Sostentazione magnetica
 
 Nella **sostentazione magnetica** la sostentazione è realizzata attraverso lo scambio di forze di natura elettromagnetica tra il veicolo e la pista.
@@ -99,7 +99,7 @@ vd. [[Nevomo\|Nevomo]].
 
 ### Classificazione per locomozione
 
-```ad-Definizione
+```ad-definizione
 title: Locomozione
 
 La **locomozione** è la funzione che realizza il moto vincendo le forze che a esse si oppongono ([[03. Sostentazione e locomozione#Resistenze al moto|resistenze al moto]]).
@@ -121,7 +121,7 @@ Si avranno:
 
 ### Classificazione per guida
 
-```ad-Definizione
+```ad-definizione
 title: Guida
 
 La **guida** è la funzione che consente al veicolo di seguire la traiettoria voluta.
@@ -171,7 +171,7 @@ I sistemi di protezione e controllo dei treni devono essere certificati come [[S
 
 ## Impianti di trasporto
 
-```ad-Definizione
+```ad-definizione
 title: 
 
 Gli **Impianti di trasporto** sono l'interfaccia fra il veicolo e le funzioni connesse con il suo uso
@@ -470,12 +470,12 @@ L'andamento del coefficiente di aderenza in funzione della velocità è descritt
 
 ##### Legge di Müller
 
-```ad-Teo
+```ad-teo
 title: Legge di Muller
 
-$
+$$
 \varphi(V) = \frac{\varphi(0)}{1 + 0.01 \cdot V}
-$
+$$
 
 ```
 

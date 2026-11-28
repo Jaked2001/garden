@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/master-thesis/plot-reference-material-mt/","tags":["MT/Support"],"dg-note-properties":{"aliases":null,"Tipo":"Documentation","Stato":null,"Parents":["[[Master Thesis]]"],"Children":null,"Siblings":null,"Cover":null,"Progetto":"[[Master Thesis]]","tags":["MT/Support"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/master-thesis/plot-reference-material-mt/","tags":["MT/Support"],"dg-note-properties":{"aliases":null,"Tipo":"Documentation","Stato":null,"Parents":["[[Università/Magistrale/Master Thesis/Master Thesis]]"],"Children":null,"Siblings":null,"Cover":null,"Progetto":"[[Università/Magistrale/Master Thesis/Master Thesis]]","tags":["MT/Support"]}}
 ---
 
 # [[Università/Magistrale/Master Thesis/Plot reference material - MT\|Plot reference material - MT]]
