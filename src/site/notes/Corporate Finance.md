@@ -4,7 +4,7 @@
 
 # [[Corporate Finance\|Corporate Finance]]
 
-```ad-Definizione
+```ad-definizione
 title: Corporate Finance
 
 **Corporate finance** deals with the financial activities of a corporation, including capital structure, funding, and actions taken to increase shareholder value

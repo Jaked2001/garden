@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/catdes/","dg-note-properties":{"aliases":null,"Tipo":"Comando","Software":"[[R-Studio\|R-Studio]]","Library":"[[FactoMineR\|FactoMineR]]","Stato":null,"Parents":["[[R-Studio\|R-Studio]]"],"Children":null,"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/catdes/","dg-note-properties":{"aliases":null,"Tipo":"Comando","Software":"[[R-Studio]]","Library":"[[FactoMineR]]","Stato":null,"Parents":["[[R-Studio]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[catdes()\|catdes()]]

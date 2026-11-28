@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/parsimonious-models-for-public-transport-network-design/","dg-note-properties":{"aliases":["Parsimonious models"],"Tipo":"Definizione","Stato":null,"Parents":["[[02 - Public Transport - SM]]"],"Children":null,"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/parsimonious-models-for-public-transport-network-design/","dg-note-properties":{"aliases":["Parsimonious models"],"Tipo":"Definizione","Stato":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Parsimonious models for Public transport network design\|Parsimonious models for Public transport network design]]
@@ -123,12 +123,12 @@ $$
 **IVTT**:
 We can now write the In Vehicle Travel Time as the sum of the aforementioned components:
 
-```ad-Teo
+```ad-teo
 title: In Vehicle Travel Time (IVTT)
 
-$
+$$
 IVTT(l) = \frac{l}{v} + \frac{l}{s} \frac{v}{a} + \Lambda H \frac{l}{2L \tau'}
-$
+$$
 
 ```
 

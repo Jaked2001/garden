@@ -8,7 +8,7 @@
 - [[Independent and dependent demand#Dependent demand\|#Dependent demand]]
 ## Independent demand
 
-```ad-Definizione
+```ad-definizione
 title: Independent demand
 
 **Independent demand** is the demand of the product itself. The product that we want to sell.
@@ -17,7 +17,7 @@ title: Independent demand
 
 ## Dependent demand
 
-```ad-Definizione
+```ad-definizione
 title: Dependent demand
 
 Dependent demand is the demand of all the things needed to produce the final product.

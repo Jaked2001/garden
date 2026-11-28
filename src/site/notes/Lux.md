@@ -4,7 +4,7 @@
 
 # [[Lux\|Lux]]
 
-```ad-Definizione
+```ad-definizione
 title: Lux
 
 **Lux** ($\rm lx$) is the unit of illuminance or luminous flux ([[Lumen]]) per unit area.

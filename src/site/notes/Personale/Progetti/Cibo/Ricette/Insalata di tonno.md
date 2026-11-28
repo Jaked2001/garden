@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/insalata-di-tonno/"}
+{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/insalata-di-tonno/","dg-note-properties":{"Tipo":"Ricetta","Autore":null,"Portata":"Insalata","TempoPreparazione":"7 min","TempoCottura":null,"Difficoltà":"🟢","Porzioni":"1","Ingredienti":["[[Personale/Progetti/Cibo/Ingredienti/Lattuga]]","[[Personale/Progetti/Cibo/Ingredienti/Tonno in scatola]]","[[Personale/Progetti/Cibo/Ingredienti/Pomodorini]]","[[Personale/Progetti/Cibo/Ingredienti/Mais in scatola]]"],"Parents":["[[Personale/Progetti/Cibo/_Ricette]]"],"Children":null,"Siblings":null}}
 ---
 
 # # [[Personale/Progetti/Cibo/Ricette/Insalata di tonno\|Insalata di tonno]]

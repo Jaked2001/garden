@@ -4,7 +4,7 @@
 
 # [[LaTeX\|LaTeX]]
 
-```ad-Definizione
+```ad-definizione
 title: LaTeX
 
 $\LaTeX$ è un sistema di composizione tipografica. Include funzioni che permettono la produzione di documentazione tecnico-scientifica.

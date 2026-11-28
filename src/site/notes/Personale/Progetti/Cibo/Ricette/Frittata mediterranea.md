@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/frittata-mediterranea/"}
+{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/frittata-mediterranea/","dg-note-properties":{"aliases":null,"Tipo":"Ricetta","Autore":["[[@Cotto al Dente]]"],"URL":"https://youtu.be/9PVnoh4LmmY?si=34XR0KhgBuI7yZk8&t=850","Portata":"Unica","TempoPreparazione":"7 min","TempoCottura":"10 min","Difficoltà":"🟢","Porzioni":"3","Ingredienti":null,"Parents":["[[Personale/Progetti/Cibo/_Ricette]]"],"Children":null,"Siblings":null,"Ultimo_cucinato":null,"Cover":"J"}}
 ---
 
 # [[Personale/Progetti/Cibo/Ricette/Frittata mediterranea\|Frittata mediterranea]]

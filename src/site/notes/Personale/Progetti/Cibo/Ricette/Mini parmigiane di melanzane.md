@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/mini-parmigiane-di-melanzane/"}
+{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/mini-parmigiane-di-melanzane/","dg-note-properties":{"Tipo":"Ricetta","Autore":null,"Portata":"Secondo","TempoPreparazione":"15 min","TempoCottura":"15 min","Difficoltà":"🟢","Porzioni":"1","Ingredienti":["[[Personale/Progetti/Cibo/Ingredienti/Melanzana]]","[[Personale/Progetti/Cibo/Ingredienti/Salsa di pomodoro]]","[[Personale/Progetti/Cibo/Ingredienti/Mozzarella]]"],"Parents":["[[Personale/Progetti/Cibo/_Ricette]]"],"Children":null,"Siblings":null,"Ultima_cucinata":"2024-11-08"}}
 ---
 
 

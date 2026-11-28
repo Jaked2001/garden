@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lumen-vs-lux/"}
+{"dg-publish":true,"permalink":"/lumen-vs-lux/","dg-note-properties":{"aliases":null,"Tipo":"Note","Stato":null,"Parents":["[[Lumen]]","[[Lux]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Lumen vs Lux\|Lumen vs Lux]]

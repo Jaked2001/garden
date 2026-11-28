@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/lewin-s-change-management-model/","dg-note-properties":{"aliases":null,"Tipo":"Definizione","Stato":null,"Parents":["[[03.2 - How is AI changing work? - IAAIO]]"],"Children":null,"Siblings":null,"Cover":null,"tags":null}}
+{"dg-publish":true,"permalink":"/lewin-s-change-management-model/","dg-note-properties":{"aliases":null,"Tipo":"Definizione","Stato":null,"Parents":["[[Università/Magistrale/2° Anno/Q2/Adapting to AI/Teoria/03.2 - How is AI changing work? - IAAIO]]"],"Children":null,"Siblings":null,"Cover":null,"tags":null}}
 ---
 
 # [[Lewin's Change Management Model\|Lewin's Change Management Model]]

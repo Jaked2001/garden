@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/urbanismo/roma-ciclabile/roma-ciclabile/"}
+{"dg-publish":true,"permalink":"/personale/urbanismo/roma-ciclabile/roma-ciclabile/","dg-note-properties":{"aliases":null,"Tipo":"Progetto","Stato":"🟣","Parents":null,"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Personale/Urbanismo/Roma Ciclabile/Roma Ciclabile\|Roma Ciclabile]]
@@ -9,14 +9,14 @@ Sto lavorando a una mappa di tutte le ciclabili di Roma. Voglio che questa mappa
 ## Perché
 
 Ci sono molte risorse in giro dalle quali visualizzare le ciclabili di una città. Concentriamoci su Roma. Quelle che mi vengono in mente sono:
-- [[#Google Maps]]
-- [[#Open Street Maps (CycleOSM)]]
-- [[#PisteCiclabili.com]]
-- [[#Salvaiciclisti.it]]
+- [[Personale/Urbanismo/Roma Ciclabile/Roma Ciclabile#Google Maps\|#Google Maps]]
+- [[Personale/Urbanismo/Roma Ciclabile/Roma Ciclabile#Open Street Maps (CycleOSM)\|#Open Street Maps (CycleOSM)]]
+- [[Personale/Urbanismo/Roma Ciclabile/Roma Ciclabile#PisteCiclabili.com\|#PisteCiclabili.com]]
+- [[Personale/Urbanismo/Roma Ciclabile/Roma Ciclabile#Salvaiciclisti.it\|#Salvaiciclisti.it]]
 
 Ognuna di queste però ha delle limitazioni
 
-[[#Motivazioni personali]]
+[[Personale/Urbanismo/Roma Ciclabile/Roma Ciclabile#Motivazioni personali\|#Motivazioni personali]]
 ### Google Maps
 
 Google Maps è sicuramente la prima fonte che ci viene in mente. Contiene uno strato di visualizzazione chiamato "In bicicletta":

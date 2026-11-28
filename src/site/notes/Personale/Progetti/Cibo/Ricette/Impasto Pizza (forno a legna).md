@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/impasto-pizza-forno-a-legna/"}
+{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/impasto-pizza-forno-a-legna/","dg-note-properties":{"Tipo":"Ricetta","Portata":"Pizza"}}
 ---
 
 
@@ -24,7 +24,7 @@ https://youtu.be/ntT-XdB6jew?si=CKx3zLCoVQ45uG5D
 
 ```timestamp-url 
  https://youtu.be/ntT-XdB6jew?si=CKx3zLCoVQ45uG5D
- ```
+```
 
 ### Ingredienti
 

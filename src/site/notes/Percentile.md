@@ -4,7 +4,7 @@
 
 # [[Percentile\|Percentile]]
 
-```ad-Definizione
+```ad-definizione
 title: Percentile
 
 **Percentiles** divide ordered data into *hundredths*.

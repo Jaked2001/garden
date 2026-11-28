@@ -4,7 +4,7 @@
 
 # [[Lumen\|Lumen]]
 
-```ad-Definizione
+```ad-definizione
 title: Lumen
 **Lumen** ($\rm lm$) is the SI unit of luminous flux.
 

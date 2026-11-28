@@ -4,7 +4,7 @@
 
 # [[Accuracy\|Accuracy]]
 
-```ad-Definizione
+```ad-definizione
 title: Accuracy
 
 **Accuracy** describe how much an estimate or a measure is close to the real value.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/scaloppine-semplici/","dg-note-properties":{"Tipo":"Ricetta","Autore":null,"Portata":"Secondo","TempoPreparazione":"10 min","TempoCottura":"25 min","Difficoltà":"🟢","Porzioni":null,"Ingredienti":["[[Fettina di vitello]]","[[Vino bianco]]","[[Farina 00]]"]}}
+{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/scaloppine-semplici/","dg-note-properties":{"Tipo":"Ricetta","Autore":null,"Portata":"Secondo","TempoPreparazione":"10 min","TempoCottura":"25 min","Difficoltà":"🟢","Porzioni":null,"Ingredienti":["[[Personale/Progetti/Cibo/Ingredienti/Fettina di vitello]]","[[Personale/Progetti/Cibo/Ingredienti/Vino bianco]]","[[Personale/Progetti/Cibo/Ingredienti/Farina 00]]"]}}
 ---
 
 # [[Personale/Progetti/Cibo/Ricette/Scaloppine semplici\|Scaloppine semplici]]

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/burger-di-ricotta/","tags":["Ricetta/Secondo"],"dg-note-properties":{"Tipo":"Ricetta","Portata":"Secondo","TempoPreparazione":"40 min","TempoCottura":"20 min","Difficoltà":"🟢","Ingredienti":["[[Ricotta confezionata]]","[[Uova]]","[[Pangrattato]]","[[Cornflakes senza zucchero]]"],"tags":["Ricetta/Secondo"]}}
+{"dg-publish":true,"permalink":"/personale/progetti/cibo/ricette/burger-di-ricotta/","tags":["Ricetta/Secondo"],"dg-note-properties":{"Tipo":"Ricetta","Portata":"Secondo","TempoPreparazione":"40 min","TempoCottura":"20 min","Difficoltà":"🟢","Ingredienti":["[[Personale/Progetti/Cibo/Ingredienti/Ricotta confezionata]]","[[Personale/Progetti/Cibo/Ingredienti/Uova]]","[[Personale/Progetti/Cibo/Ingredienti/Pangrattato]]","[[Personale/Progetti/Cibo/Ingredienti/Cornflakes senza zucchero]]"],"tags":["Ricetta/Secondo"]}}
 ---
 
 # Burger di Ricotta

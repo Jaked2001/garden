@@ -5,7 +5,7 @@
 # [[Eulerian cycle\|Eulerian cycle]]
 
 
-```ad-Definizione
+```ad-definizione
 title: Eulerian cycle
 
 An **Eulerian cycle** is any [[00 - Graph - MM#Cycle|cycle]] in a [[00 - Graph - MM|graph]] that visits each and every link (or edge) exactly once.
@@ -16,7 +16,7 @@ An **Eulerian cycle** is any [[00 - Graph - MM#Cycle|cycle]] in a [[00 - Graph -
 
 The following condition was proved by Euler.
 
-```ad-Teo
+```ad-teo
 title: Necessary condition for an Eulerian cycle
 
 A necessary condition for the existance of an Eulerian cycle is that all nodes in the graph have an [[#Even degree]].
@@ -24,7 +24,7 @@ A necessary condition for the existance of an Eulerian cycle is that all nodes i
 
 ### Even degree
 
-```ad-Definizione
+```ad-definizione
 title: Even degree nodes
 
 A node has an **even degree** when it spans an even number of edges (links).

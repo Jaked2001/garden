@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/frank-wolfe-method/","dg-note-properties":{"aliases":null,"Tipo":"Metodo","Stato":null,"Parents":["[[📐 Mobility Modeling|📐 MM]]","[[02 - Traffic Assignment Problem - MM]]"],"Children":null,"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/frank-wolfe-method/","dg-note-properties":{"aliases":null,"Tipo":"Metodo","Stato":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]","[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/Notes/02 - Traffic Assignment Problem - MM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Frank-Wolfe Method\|Frank-Wolfe Method]]
@@ -77,13 +77,13 @@ This can be solved finding the first derivative of $h(\alpha)$, imposing it equa
 ```ad-note
 
 In the particular case that all elements of $\boldsymbol{\nabla} \mathbf{f} \left( \mathbf{x}^{(k)} \right) \stackrel{\triangle}{=} \mathbf{s}(\mathbf{x}^{(k)})$ are in the form $a+bx$, then $\alpha^{*}$ can be taken equal to
-$
+$$
 \min\{1, \tilde{\alpha } \}
-$
+$$
 where:
-$
+$$
 \tilde{\alpha} = \frac{\sum\limits_{i} s_{i}(x_{i}) \cdot d_{i}^{(k)}}{\sum\limits_{i} b_{i}\cdot \left(d_{i}^{(k)}\right)^{2}}
-$
+$$
 
 
 ```

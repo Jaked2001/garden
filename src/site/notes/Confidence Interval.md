@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/confidence-interval/","dg-note-properties":{"aliases":["CI"],"Tipo":"Definizione","Stato":null,"Parents":null,"Children":["[[Standard Normal Distribution\|Standard Normal Distribution]]"],"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/confidence-interval/","dg-note-properties":{"aliases":["CI"],"Tipo":"Definizione","Stato":null,"Parents":null,"Children":["[[Standard Normal Distribution]]"],"Siblings":null,"tags":null}}
 ---
 
 # [[Confidence Interval\|Confidence Interval]]
@@ -32,15 +32,15 @@ One particular variable of a population has a mean of $\mu$ (unknown). We have a
 We want an estimate for the population mean with 95% confidence. This mean we want an $\alpha=0.05$.
 
 We are basically looking for the value:
-$
+$$
 z_{1- \frac{\alpha}{2}} = z_{1- \frac{0.05}{2}} = z_{1 - 0.025} = z_{0.975}
-$
+$$
 that is the value such that the area under the density distribution is equal to 0.975.
 
 From the probability table we can find out that such value is:
-$
+$$
 z = 1.960
-$
+$$
 given a large number of observations.
 ```
 

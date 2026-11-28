@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/collingridge-dilemma/","dg-note-properties":{"aliases":null,"Tipo":"Definizione","Stato":null,"Parents":["[[01 - Intro - STRI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":null}}
+{"dg-publish":true,"permalink":"/collingridge-dilemma/","dg-note-properties":{"aliases":null,"Tipo":"Definizione","Stato":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/01 - Intro - STRI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":null}}
 ---
 
 # [[Collingridge Dilemma\|Collingridge Dilemma]]
 
-```ad-Teo
+```ad-teo
 title: Collingridge Dilemma
 
 When a new technology is introduced (*Technology Ideation*), it is easy to **control** but very hard to know or **predict** its future implications.

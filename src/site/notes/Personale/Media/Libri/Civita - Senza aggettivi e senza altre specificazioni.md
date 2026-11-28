@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/media/libri/civita-senza-aggettivi-e-senza-altre-specificazioni/","tags":["daProcessare"],"dg-note-properties":{"Titolo":"Civita - Senza aggettivi e senza altre specificazioni","Tipo":"Libro","Autore":"[[Personale/Contatti/Giovanni Attili\|Giovanni Attili]]","Genere":null,"tags":["daProcessare"],"anno":2022}}
+{"dg-publish":true,"permalink":"/personale/media/libri/civita-senza-aggettivi-e-senza-altre-specificazioni/","tags":["daProcessare"],"dg-note-properties":{"Titolo":"Civita - Senza aggettivi e senza altre specificazioni","Tipo":"Libro","Autore":"[[Personale/Contatti/Giovanni Attili]]","Genere":null,"tags":["daProcessare"],"anno":2022}}
 ---
 
 
@@ -125,7 +125,7 @@ Astra si trasferisce a Civita per cercare di risollevare questa città. Credeva 
 
 ```ad-quote
 title: (p. 134)
-Astra non voleva che Civita si trasformasse in un [[museo\|museo]], un qualcosa che le persone venivano a vedere per poi ripartire subito dopo. Il suo sogno era quello che Civita tornasse a essere un paese fiorente e pieno di vita. Un paese caratterizzato da micro-attività imprenditoriali capaci di ricostituire un tessuto produttivo indispensabile per l'esistenza del borgo.
+Astra non voleva che Civita si trasformasse in un [[museo]], un qualcosa che le persone venivano a vedere per poi ripartire subito dopo. Il suo sogno era quello che Civita tornasse a essere un paese fiorente e pieno di vita. Un paese caratterizzato da micro-attività imprenditoriali capaci di ricostituire un tessuto produttivo indispensabile per l'esistenza del borgo.
 
 \- Intervista a James M. Corey
 
@@ -148,11 +148,11 @@ Una piccola città di residenze temporanee capace di ospitare soggetti propriame
 
 [...]
 
-...questo borgo dà loro un senso di libertà che, magari, non trovano nel loro quotidiano. È una [[libertà\|libertà]] sicuramente individuale, intellettuale e mentale, ma anche una libertà di cittadinanza.
+...questo borgo dà loro un senso di libertà che, magari, non trovano nel loro quotidiano. È una [[libertà]] sicuramente individuale, intellettuale e mentale, ma anche una libertà di cittadinanza.
 
 [...]
 
-Questo è un [[luogo\|luogo]] dove si può vivere benissimo in contatto con il mondo. Oggi la tecnologia lo permette, quindi puoi essere veloce come un ragazzo di San Francisco e lento come un contadino etrusco. Ecco, queste due cose le puoi mettere insieme solo qui.
+Questo è un [[luogo]] dove si può vivere benissimo in contatto con il mondo. Oggi la tecnologia lo permette, quindi puoi essere veloce come un ragazzo di San Francisco e lento come un contadino etrusco. Ecco, queste due cose le puoi mettere insieme solo qui.
 
 [...]
 ```
