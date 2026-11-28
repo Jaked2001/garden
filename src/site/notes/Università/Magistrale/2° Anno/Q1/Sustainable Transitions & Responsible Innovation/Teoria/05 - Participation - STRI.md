@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/05-participation-stri/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/05-participation-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Tipo":"T","Materia":"STRI","Stato":"🟢 Fatto","Slide":["[[L5 - Participation Deliberation and Justice - Slides - STRI.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]"],"Children":null,"Siblings":null,"tags":["UNI"],"Cover":"[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/Allegati/Pasted image 20250927124649.png]]"}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI\|05 - Participation - STRI]]
@@ -9,12 +9,12 @@
 
 # Home readings
 
-- [[(W5) Varieties of Participation in Complex Governance]]
-- [[(W5) A Ladder Of Citizen Participation]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance\|(W5) Varieties of Participation in Complex Governance]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation\|(W5) A Ladder Of Citizen Participation]]
 
 
 - [?] How do you use participation in innovative projects that try to break the status quo? Down to earth example: trying to build active mobility infrastructure in a car centric city. This requires to take away car capacity, parking etc. Also, benefits will not be instantaneous: To achieve true modal shift, for example, a full network of bike lanes is necessary, one corridor is not enough. This takes time. How can we use a participatory process in this context withtout it backfiring and stopping the project all together, not because it's not valid or needed, but because it's hard for people to understand what could be?
-- [?] What are good communication strategies? How do we make sure that people are actually attracted to participate? I can think of examples were participatory processes were put in place but the way they were presented they seemed to call only for people interested in the topic in the first place ([[GRAB]] exposition at museum)
+- [?] What are good communication strategies? How do we make sure that people are actually attracted to participate? I can think of examples were participatory processes were put in place but the way they were presented they seemed to call only for people interested in the topic in the first place ([[GRAB\|GRAB]] exposition at museum)
 
 # Lecture
 
@@ -32,7 +32,7 @@ You want the ideal politician to have both **power** and **values**.
 
 ## Ethics
 
-```ad-Definizione
+```ad-definizione
 title: Ethics
 
 **Ethics** can be defined as a systematic reflection on what is a good or bad action.
@@ -78,13 +78,13 @@ Why is it good?
 
 
 Participation helps answer issues in terms of:
-- [[#Justice]]
-- [[#Autonomy and freedom]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI#Justice\|#Justice]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI#Autonomy and freedom\|#Autonomy and freedom]]
 #### Justice
 
 There are different kinds of justice:
-- [[Procedural justice]]: evaluates whether a procedure or process is more just than another. 
-- [[Distributive justice]]: evaluates whether a given state of affairs is more just than another
+- [[Procedural justice\|Procedural justice]]: evaluates whether a procedure or process is more just than another. 
+- [[Distributive justice\|Distributive justice]]: evaluates whether a given state of affairs is more just than another
 
 In terms of justice, participation helps to unfold a disagreement on what is just/moral.
 
@@ -108,7 +108,7 @@ A slow shift was found in roman law:  from *rights depend on who you are* to *eq
 
 ##### Western individualism
 
-```ad-Definizione
+```ad-definizione
 title: Western individualism
 
 The individual has a moral value:
@@ -134,7 +134,7 @@ Idea of **liberal democracy** is based on 2 principles:
 
 We distinguish mainly to approaches:
 - **Social contract theory**, based on [[John Rawls\|John Rawls]]: participation as a thought experiment
-- **Deliberative democracy**, based on [[Habermas]]: participation as a real feature of decision making
+- **Deliberative democracy**, based on [[Habermas\|Habermas]]: participation as a real feature of decision making
 
 #### The social contract theory
 
@@ -142,21 +142,21 @@ Joint idea:
 - Can we derive social principles of the justice of basic social structures from the starting point of (egoistic) human beings that want to interact with each other, such that this interaction is beneficial for each individual?
 - Base morality on the idea of social contract
 
-This theory is based on studies from [[Thomas Hobbes]], [[Jean-Jacques Rousseau]], [[Immanuel Kant]] and [[John Rawls]]
+This theory is based on studies from [[Thomas Hobbes\|Thomas Hobbes]], [[Jean-Jacques Rousseau\|Jean-Jacques Rousseau]], [[Immanuel Kant\|Immanuel Kant]] and [[John Rawls\|John Rawls]]
 
 ##### Social contract - Hobbes vs Rousseau
 
-According to [[Thomas Hobbes]]:
+According to [[Thomas Hobbes\|Thomas Hobbes]]:
 - Humans are bad/dangerous by nature
 	- Homo hominem lupus est
 - We need strong social institutions to keep the egoists in check
 
-While, according to [[John Rawls]]:
+While, according to [[John Rawls\|John Rawls]]:
 - Humans are good by nature
 - It's society that corrupts individuals
 - We need to change and improve our social institutions
 
-[[#Rawls Original Position]]
+[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI#Rawls Original Position\|#Rawls Original Position]]
 
 ##### Rawls: Original Position
 
@@ -166,7 +166,7 @@ Suppose to form a new society:
 - We don't know which person we would be in that society.
 - Which rules would we agree upon?
 
-```ad-Teo
+```ad-teo
 title: Rawls' solution to the original position problem
 
 
@@ -183,9 +183,9 @@ title: Rawls' solution to the original position problem
 
 #### Deliberative democracy
 
-According to [[Jürgen Habermas]] there are 2 types of rationality
-1. [[#Strategic rationality]]
-2. [[#Moral (communicative) rationality]]
+According to [[Jürgen Habermas\|Jürgen Habermas]] there are 2 types of rationality
+1. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI#Strategic rationality\|#Strategic rationality]]
+2. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI#Moral (communicative) rationality\|#Moral (communicative) rationality]]
 
 In deliberative democracy, we want to find out whether something is rationally acceptable. To do this, we need to deliberate about the question in a procedure of communicaiton.
 
@@ -193,7 +193,7 @@ In deliberative democracy, we want to find out whether something is rationally a
 
 All affected can accept the consequences and the side effects that the norm's general observance can be anticipated to have for the satisfaction of everyone's interests, and the consequences are preferred to those of known alternative possibilities for regulation. 
 
-([[Jürgen Habermas\|Habermas]], 1991:65)
+([[Jürgen Habermas|Habermas]], 1991:65)
 
 ```
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/notes/03-fundamentals-of-traffic-flow-modeling-omt/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"OMT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[3 - Fundamentals fo traffic flow modeling - OMT.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Operation%20&%20Management%20of%20Transport%20Systems/Notes/Allegati/3%20-%20Fundamentals%20fo%20traffic%20flow%20modeling%20-%20OMT.pdf)"],"Parents":["[[🚦 Operation & Management of Transport Systems|🚦 OMT]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/notes/03-fundamentals-of-traffic-flow-modeling-omt/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"OMT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[[3 - Fundamentals fo traffic flow modeling - OMT.pdf]]"],"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/🚦 Operation & Management of Transport Systems|🚦 OMT]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/03 - Fundamentals of traffic flow modeling - OMT\|03 - Fundamentals of traffic flow modeling - OMT]]
@@ -16,15 +16,15 @@ In traffic flow modeling, we can distinguish between
 ![Schermata 2024-11-30 alle 18.57.20.png](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/1%C2%B0%20Semestre/Operation%20&%20Management%20of%20Transport%20Systems/Notes/Allegati/Allegati/Schermata%202024-11-30%20alle%2018.57.20.png)
 
 
-In this chapter we will focus on [[#LWR Traffic flow theory]].
+In this chapter we will focus on [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/03 - Fundamentals of traffic flow modeling - OMT#LWR Traffic flow theory\|#LWR Traffic flow theory]].
 
 ## Macroscopic models
 
-```ad-Definizione
+```ad-definizione
 title: Macroscopic models
 
 **Macroscopic models** predict the evolution in time of the macroscopic variables:
-- [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/01 - Introduction to trajectories Analysis - OMT#Flow\|Flow]] - $q$
+- [[01 - Introduction to trajectories Analysis - OMT#Flow|Flow]] - $q$
 - Density - $k$
 - Average Speed - $v$
 
@@ -46,7 +46,7 @@ And are solved by some simulators - Calculation can be done by hand
 
 ## Microscopic models
 
-```ad-Definizione
+```ad-definizione
 title: Microscopic models
 
 **Microscopic models** try to predict how one vehicle, the *follower*, follows another vehicle, the *leader*
@@ -59,17 +59,17 @@ They are very detailed, but use many many parameters (in the order of $10^{1}$).
 
 In microscopic models, we work with microscopic variables:
 - Headway - $h$
-- [[01 - Introduction to trajectories Analysis - OMT#Spacing|Spacing]] - $s$
+- [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/01 - Introduction to trajectories Analysis - OMT#Spacing\|Spacing]] - $s$
 - Instantaneous speed - $v_{i}$
 
 Microscopic models are known as:
 - Car following theories
 
 And are solve by computer simulators:
-- [[AIMSUM]]
-- [[VISSIM]]
-- [[PARAMICS]]
-- [[SUMO]] - which is [[Open Source]]
+- [[AIMSUM\|AIMSUM]]
+- [[VISSIM\|VISSIM]]
+- [[PARAMICS\|PARAMICS]]
+- [[SUMO\|SUMO]] - which is [[Open Source\|Open Source]]
 
 # LWR Traffic flow theory
 
@@ -79,8 +79,8 @@ LWR theory is based on 2 postulates:
 
 ```ad-tip
 title: Postulates of LWR theory
-1. [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/03 - Fundamentals of traffic flow modeling - OMT#Conservation of vehicles\|#Conservation of vehicles]]
-2. [[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/03 - Fundamentals of traffic flow modeling - OMT#Equation of state\|#Equation of state]]
+1. [[#Conservation of vehicles]]
+2. [[#Equation of state]]
 ```
 
 ### Conservation of vehicles

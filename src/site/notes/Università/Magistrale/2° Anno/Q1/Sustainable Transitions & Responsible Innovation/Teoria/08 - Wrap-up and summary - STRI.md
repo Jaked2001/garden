@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/08-wrap-up-and-summary-stri/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/08-wrap-up-and-summary-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[L8 - Wrap-up and Summary - Slides - STRI.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
  # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/08 - Wrap-up and summary - STRI\|08 - Wrap-up and summary - STRI]]

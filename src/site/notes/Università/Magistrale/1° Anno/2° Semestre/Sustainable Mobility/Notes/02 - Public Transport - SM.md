@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/sustainable-mobility/notes/02-public-transport-sm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SM","Tipo":"T","Stato":"🟠 Studiare","Slide":["[2 - Basic of public transport - Slides - SM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Sustainable%20Mobility/Notes/Allegati/2%20-%20Basic%20of%20public%20transport%20-%20Slides%20-%20SM.pdf)","[2.1 - Basic of public transport - Slides - SM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Sustainable%20Mobility/Notes/Allegati/2.1%20-%20Basic%20of%20public%20transport%20-%20Slides%20-%20SM.pdf)"],"PDF":null,"Parents":["[[🚲 Sustainable Mobility|🚲 SM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/sustainable-mobility/notes/02-public-transport-sm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SM","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[2 - Basic of public transport - Slides - SM.pdf]]","[[2.1 - Basic of public transport - Slides - SM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/🚲 Sustainable Mobility|🚲 SM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM\|02 - Public Transport - SM]]
@@ -13,7 +13,7 @@
 
 The definition of **public transport** (PT) is not unanimous. Differente people categorise as PT different modes of transportation.
 
-```ad-Definizione
+```ad-definizione
 title: Public transport
 
 **Public transport** (or public transportation, or pablic transit or mass transit) is a system of transport for passengers *available for use by the general public*, typically *managed on a schedule*, *operated on established routes* and that charge a *posted fee for each trip*
@@ -32,7 +32,7 @@ Public transport between cities is dominated by airlines, coaches and intercity 
 ```ad-attention
 
 The definition provided has some limitations:
-- "managed on a schedule" and "operated on established routes": this is not always true, especially in the case of [[Demand Responsive Transit\|Demand Responsive Transit]];
+- "managed on a schedule" and "operated on established routes": this is not always true, especially in the case of [[Demand Responsive Transit]];
 - "charge a posted fee for each trip": we now have examples of cities or countries where public transport is free
 
 ```
@@ -41,13 +41,13 @@ Most PT systems run along fixed routes on a prefixed timetable. More frequent se
 
 In basically every case, using public transport includes using at least one other mean of transportation (walking, driving...).
 
-Public transport can then be [[#Public transport classification|classified]] following different criteria.
+Public transport can then be [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Public transport classification\|classified]] following different criteria.
 
 ### Public transport classification
 
 2 possible classifications of public transport are:
-- Based on [[#Operation classification|operation]]
-- Based on spatial [[#Coverage classification|coverage]]
+- Based on [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Operation classification\|operation]]
+- Based on spatial [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Coverage classification\|coverage]]
 
 #### Operation classification
 
@@ -157,7 +157,7 @@ PT operations make up for a big part of the cost for a PT system. There are main
 
 In respect to PT design, both components have to be accounted for and be part of the design process.
 
-One of the most common approaches to network design is the [[Parsimonious models for Public transport network design|Parsimonious models]].
+One of the most common approaches to network design is the [[Parsimonious models for Public transport network design\|Parsimonious models]].
 
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/parsimonious-models-for-public-transport-network-design/" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
@@ -165,7 +165,7 @@ One of the most common approaches to network design is the [[Parsimonious models
 
 
 
-# [[Parsimonious models for Public transport network design]]
+# [[Parsimonious models for Public transport network design\|Parsimonious models for Public transport network design]]
 
 
 Parsimonious models carry various advantages:
@@ -178,11 +178,11 @@ Parsimonious models carry various advantages:
 
 for these reasons they are often used to analyse large transportation systems and can be physically realistic and accurate
 
-They rely on a [[#Continuous approximation method]]:
+They rely on a [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Continuous approximation method\|#Continuous approximation method]]:
 
 ## Continuous approximation method
 
-This method allows for the development of [[#Parsimonious models]].
+This method allows for the development of [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Parsimonious models\|#Parsimonious models]].
 
 It consists in solving an optimisation problem in which we try to minimise the total cost defined as:
 $$
@@ -212,17 +212,17 @@ We will start by considering a 1 dimensional system with the following character
 - $H:$ vehicles headway (time distance between 2 consecutive vehicles)
 
 We need to find the total cost of travelling along the line. We have to distinguish:
-- [[#User cost]]
-- [[#Operator cost]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#User cost\|#User cost]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Operator cost\|#Operator cost]]
 
 #### User cost
 
 The user cost can be decomposed in 3 components, relating to time:
-- $A$ - [[#Access time]]
-- $W$ - [[#Waiting time]]
-- $IVTT$ - [[#In Vehicle Travel Time]]
+- $A$ - [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Access time\|#Access time]]
+- $W$ - [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Waiting time\|#Waiting time]]
+- $IVTT$ - [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#In Vehicle Travel Time\|#In Vehicle Travel Time]]
 
-From that we will calculate the [[#User Generalised Cost]], as:
+From that we will calculate the [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#User Generalised Cost\|#User Generalised Cost]], as:
 $$
 GC = \beta [A + W + IVTT] + \theta
 $$
@@ -239,7 +239,7 @@ The **Access time** is the time it take the passenger to get from their origin t
 Imagine we have a stretch of line like in the diagram:
 
 ![Parsimonious models for Public transport network design 2025-03-12 18.04.16.excalidraw.png](/img/user/allegati/Parsimonious%20models%20for%20Public%20transport%20network%20design%202025-03-12%2018.04.16.excalidraw.png)
-[[Parsimonious models for Public transport network design 2025-03-12 18.21.30.excalidraw.md|🖋 Edit in Excalidraw]]%%
+[[allegati/Parsimonious models for Public transport network design 2025-03-12 18.21.30.excalidraw\|🖋 Edit in Excalidraw]]%%
 
 **1 - Time spent travelling at constant speed**
 
@@ -286,7 +286,7 @@ $$
 **IVTT**:
 We can now write the In Vehicle Travel Time as the sum of the aforementioned components:
 
-```ad-Teo
+```ad-teo
 title: In Vehicle Travel Time (IVTT)
 
 $$
@@ -313,7 +313,7 @@ $$
 
 ###### Time perception
 
-The calculations done in the previous sections does not account for the fact that users perceive time differently depending on what they're doing. Therefore, when calculating the [[#User Generalised Cost]] we should account for this factor. The following table shows average and ranges values for time perception at different phases of the trip:
+The calculations done in the previous sections does not account for the fact that users perceive time differently depending on what they're doing. Therefore, when calculating the [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#User Generalised Cost\|#User Generalised Cost]] we should account for this factor. The following table shows average and ranges values for time perception at different phases of the trip:
 
 ![Schermata 2025-03-12 alle 18.49.30.png](/img/user/allegati/Schermata%202025-03-12%20alle%2018.49.30.png)
 
@@ -321,9 +321,9 @@ The calculations done in the previous sections does not account for the fact tha
 #### Operator costs
 
 The operator costs include mainly these components:
-- $L$ - [[#Corridor length]]
-- V - Distance travelled by the fleet per hour ([[#Operation]])
-- M - [[#Fleet size]] (number of vehicles) and Work force per hour
+- $L$ - [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Corridor length\|#Corridor length]]
+- V - Distance travelled by the fleet per hour ([[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Operation\|#Operation]])
+- M - [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Fleet size\|#Fleet size]] (number of vehicles) and Work force per hour
 
 After having calculated every one of the mentioned components, we can calculate the generalised operator cost:
 $$
@@ -354,7 +354,7 @@ $$
 
 ##### Fleet size
 
-The fleet size is given by the total amount of vehicles. In order to get this, we need the time spent by one vehicle to travel the whole corridor and divide it by the headway. The time spent by one vehicle is given by the corridor length over the [[#Commercial speed]].
+The fleet size is given by the total amount of vehicles. In order to get this, we need the time spent by one vehicle to travel the whole corridor and divide it by the headway. The time spent by one vehicle is given by the corridor length over the [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#Commercial speed\|#Commercial speed]].
 $$
 M = \frac{\frac{2L}{v_{c}}}{H} = \frac{V}{v_{c}}
 $$
@@ -364,7 +364,7 @@ $$
 
 The commercial speed is the average speed of a vehicle in a transportation line, accounting for each slow down.
 
-It's given by the total distance in the corridor over the time spent in the corridor (the [[#In Vehicle Travel time]] calculated for a trip length of $l =2L$).
+It's given by the total distance in the corridor over the time spent in the corridor (the [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#In Vehicle Travel time\|#In Vehicle Travel time]] calculated for a trip length of $l =2L$).
 
 $$
 v_{c} = \frac{2L}{IVTT(l=2L)} = \frac{2L}{\dfrac{2L}{v} + \dfrac{2L}{s} \tau + \Lambda H \tau'}
@@ -388,7 +388,7 @@ where
 
 #### 2D line
 
-A similar problem to the [[#1D line]] can be defined for a 2D line, where transfers between lines are possible.
+A similar problem to the [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/02 - Public Transport - SM#1D line\|#1D line]] can be defined for a 2D line, where transfers between lines are possible.
 
 The easiest example is a grid system:
 
@@ -412,7 +412,7 @@ One of the biggest difference is in having either a door-to-door line for every 
 
 ### Bus bunching
 
-```ad-Definizione
+```ad-definizione
 title: Bus bunching
 
 Bus **bunching** is a phenomenon in bus systems where 2 vehicles start running one right after the other, leaving a great gap somewhere else in the line.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/notes/04-trip-distribution-modeling-tdbm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"TDBM","Tipo":"T","Stato":"🪶🟡 Scrivere","Slide":["[4 - Trip distribution modeling - Slides - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Notes/Allegati/4%20-%20Trip%20distribution%20modeling%20-%20Slides%20-%20TDBM.pdf)"],"PDF":null,"Parents":["[[🧠 Travel Demand & Behavioural Modeling|🧠 TDBM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/notes/04-trip-distribution-modeling-tdbm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"TDBM","Tipo":"T","Stato":"🪶🟡 Scrivere","Slide":["[[4 - Trip distribution modeling - Slides - TDBM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling|🧠 TDBM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM\|04 - Trip Distribution Modeling - TDBM]]
@@ -8,7 +8,7 @@
 ```
 
 
-**Trip Distribution** is the second step in the [[00 - Intro to subject - TDBM#2 - Modeling|modeling]] stage of the [[00 - Intro to subject - TDBM#Classic 4 stage framework|classic 4 stage framework]].
+**Trip Distribution** is the second step in the [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#2 - Modeling\|modeling]] stage of the [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#Classic 4 stage framework\|classic 4 stage framework]].
 
 In terms of an O/D matrix like the following, in this step we try to model each and every $d_{ij}$:
 $$
@@ -84,21 +84,21 @@ Here we list some key principle of trip distribution models:
 - **Opportunity**
 	- Of intervention...
 	- Of competence...
-- **[[#Gravity models]]**
-- **[[#Entropy models]]**
+- **[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Gravity models\|#Gravity models]]**
+- **[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Entropy models\|#Entropy models]]**
 
 ### Gravity models
 
-Gravity models are [[#Trip distribution models]] inspired by [[Newton's law of gravitational attraction]]
+Gravity models are [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Trip distribution models\|#Trip distribution models]] inspired by [[Newton's law of gravitational attraction\|Newton's law of gravitational attraction]]
 the model for gravitational attraction between two masses.
 
-```ad-Teo
+```ad-teo
 title: Basic trip distribution gravity model
 
 The basic gravity model is:
-$
+$$
 t_{ij} = k \frac{O_{i}D_{j}}{C_{ij}^{\theta}  }
-$
+$$
 where:
 - $k:$ a constant
 - $O_{i}:$ all trips generated from zone $i$ (= to marginal total $P_{i}$)
@@ -131,7 +131,7 @@ As we can see, this has now become a simple linear model in the form:
 $$
 Y_{ij} = \beta_{1} + \beta_{2}X_{2} + \beta_{3}X_{3} + \beta_{4}X_{4} 
 $$
-that can be easily estimated as a [[03 - Trip generation modeling - TDBM#Linear Regression Analysis|linear regression model]]. 
+that can be easily estimated as a [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/03 - Trip generation modeling - TDBM#Linear Regression Analysis\|linear regression model]]. 
 
 We considered $O_{i}, D_{j}, C_{ij}$ known and we have a sample for $t_{ij}$. so we can find estimates for $\hat{\alpha}, \hat{\beta}, \hat{\gamma}$.
 
@@ -142,15 +142,15 @@ O_{i} = \sum\limits_{j} \hat{t}_{ij} \\
 D_{j} = \sum\limits_{i} \hat{t}_{ij}
 \end{align}
 $$
-but this often does not happen. When this is the case singly or doubly constrained [[#Growth factors]] must be applied.
+but this often does not happen. When this is the case singly or doubly constrained [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Growth factors\|#Growth factors]] must be applied.
 
 In order to predict future demand, growth factors are usually used
 
 #### Growth factors
 
-- [[#Uniform growth factor]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Uniform growth factor\|#Uniform growth factor]]
 - [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Singly constrained growth factor\|#Singly constrained growth factor]]
-- [[#Doubly constrained growth factor]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/04 - Trip Distribution Modeling - TDBM#Doubly constrained growth factor\|#Doubly constrained growth factor]]
 
 ##### Uniform growth factor
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/project-based-on-an-innovation-challenge/project-based-on-an-innovation-challenge/","tags":["UNI"],"dg-note-properties":{"aliases":["💡 PBIC","Project based on a innovation challenge"],"Materia":"PBIC","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"8.5","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/project-based-on-an-innovation-challenge/project-based-on-an-innovation-challenge/","tags":["UNI"],"dg-note-properties":{"aliases":["💡 PBIC","Project based on a innovation challenge"],"Materia":"PBIC","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"8.5","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 

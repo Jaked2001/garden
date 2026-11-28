@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w5-varieties-of-participation-in-complex-governance/","tags":["STRI/PreKnowledge"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w5-varieties-of-participation-in-complex-governance/","tags":["STRI/PreKnowledge"],"dg-note-properties":{"aliases":null,"Titolo":"Varieties of Participation in Complex Governance","Autore":["[[Archon Fung|A. Fung]]"],"URL":"https://onlinelibrary.wiley.com/doi/10.1111/j.1540-6210.2006.00667.x","PDF":["[[Fung A. - Varieties of Participation in Complex Governance - STRI.pdf]]"],"Canale":null,"Tipo":"Articolo","Stato":"✅","Cite":null,"Progetto":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI]]"],"Children":null,"Siblings":null,"tags":["STRI/PreKnowledge"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance\|(W5) Varieties of Participation in Complex Governance]]
@@ -9,7 +9,7 @@
 The article tries to develop a framework for understanding the range of institutional possibilities for public participation.
 
 Mechanisms of participation vary along 3 important dimensions:
-- [[#Participant selection]] - **Who** participates
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance#Participant selection\|#Participant selection]] - **Who** participates
 	- In some cases it's just a selected elite of stakeholders, sometimes the whole population
 - [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance#Communication and Decision\|Communication and Decision]] - **How** participants communicate with one another and make decisions together
 	- Do participants just receive information? Can they state opinions?...
@@ -54,179 +54,7 @@ We can highlight in total 8 selection methods:
 These can be arrange from more exclusive to more inclusive:
 
 ![(W5) Varieties of Participation in Complex Governance 2025-09-27 18.11.39.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Pre-knowledge%20literature/Allegati/(W5)%20Varieties%20of%20Participation%20in%20Complex%20Governance%202025-09-27%2018.11.39.excalidraw.png)
-
-
-We can group the 8 methods in 3 macro-groups:
-- [[#Public]]
-- [[#Mini publics]]
-- [[#State]]
-
-### Public
-#### Self-selected participants
-
-
-This is the most common way of selecting participant. The participatory process is left open to everyone who wishes to attend. Therefore, participants are a *self-selected* subset of the general population.
-
-This method though, may cause some issues:
-- Wealthier and more educated individuals tend to participate more
-- Individual with special interests and stronger views tend to participate more
-
-
-### Mini publics
-
-Mini publics are a subset of the population identified in different ways.
-- [[#Selective recruit (active)]]
-- [[#Selective recruit (passive)]]
-- [[#Randomly selected]]
-- [[#Lay stakeholders]]
-- [[#Professional stakeholders]]
-
-The list above shows the **mini publics**: this is a subset of the population
-
-#### Selective recruit (active)
-
-Active selective recruit is the explicit selection of a certain group of people.
-
-We can purposely select under represented community such as low income and minorities.
-
-#### Selective recruit (passive)
-
-Sometimes, the topic of the meeting acts as a selective method by itself. For example, on discussing measures to implement for senior citizens, they will automatically be more interested in participating than other groups of people. Another example: a venue addressing sewers will attract more disadvantaged citizens as the wealthy will find this issue less pressing.
-
-#### Randomly selected
-
-An effective way of selecting participant is to actively select them at random from the general population.
-
-### Lay stakeholders
-
-Lay stakeholders are unpaid citizens who have a deep interest in some public concern and thus are willing to invest more time and energy to represent those who have similar interests but choose not to participate.
-
-
-### Professional stakeholders
-
-These are stakeholders that need to be heard in some processes due a regulatory framework in place. For example environmental management.
-
-### State
-
-#### Professional politicians
-
-They are usually elected by the citizens and supposedly represent our interests.
-
-#### Expert administrator
-
-These are part of the public administration but this group is composed of professionals in different fields.
-
-
-
-## Communication and Decision
-
-3 modes of communication and 3 modes of decision:
-- [[#Communication]]
-	- [[#Listen as spectator]]
-	- [[#Express preferences]]
-	- [[#Develop preferences]]
-- [[#Decision]]
-	- [[#Aggregate and Bargain]]
-	- [[#Deliberate and Negotiate]]
-	- [[#Deploy Technique and Expertise]]
-
-The following figure, lists the 6 aforementioned communication and decision making modes in from least intensive to most intensive.
-
-![(W5) Varieties of Participation in Complex Governance 2025-09-27 19.07.12.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Pre-knowledge%20literature/Allegati/(W5)%20Varieties%20of%20Participation%20in%20Complex%20Governance%202025-09-27%2019.07.12.excalidraw.png)
-
-
-### Communication
-
-The upcoming methods focus mainly on communication. They are a way to inform individuals and maybe hear their *individual* opinions but do not attempt to reach a **collective view or decision**.
-- [[#Listen as spectator]]
-- [[#Express preferences]]
-- [[#Develop preferences]]
-
-#### Listen as spectator
-
-Participants are present only to be informed on a project (or similar) and do not interact at all with their opinion or questions.
-
-This is quite rare as there usually is a space to at least speak up with questions or concerns ([[#Express preferences]]).
-
-#### Express preferences
-
-Almost all meetings offer some opportunity to express preferences to the audiences and officials present.
-
-#### Develop preferences
-
-Some meetings are organised to allow participants to explore, develop and perhaps transform their preferences  and perspectives.
-
-Often they discuss issues with one another (usually in small groups).
-
-### Decision
-
-- [[#Aggregate and Bargain]]
-- [[#Deliberate and Negotiate]]
-- [[#Deploy Technique and Expertise]]
-
-#### Aggregate and Bargain
-
-In this mode, participants know what they want. Their views are **aggregated** into a social choice. They need to give-and-take in order to reach the best available alternative to advance the joint preferences they have.
-
-#### Deliberate and Negotiate
-
-Participants *deliberate* to figure out what they want individually and as a group.
-
-Participants usually absorb educational materials and exchange perspectives to develop their views and discover their interests.
-
-First, there is a process of **interaction and edification**. Then, they enter the **deliberation** phase aiming toward agreement with one another, based on reasons, arguments and principles.
-
-#### Deploy Technique and Expertise
-
-Sometimes decisions are simply taken by the technical expertise of officials. See planners, regulators, social workers, teachers, police officers...
-
-## Authority and Power
-
-The third dimension gauges the impact of public participation.
-
-We can distinguish 5 categories of institutionalised influence and authority that can be divided in 2 categories: those that barely influence public action (indirect power) and those with a direct power:
-- [[#Indirect power]]
-	- [[#Personal benefits]]
-	- [[#Communicative influence]]
-	- [[#Advise and consult]]
-- [[#Direct power]]
-	- [[#Co-governance]]
-	- [[#Direct authority]]
-
-The categories can be listed from least authority to most authority:
-
-![(W5) Varieties of Participation in Complex Governance 2025-09-27 19.26.33.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Pre-knowledge%20literature/Allegati/(W5)%20Varieties%20of%20Participation%20in%20Complex%20Governance%202025-09-27%2019.26.33.excalidraw.png)
-
-
-### Indirect power
-
-#### Personal benefits
-
-In many participatory venues, participants don't really expect to have a great impact. They are there simply to derive the personal benefit of edification or fulfil a sense of civic obligation.
-
-#### Communicative influence
-
-In many cases, the participatory mechanisms exert influence by indirectly altering or mobilising public opinion.
-
-#### Advise and consult
-
-In this, more officials preserve authority and power but commit to receiving input from participants.
-
-### Direct power
-
-#### Co-governance
-
-There can be organisations that strictly collaborate with officials to take and develop public actions.
-#### Direct authority
-
-This is rare but it exists. Some participatory bodies can have direct authority over public decisions.
-
-## The democracy cube
-
-The 3 dimensions analysed ([[#Participant selection]], [[#Communication and Decision]] and [[#Authority and Power]]) and their corresponing methods can be visualised on a 3-dimensional plot:
-
-![(W5) Varieties of Participation in Complex Governance 2025-09-27 19.37.27.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Pre-knowledge%20literature/Allegati/(W5)%20Varieties%20of%20Participation%20in%20Complex%20Governance%202025-09-27%2019.37.27.excalidraw.png)
-
+[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/Allegati/(W5) Varieties of Participation in Complex Governance 2025-09-27 19.07.12.excalidraw\|🖋 Edit in Excalidraw]][[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/Allegati/(W5) Varieties of Participation in Complex Governance 2025-09-27 19.26.33.excalidraw\|🖋 Edit in Excalidraw]][[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/Allegati/(W5) Varieties of Participation in Complex Governance 2025-09-27 19.37.27.excalidraw\|🖋 Edit in Excalidraw]]%%
 
 The plot also shows 2 examples of participatory processes:
 - Agencies
@@ -258,7 +86,7 @@ A great example is the Participatory Budget applied in [[Pôrto Alegre\|Pôrto A
 
 The concept of this system is to avoid corrupt officials taking decisions solely based on money. Citizens are able to better judge where certain investments were most needed. 
 
-Another big advantage was representativeness. Even though this was basically an open venue, the nature of the issues automatically selected participants that were from lower classes in society, making this process fall under the [[#Selective recruit (passive)]] type of [[#Participant selection]].
+Another big advantage was representativeness. Even though this was basically an open venue, the nature of the issues automatically selected participants that were from lower classes in society, making this process fall under the [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance#Selective recruit (passive)\|#Selective recruit (passive)]] type of [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance#Participant selection\|#Participant selection]].
 
 The highlight is on any participatory mechanisms that enhances justice by altering **who makes** particular decisions and policies. The only way to achieve this, is to give these individuals/groups direct authority.
 
@@ -270,4 +98,4 @@ It's important to involve citizens as they may know, locally, the most pressing 
 
 On the other hand, professional may come up with innovative solutions that local citizens may never figure out on their own.
 
-One aspect to keep in mind is the contrast between enhancing effectiveness and [[#Justice]]. When enhancing effectiveness, it's probably better to have a limited amount of very passionate people ([[#Lay stakeholders]]) that can invest time and energy in understanding an issue and coming up with a solution. For justice, instead, more representativity is necessary.
+One aspect to keep in mind is the contrast between enhancing effectiveness and [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance#Justice\|#Justice]]. When enhancing effectiveness, it's probably better to have a limited amount of very passionate people ([[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) Varieties of Participation in Complex Governance#Lay stakeholders\|#Lay stakeholders]]) that can invest time and energy in understanding an issue and coming up with a solution. For justice, instead, more representativity is necessary.

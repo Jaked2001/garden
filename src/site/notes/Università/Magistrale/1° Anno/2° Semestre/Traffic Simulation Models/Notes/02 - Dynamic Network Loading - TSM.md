@@ -1,16 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/traffic-simulation-models/notes/02-dynamic-network-loading-tsm/","tags":["UNI"],"dg-note-properties":{"aliases":["DNL"],"Materia":"TSM","Tipo":"T","Stato":"🟢 Fatto","Slide":["[2 - Dynamic Network Loading - Slides - TSM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Traffic%20Simulation%20Models/Notes/Allegati/2%20-%20Dynamic%20Network%20Loading%20-%20Slides%20-%20TSM.pdf)"],"PDF":null,"Parents":["[[🖥 Traffic Simulation Models|🖥 TSM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/traffic-simulation-models/notes/02-dynamic-network-loading-tsm/","tags":["UNI"],"dg-note-properties":{"aliases":["DNL"],"Materia":"TSM","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[2 - Dynamic Network Loading - Slides - TSM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Traffic Simulation Models/🖥 Traffic Simulation Models|🖥 TSM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/2° Semestre/Traffic Simulation Models/Notes/02 - Dynamic Network Loading - TSM\|02 - Dynamic Network Loading - TSM]]
 
 ```table-of-contents
 ```
-[[03 - Fundamentals of traffic flow modeling - OMT#Macroscopic models]] 
+[[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/Notes/03 - Fundamentals of traffic flow modeling - OMT#Macroscopic models\|03 - Fundamentals of traffic flow modeling - OMT#Macroscopic models]] 
 
 # Dynamic Network Loading
 
-```ad-Definizione
+```ad-definizione
 title: Dynami Network Loading (DNL)
 
 **Dynamic Network Loading** (**DNL**) is the process to reproduce how network flow propagate along the corresponding paths taking into account the time and a variable traffic demand on each path.
@@ -22,7 +22,7 @@ title: Dynami Network Loading (DNL)
 With this method, we are trying to move from path flows to link flows.
 
 We need to account for:
-- [[#Link flow propagation models]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Traffic Simulation Models/Notes/02 - Dynamic Network Loading - TSM#Link flow propagation models\|#Link flow propagation models]]
 - Node behaviour
 - Lane-changing
 
@@ -46,7 +46,7 @@ We need to account for:
 
 These can be classified in several ways. The most popular classification is the division in macro, micro and meso -scopic models.
 
-An alternative classification is that proposed by [[Astarita]] (2002), that can be summarized in the following diagram:
+An alternative classification is that proposed by [[Astarita\|Astarita]] (2002), that can be summarized in the following diagram:
 
 ![Schermata 2025-03-08 alle 16.17.41.png](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Traffic%20Simulation%20Models/Notes/Allegati/Allegati/Schermata%202025-03-08%20alle%2016.17.41.png)
 
@@ -76,7 +76,7 @@ Here, we are mainly interested in microscopic models:
 
 ## Microscopic traffic flow models
 
-```ad-Definizione
+```ad-definizione
 title: Microscopic models
 
 Microscopic models describe each and every vehicle movement.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/02-institutional-entrepreneurship-stri/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/02-institutional-entrepreneurship-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[L2 - Institutional entrepreneurship - Slides - STRI.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]","[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation]]"],"Children":null,"Siblings":null,"Cover":"[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/Allegati/Institutional Entrepreneurship Cover.png]]","tags":["UNI"]}}
 ---
 
 
@@ -23,9 +23,9 @@ In this lecture, we will discuss the concept of institutional entrepreneurship u
 ### Theories:
 
 3 theories to get to the full understanding on the topic:
-- [[#Structuration theory]] (Giddens, 1984)
-- [[#Sociology of technology]] (Bijker and Law, 1992)
-- [[#Institutional theory]] (a.o. North, 1991)
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Structuration theory\|#Structuration theory]] (Giddens, 1984)
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Sociology of technology\|#Sociology of technology]] (Bijker and Law, 1992)
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institutional theory\|#Institutional theory]] (a.o. North, 1991)
 
 ![Screenshot 2025-09-09 alle 11.05.26.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Teoria/Allegati/Allegati/Screenshot%202025-09-09%20alle%2011.05.26.png)
 
@@ -61,11 +61,11 @@ Rules are organizing and coordinating features that coordinate our life. They gu
 - Normative (ex. Give up seat on the bus to elderly people, no standing in front the exit of a train when people are alighting)
 - Cognitive (ex. people getting in line/queues, elderly people are in principle wise)
 
-If rules are socially embedded and are accepted and aligned, they become [[#Institution]]:
+If rules are socially embedded and are accepted and aligned, they become [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institution\|#Institution]]:
 
 ##### Institution
 
-A set of socially embedded and accepted systems of [[#Rules]].
+A set of socially embedded and accepted systems of [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Rules\|#Rules]].
 
  - Institutions are created and reproduced by actors but can also be constraining (duality)
  - Institutions are material and symbolic
@@ -74,7 +74,7 @@ A set of socially embedded and accepted systems of [[#Rules]].
 
 ##### Insitutionalization
 
-for an [[#Institution]] to exist, there should be a process of institutionalization
+for an [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institution\|#Institution]] to exist, there should be a process of institutionalization
 
 - Institutionalization
 	- Homogenization & increasing compatibility with external environment (Di Maggio & Powell, 1983)
@@ -139,7 +139,7 @@ Actors, institutions and technology are all connected by some principles.
 
 Dominant, higly institutionalized socio-technical structures, subject to constant negotiation between strategic actors.
 
-- [?] Difference between [[#Regimes]] and [[#Institution]] and [[#Institutional logic]]?
+- [?] Difference between [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Regimes\|#Regimes]] and [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institution\|#Institution]] and [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institutional logic\|#Institutional logic]]?
 
 ##### Institutional complexity
 
@@ -159,7 +159,7 @@ however, strategic behavior fundamentally relates to the capacity of the individ
 
 ##### De-institutionalisation
 
-The process of de-legimizing an existing [[#Institution]].
+The process of de-legimizing an existing [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institution\|#Institution]].
 ex: delegitimise fossil fuels.
 
 ### Entrepreneurship
@@ -169,8 +169,8 @@ Creative destructure: it's about dismantling the institutionalised way of doing 
 #### Institutional entrepreneurship
 
 It's a **paradox**:
-- [[#Institution]] is about keeping things as they are
-- [[#Entrepreneurship]] is about changing things
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Institution\|#Institution]] is about keeping things as they are
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/02 - Institutional Entrepreneurship - STRI#Entrepreneurship\|#Entrepreneurship]] is about changing things
 
 ## Destabilisation strategies
 

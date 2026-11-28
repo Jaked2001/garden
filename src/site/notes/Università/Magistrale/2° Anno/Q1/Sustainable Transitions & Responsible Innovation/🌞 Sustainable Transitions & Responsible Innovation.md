@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/sustainable-transitions-and-responsible-innovation/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/sustainable-transitions-and-responsible-innovation/","tags":["UNI"],"dg-note-properties":{"aliases":["🌞 STRI","STRI","Sustainable Transitions & Responsible Innovation"],"Materia":"STRI","Professore":"[[Anna J. Wieczorek]]","Tipo":"Corso","Stato":"🟢","Voto":"8","Anno":2,"Semestre":1.1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -25,7 +25,7 @@
 
 Check location and schedule, because it changes!!
 
-![Schermata 2025-09-02 alle 12.18.47.png|500](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Allegati/Schermata%202025-09-02%20alle%2012.18.47.png)
+![Schermata 2025-09-02 alle 12.18.47.png\|500](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Allegati/Schermata%202025-09-02%20alle%2012.18.47.png)
 
 
 # ❗️Evaluation❗️
@@ -72,17 +72,17 @@ Limit the scope (to a country, or a village).
 
 ### 🗣 Portfolio 
 
-- [x] [[2025-09-05]] at 12:00 - **W1 pager** ✅ 2025-09-08
-- [x] [[2025-09-12]] at 12:00 - **W2 pager** ✅ 2025-09-12
-- [x] [[2025-09-19]] at 12:00  - **W3 pager** ✅ 2025-09-19
-- [x] [[2025-10-03]] at 12:00 - **W5 pager** ✅ 2025-10-15
-- [x] [[2025-10-10]] at 12:00 - **W6 pager** ✅ 2025-10-15
-- [x] [[2025-10-17]] at 12:00 - **W7 pager** ✅ 2025-10-17
-- [x] [[2025-10-27]] at 12:00 - ❗️**Portfolio** 🔼 ✅ 2025-10-27
+- [x] [[2025-09-05\|2025-09-05]] at 12:00 - **W1 pager** ✅ 2025-09-08
+- [x] [[2025-09-12\|2025-09-12]] at 12:00 - **W2 pager** ✅ 2025-09-12
+- [x] [[2025-09-19\|2025-09-19]] at 12:00  - **W3 pager** ✅ 2025-09-19
+- [x] [[2025-10-03\|2025-10-03]] at 12:00 - **W5 pager** ✅ 2025-10-15
+- [x] [[2025-10-10\|2025-10-10]] at 12:00 - **W6 pager** ✅ 2025-10-15
+- [x] [[2025-10-17\|2025-10-17]] at 12:00 - **W7 pager** ✅ 2025-10-17
+- [x] [[2025-10-27\|2025-10-27]] at 12:00 - ❗️**Portfolio** 🔼 ✅ 2025-10-27
 
 ### ✍️ Final Exam
 
-- [x] [[2025-11-05]] - ❗️ **Final Exam** ⏫ ✅ 2025-11-05
+- [x] [[_Giornaliera/2025-11-05\|2025-11-05]] - ❗️ **Final Exam** ⏫ ✅ 2025-11-05
 
 
 
@@ -91,8 +91,8 @@ Limit the scope (to a country, or a village).
 
 | Parte     | Data           | Voto |
 | --------- | -------------- | ---- |
-| Portfolio | [[2025-10-24]] | 9    |
-| Exam      | [[2025-11-05]] | 6.6  |
+| Portfolio | [[2025-10-24\|2025-10-24]] | 9    |
+| Exam      | [[_Giornaliera/2025-11-05\|2025-11-05]] | 6.6  |
 | **TOTAL** |                | 8    |
 
 
@@ -130,7 +130,27 @@ ___
 
 
 
-![[STRI-Theory.base]]
+
+```base
+filters:
+  and:
+    - Tipo == "T"
+    - Materia == "STRI"
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - Stato
+    sort: []
+    columnSize:
+      file.name: 592
+  - type: cards
+    name: View
+    image: note.Cover
+
+```
+
 
  
 
@@ -140,7 +160,31 @@ ___
 
 
 
-![[STRI-Readings.base]]
+
+```base
+filters:
+  and:
+    - file.tags.contains("STRI/PreKnowledge")
+views:
+  - type: table
+    name: Table
+    order:
+      - file.name
+      - Autore
+      - Stato
+    sort:
+      - property: file.name
+        direction: ASC
+      - property: Autore
+        direction: ASC
+      - property: Stato
+        direction: DESC
+    columnSize:
+      file.name: 365
+      note.Autore: 278
+
+```
+
 
 
 ___

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/large-scale-optimization-for-transport-and-mobility/diario-innovation-and-entrepreneurship-study/","dg-note-properties":{"aliases":null,"Tipo":"Diario","Materia":"IES","Parents":["[[🚀 Innovation & Entrepreneurship Study|🚀 IES]]"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/large-scale-optimization-for-transport-and-mobility/diario-innovation-and-entrepreneurship-study/","dg-note-properties":{"aliases":null,"Tipo":"Diario","Materia":"IES","Parents":["[[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/🚀 Innovation & Entrepreneurship Study|🚀 IES]]"]}}
 ---
 
 

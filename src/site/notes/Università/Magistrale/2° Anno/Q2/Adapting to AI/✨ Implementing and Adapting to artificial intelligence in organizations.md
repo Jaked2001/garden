@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/adapting-to-ai/implementing-and-adapting-to-artificial-intelligence-in-organizations/","tags":["UNI"],"dg-note-properties":{"aliases":["✨ IAAIO"],"Materia":"IAAIO","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"6.2","Anno":2,"Semestre":1.2,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q2/adapting-to-ai/implementing-and-adapting-to-artificial-intelligence-in-organizations/","tags":["UNI"],"dg-note-properties":{"aliases":["✨ IAAIO"],"Materia":"IAAIO","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"6.2","Anno":2,"Semestre":1.2,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 
@@ -44,7 +44,7 @@ Group assignment (45%): Become the expert yourself and implement your newly acqu
 - Group presentation (Pitch; 15% of assignment grade)
 - Peer Feedback (below/above average individual effort in group can impact individual grade)
 
-due: [[2026-02-03]]
+due: [[2026-02-03\|2026-02-03]]
 Groups of 5 students
 Get in touch with companies or organizations whoj are currently/have recently introduced AI work
 Find out more about their motivation to introduce AI and their current challenges...
@@ -55,13 +55,13 @@ Find out more about their motivation to introduce AI and their current challenge
 
 ### ✍️ Midterm Exam
 
-- [!] [[2025-12-09]] - **Midterm exam** ⏫ 
+- [!] [[2025-12-09\|2025-12-09]] - **Midterm exam** ⏫ 
 
 
 ### 🗣 Projects 
 
-- [!] [[2026-01-13]] - Report presentation
-- [!] [[2026-01-27]] - **Assgm** 🔼
+- [!] [[2026-01-13\|2026-01-13]] - Report presentation
+- [!] [[2026-01-27\|2026-01-27]] - **Assgm** 🔼
 
 ## 💯 Grade
 

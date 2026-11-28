@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w6-justice-in-energy-transitions/","tags":["STRI/PreKnowledge"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w6-justice-in-energy-transitions/","tags":["STRI/PreKnowledge"],"dg-note-properties":{"aliases":["(Williams & Doyon, 2019)"],"Titolo":"Justice in Energy Transitions","Autore":["[[Stephen Williams|S. Williams]]","[[Andréanne Doyon|A. Doyon]]"],"URL":"https://doi.org/10.1016/j.eist.2018.12.001","PDF":["[[Williams S. - Justice in Energy Transitions - STRI.pdf]]"],"Canale":"[[ScienceDirect]]","Tipo":"Articolo","Stato":"✅","Cite":"Williams, S., & Doyon, A. (2019). Justice in energy transitions. Environmental Innovation and Societal Transitions, 31, 144–153. https://doi.org/10.1016/j.eist.2018.12.001","Progetto":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/06 - Environmental Justice - STRI]]"],"Children":null,"Siblings":null,"tags":["STRI/PreKnowledge"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions\|(W6) - Justice in Energy Transitions]]
@@ -10,7 +10,7 @@
 
 According to the authors:
 
-```ad-Definizione
+```ad-definizione
 title: Justice
 
 Justice is the fair, equitable and respectful treatment of humans, other species and the environment.
@@ -21,14 +21,14 @@ Justice is the fair, equitable and respectful treatment of humans, other species
 ## Literature review
 
 Divided in 3 sections:
-- [[#Transitions]]
-- [[#Environmental Justice]]
-- [[#Energy Justice]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions#Transitions\|#Transitions]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions#Environmental Justice\|#Environmental Justice]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions#Energy Justice\|#Energy Justice]]
 
 
 ### Transitions
 
-```ad-Definizione
+```ad-definizione
 title: Sustainable energy transition
 
 A sustainable energy transition is defined as "major change in buildings, energy and transport systems that substantially enhance energy efficiency, reduce demand or entail a shift from fossil fuels to renewable inputs. These system transitions entail not only technical changes, but also changes in consumer behaviour, markets, institutions, infrastrcuture, business models and cultural discourses".
@@ -52,7 +52,7 @@ Some scholars argue that transitions should be studied as a process, not as an e
 
 ### Environmental Justice
 
-```ad-Definizione
+```ad-definizione
 title: Environmental justice
 
 **Environmental justice** is defined by the authors as the fair treatment and meaningful involvment of all people regardless of race, color, national origin, or income, with respect to the development, implementation, and enforcement of environmental laws, regulations, and policies.
@@ -78,7 +78,7 @@ Climate justice is focused on assisting those affected by the impacts of climate
 ### Energy Justice
 
 
-```ad-Definizione
+```ad-definizione
 title: Energy justice
 
 **Energy justice** is defined as a global energy system that fairly distributes both the benefits and burdens of energy services, and one that contributes to more representative and inclusive energy decision making.

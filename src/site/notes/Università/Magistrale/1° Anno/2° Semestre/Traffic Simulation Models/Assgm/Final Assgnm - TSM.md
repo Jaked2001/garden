@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/traffic-simulation-models/assgm/final-assgnm-tsm/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/traffic-simulation-models/assgm/final-assgnm-tsm/","dg-note-properties":{"aliases":null,"Materia":"TSM","Tipo":"Es","Stato":"🔴 Fare","PDF":null,"Data":"2025-06-13","Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Traffic Simulation Models/🖥 Traffic Simulation Models|🖥 TSM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 

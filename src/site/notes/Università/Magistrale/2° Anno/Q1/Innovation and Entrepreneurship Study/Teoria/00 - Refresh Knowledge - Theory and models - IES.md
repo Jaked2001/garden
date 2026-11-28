@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/teoria/00-refresh-knowledge-theory-and-models-ies/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/teoria/00-refresh-knowledge-theory-and-models-ies/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"IES","Tipo":"T","Stato":"🟡 Finire","Slide":null,"PDF":null,"URL":"https://ieonline.eitdigital.eu/mod/page/view.php?id=10933","Parents":["[[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/🚀 Innovation & Entrepreneurship Study|🚀 IES]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/00 - Refresh Knowledge - Theory and models - IES\|00 - Refresh Knowledge - Theory and models - IES]]
@@ -11,7 +11,7 @@
 
 ## Technology
 
-```ad-Definizione
+```ad-definizione
 title: Technology
 
 From greek: "the science of craft"
@@ -22,7 +22,7 @@ The purposeful application of information in the design, production, and utiliza
 
 ## Innovation
 
-```ad-Definizione
+```ad-definizione
 title: Innovation
 
 An *Innovation* is the implementation of a new or signficantly improved product, or process, a new marketing method, or a new organizational method in business practices, workplace organization or external relations.
@@ -32,16 +32,16 @@ An *Innovation* is the implementation of a new or signficantly improved product,
 ## Technology vs innovation
 
 ![Refresh Knowledge - Theory and models 2025-09-08 11.09.02.excalidraw.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Innovation%20and%20Entrepreneurship%20Study/Allegati/Refresh%20Knowledge%20-%20Theory%20and%20models%202025-09-08%2011.09.02.excalidraw.png)
-%%[[Refresh Knowledge - Theory and models 2025-09-08 11.09.02.excalidraw|🖋 Edit in Excalidraw]]%%
+
 
 ## Creative Destruction
 
-```ad-Definizione
+```ad-definizione
 title: Creative destruction
 
 **Creative destruction** is the process of industrial mutation that continuously revolutionizes the economic structure from within, contunuously destroying the old one, continuously creating a new one
 
-by [[Joseph Schumpeter\|Joseph Schumpeter]]
+by [[Joseph Schumpeter]]
 ```
 
 Try to find new markets, new industries...
@@ -77,7 +77,7 @@ title: Innovation
 
 Innovation distinguishes between a leader and a follower
 
-[[Steve Jobs\|Steve Jobs]]
+[[Steve Jobs]]
 ```
 
 
@@ -129,9 +129,9 @@ Old players now struggle or are completely out of business
 
 # A wider perspective
 
-- [[#Dynamics of Innovation]]
-- [[#Diffusion of Innovation]]
-- [[#Disruptive Innovation]]
+- [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/00 - Refresh Knowledge - Theory and models - IES#Dynamics of Innovation\|#Dynamics of Innovation]]
+- [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/00 - Refresh Knowledge - Theory and models - IES#Diffusion of Innovation\|#Diffusion of Innovation]]
+- [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/00 - Refresh Knowledge - Theory and models - IES#Disruptive Innovation\|#Disruptive Innovation]]
 
 We need to look beyond a single market or perspective.
 

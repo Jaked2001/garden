@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/teoria/02-business-model-and-usp-ies/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"IES","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[🚀 Innovation & Entrepreneurship Study|🚀 IES]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/teoria/02-business-model-and-usp-ies/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"IES","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/🚀 Innovation & Entrepreneurship Study|🚀 IES]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/02 - Business model and USP - IES\|02 - Business model and USP - IES]]
@@ -9,14 +9,14 @@
 
 ## What is a business model?
 
-```ad-Definizione
+```ad-definizione
 title: Business Model
 
 Possible definitions of a **Business Model**
 
 The logic that connects technical potential eith the realization of economic value (Chesbrough and Rosenbloom, 2002)
 
-It describes the rationale of how an organization creates, delivers, and capture value ([[Forbes\|Forbes]])
+It describes the rationale of how an organization creates, delivers, and capture value ([[Forbes]])
 
 It describes the rationale of how an organization *creates*, *delivers* and *capture value* starting from an *idea* (Osterwalder)
 

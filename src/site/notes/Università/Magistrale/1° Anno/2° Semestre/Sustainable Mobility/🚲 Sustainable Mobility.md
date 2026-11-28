@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/sustainable-mobility/sustainable-mobility/","tags":["UNI"],"dg-note-properties":{"aliases":["Sustainable Mobility","🚲 SM"],"Materia":"SM","Professore":"[[Personale/Contatti/Javier Ortigosa\|Javier Ortigosa]]","Tipo":"Corso","Stato":"🟢","Voto":"8.40","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/sustainable-mobility/sustainable-mobility/","tags":["UNI"],"dg-note-properties":{"aliases":["Sustainable Mobility","🚲 SM"],"Materia":"SM","Professore":"[[Personale/Contatti/Javier Ortigosa]]","Tipo":"Corso","Stato":"🟢","Voto":"8.40","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 

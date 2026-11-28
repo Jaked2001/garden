@@ -7,7 +7,7 @@
 ```table-of-contents
 ```
 
-[[Walt Disney Method]]
+[[Walt Disney Method\|Walt Disney Method]]
 1. Start with very crazy idea
 2. More realistic ideas
 3. Group that will implement the most realistic ideas
@@ -27,7 +27,7 @@ Business model is always under development. Even when defined, it's already old 
 
 ## Value proposition canvas
 
-```ad-Definizione
+```ad-definizione
 title: Value proposition
 
 **Value proposition** is a simple way to understand your customers nedes and design products and services they want.

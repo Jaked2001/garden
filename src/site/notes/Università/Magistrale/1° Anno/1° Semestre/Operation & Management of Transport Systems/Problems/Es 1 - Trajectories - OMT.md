@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/problems/es-1-trajectories-omt/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/1-semestre/operation-and-management-of-transport-systems/problems/es-1-trajectories-omt/","dg-note-properties":{"aliases":null,"Materia":"OMT","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[[Discussion Session 1 - Trajectories.pdf]]"],"Data":"2024-10-15","Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Operation & Management of Transport Systems/🚦 Operation & Management of Transport Systems|OMT]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 

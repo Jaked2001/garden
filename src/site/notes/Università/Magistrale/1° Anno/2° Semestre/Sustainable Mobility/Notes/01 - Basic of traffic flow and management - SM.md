@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/sustainable-mobility/notes/01-basic-of-traffic-flow-and-management-sm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SM","Tipo":"T","Stato":"🟠 Studiare","Slide":["[1 - Basic of traffic flow and management - SM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Sustainable%20Mobility/Notes/Allegati/1%20-%20Basic%20of%20traffic%20flow%20and%20management%20-%20SM.pdf)","[1.2 - Basic of traffic flow and management - Slides - SM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Sustainable%20Mobility/Notes/Allegati/1.2%20-%20Basic%20of%20traffic%20flow%20and%20management%20-%20Slides%20-%20SM.pdf)"],"PDF":null,"Parents":["[[🚲 Sustainable Mobility|🚲 SM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/sustainable-mobility/notes/01-basic-of-traffic-flow-and-management-sm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"SM","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[1 - Basic of traffic flow and management - SM.pdf]]","[[1.2 - Basic of traffic flow and management - Slides - SM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/🚲 Sustainable Mobility|🚲 SM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/2° Semestre/Sustainable Mobility/Notes/01 - Basic of traffic flow and management - SM\|01 - Basic of traffic flow and management - SM]]
@@ -15,7 +15,7 @@
 
 ### Spacing
 
-```ad-Definizione
+```ad-definizione
 title: Spacing ($s$)
 
 Spacing is the distance between the front of 2 cars.
@@ -42,14 +42,14 @@ Density is the number of vehicle observed at a certain time per unit of length.
 
 ### Time mean Speed
 
-```ad-Definizione
+```ad-definizione
 title: Time mean Speed ($TMS$ or $v_{t}$)
 
 The **Time mean Speed** is the average velocity based on time.
 
-$
+$$
 v_{t} = \frac{\sum\limits_{i=1}^{N}v_{i}}{N}
-$
+$$
 
 ```
 
@@ -60,7 +60,7 @@ $
 ### Space mean speed
 
 
-```ad-Definizione
+```ad-definizione
 title: Space mean speed ($SMS$ or $v_{s}$)
 
 The **Space mean speed** is the average velocity based on distance travelled

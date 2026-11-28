@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/travel-demand-and-behavioural-modeling/","tags":["UNI"],"dg-note-properties":{"aliases":["Travel Demand & Behavioural Modeling","🧠 TDBM","Travel Demand and Behavioural Modeling"],"Materia":"TDBM","Professore":"[[Lídia Montero\|Lídia Montero]]","Tipo":"Corso","Stato":"🟢","Voto":"8.00","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/travel-demand-and-behavioural-modeling/","tags":["UNI"],"dg-note-properties":{"aliases":["Travel Demand & Behavioural Modeling","🧠 TDBM","Travel Demand and Behavioural Modeling"],"Materia":"TDBM","Professore":"[[Lídia Montero]]","Tipo":"Corso","Stato":"🟢","Voto":"8.00","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -36,10 +36,10 @@ sort by description
 
 ## Evaluation Structure
 
-- 50% [[#✍️ Exams]]
-	- 1/3 [[#Midterm]]
-	- 2/3 [[#Final]]
-- 50% [[#🗣 Assignments]]
+- 50% [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling#✍️ Exams\|#✍️ Exams]]
+	- 1/3 [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling#Midterm\|#Midterm]]
+	- 2/3 [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling#Final\|#Final]]
+- 50% [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling#🗣 Assignments\|#🗣 Assignments]]
 	- 1/3 each assignment
 
 
@@ -47,12 +47,12 @@ sort by description
 
 #### Midterm
 
-- [x] [[2025-04-08]] - **Midterm** ⏫ ✅ 2025-04-08
+- [x] [[2025-04-08\|2025-04-08]] - **Midterm** ⏫ ✅ 2025-04-08
 Midterm is a pen and paper exam. No computer.
 
 #### Final
 
-- [x] [[2025-05-27]] - ❗️ **Final Exam** ⏫ ✅ 2025-05-27
+- [x] [[2025-05-27\|2025-05-27]] - ❗️ **Final Exam** ⏫ ✅ 2025-05-27
 Final exam is a pen and paper exam. No computer.
 
 Part 2:
@@ -64,27 +64,27 @@ Part 2:
 
 ### 🗣 Assignments
 
-- [x] [[2025-03-30]] - **Assgm 1** 🔼 ✅ 2025-03-29
-- [x] [[2025-05-04]] - **Assgm 2** 🔼 ✅ 2025-05-11
-- [x] [[2025-06-08]] - **Assgm 3** 🔼 ✅ 2025-06-08
+- [x] [[2025-03-30\|2025-03-30]] - **Assgm 1** 🔼 ✅ 2025-03-29
+- [x] [[2025-05-04\|2025-05-04]] - **Assgm 2** 🔼 ✅ 2025-05-11
+- [x] [[2025-06-08\|2025-06-08]] - **Assgm 3** 🔼 ✅ 2025-06-08
 
 
 ## 💯 Grade
 
-$
+$$
 \frac{P + E}{2}
-$
+$$
 where:
 - $P = \frac{1}{3}\left( P_{1} +P_{2} + P_{3} \right)$
 - $E = \max{\left( F_{2}, \frac{F_{1}+2F_{2}}{3} \right)}$
 
 | Parte     | Data           | Voto |
 | --------- | -------------- | ---- |
-| Assgm 1   | [[2025-03-30]] | 8.75 |
-| Assgm 2   | [[2025-05-04]] |      |
-| Assgm 3   | [[2025-06-01]] |      |
-| Midterm   | [[2025-04-08]] | 8.76 |
-| Final     | [[2025-05-27]] |      |
+| Assgm 1   | [[2025-03-30\|2025-03-30]] | 8.75 |
+| Assgm 2   | [[2025-05-04\|2025-05-04]] |      |
+| Assgm 3   | [[2025-06-01\|2025-06-01]] |      |
+| Midterm   | [[2025-04-08\|2025-04-08]] | 8.76 |
+| Final     | [[2025-05-27\|2025-05-27]] |      |
 | **TOTAL** |                |      |
 
 
@@ -160,10 +160,10 @@ ___
 
 | File                                                                                                                                     | Stato     | PDF                                                                                                                                                                       | Solution                                                                                                                                                                          |
 | ---------------------------------------------------------------------------------------------------------------------------------------- | --------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [2022 - Final - TDBM]]     | 🟡 Finire | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/2022 - Final - TDBM.md\\|2022 - Final - TDBM]]</li></ul>                   | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2022 - Final Sol - TDBM.pdf\\|2022 - Final Sol - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Exams/2022%20-%20Final%20-%20TDBM.md)</li></ul>     |
-| [2022 - Partial - TDBM]] | 🟢 Fatto  | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2022 - Partial - TDBM.pdf\\|2022 - Partial - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Exams/2022%20-%20Partial%20-%20TDBM.md)</li></ul> | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2022 - Partial Sol - TDBM.pdf\\|2022 - Partial Sol - TDBM.pdf]]</li></ul> |
-| [2023 - Final - TDBM]]     | 🟢 Fatto  | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2023 - Final - TDBM.pdf\\|2023 - Final - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Exams/2023%20-%20Final%20-%20TDBM.md)</li></ul>     | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2023 - Final Sol - TDBM.pdf\\|2023 - Final Sol - TDBM.pdf]]</li></ul>     |
-| [2024 - Final - TDBM]]     | 🟢 Fatto  | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2024 - Final - TDBM.pdf\\|2024 - Final - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Exams/2024%20-%20Final%20-%20TDBM.md)</li></ul>     | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2024 - Final Sol - TDBM.pdf\\|2024 - Final Sol - TDBM.pdf]]</li></ul>     |
+| [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/2022 - Final - TDBM\|2022 - Final - TDBM]]     | 🟡 Finire | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/2022 - Final - TDBM\|2022 - Final - TDBM]]</li></ul>                   | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2022 - Final Sol - TDBM.pdf\\|2022 - Final Sol - TDBM.pdf]]</li></ul>     |
+| [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/2022 - Partial - TDBM\|2022 - Partial - TDBM]] | 🟢 Fatto  | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2022 - Partial - TDBM.pdf\\|2022 - Partial - TDBM.pdf]]</li></ul> | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2022 - Partial Sol - TDBM.pdf\\|2022 - Partial Sol - TDBM.pdf]]</li></ul> |
+| [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/2023 - Final - TDBM\|2023 - Final - TDBM]]     | 🟢 Fatto  | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2023 - Final - TDBM.pdf\\|2023 - Final - TDBM.pdf]]</li></ul>     | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2023 - Final Sol - TDBM.pdf\\|2023 - Final Sol - TDBM.pdf]]</li></ul>     |
+| [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/2024 - Final - TDBM\|2024 - Final - TDBM]]     | 🟢 Fatto  | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2024 - Final - TDBM.pdf\\|2024 - Final - TDBM.pdf]]</li></ul>     | <ul><li>[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Exams/Allegati/2024 - Final Sol - TDBM.pdf\\|2024 - Final Sol - TDBM.pdf]]</li></ul>     |
 
 { .block-language-dataview}
 

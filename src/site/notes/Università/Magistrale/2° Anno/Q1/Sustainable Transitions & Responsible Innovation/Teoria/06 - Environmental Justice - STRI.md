@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/06-environmental-justice-stri/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/06-environmental-justice-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[L6 - Environmental Justice - Slides - STRI.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/06 - Environmental Justice - STRI\|06 - Environmental Justice - STRI]]
@@ -9,8 +9,8 @@
 
 # Home readings
 
-[[(W6) - Justice in energy transitions]]
-[[(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice]]
+[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions\|(W6) - Justice in energy transitions]]
+[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice\|(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice]]
 
 
 # Lecture
@@ -28,11 +28,11 @@ When is something unfair?
 	- Who is part of governance processes and experiments???
 	- Who wins and who loses?
 
-[[(W6) - Justice in Energy Transitions|(Williams & Doyon, 2019)]]
+[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions\|(Williams & Doyon, 2019)]]
 - From a **normative standpoint**, unjust transitions are not sustainable.
 - From an **instrumental standpoint**, injustice erodes political support and social acceptance for transitions
 
-What are the risks of not incorporating justice? There are many answers provided by [[(W6) - Justice in Energy Transitions|(Williams & Doyon, 2019)]]:
+What are the risks of not incorporating justice? There are many answers provided by [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions\|(Williams & Doyon, 2019)]]:
 - Availability and affordability
 - focus on costs and risks rather than benefits
 - lack of public support
@@ -47,7 +47,7 @@ How to overcome these risks?
 - Provide space for dissenting views and voices
 - Recognise diversity of needs and identities of people and communities
 
-```ad-Definizione
+```ad-definizione
 title: Justice
 
 Justice is not about how people are treated (legal rights), but also gow the venefits and burdes of societal activities are distributed ([[Distributive justice]]) and how this distribution is decided upon ([[Procedural justice]]).
@@ -61,11 +61,11 @@ Justice is not about how people are treated (legal rights), but also gow the ven
 - flexibility justice
 - data justice
 
-Based on the approach or framework we use we can distinguish ([[(W6) - Justice in Energy Transitions|(Williams & Doyon, 2019)]]):
+Based on the approach or framework we use we can distinguish ([[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions\|(Williams & Doyon, 2019)]]):
 - Distributive justice
 - procedural justice
 - justice as recognition
-Or [[(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice|(Davoudi & Brooks, 2014)]]:
+Or [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice\|(Davoudi & Brooks, 2014)]]:
 - distribution
 - recognition
 - participation
@@ -75,8 +75,8 @@ Or [[(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Inj
 ## Environmental justice
 
 See papers:
-- [[(W6) - Justice in Energy Transitions]]
-- [[(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions\|(W6) - Justice in Energy Transitions]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice\|(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice]]
 
 
 <div class="transclusion internal-embed is-loaded"><a class="markdown-embed-link" href="/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w6-when-does-unequal-become-unfair-judging-claims-of-environmental-injustice/#the-5-lenses-of-justice" aria-label="Open link"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="svg-icon lucide-link"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a><div class="markdown-embed">
@@ -92,8 +92,8 @@ See papers:
 Most people agree that "a just society is one in which everyone receives a *fair* share of the available resources", but there is much disagreement on what counts as *fair*.
 
 3 main theories can be listed:
-- [[Egalitarianism]]: *Equality* - everyone should receive the same amount regardless of their input or need
-- [[Libertarianism]]: *Equity* - what people receive from society should be based on what they contribute to it
+- [[Egalitarianism\|Egalitarianism]]: *Equality* - everyone should receive the same amount regardless of their input or need
+- [[Libertarianism\|Libertarianism]]: *Equity* - what people receive from society should be based on what they contribute to it
 - [[Utilitarianism\|Utilitarianism]]: *Welfare* - what people receive should be based on their needs
 
 Environmental Justice (EJ) has moved beyond pollution and toxic waste to incorporate the distributional patterns of an expansive range of both *environmental bads* and *environmental goods*
@@ -116,7 +116,7 @@ It's about understanding the differences of those affected by a particular distr
 
 Justice is not only about sharing resources but also about **joining the debate** about what that sharing involves an how it should be managed.
 
-See [[05 - Participation - STRI]].
+See [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI\|05 - Participation - STRI]].
 
 ### Capabilities
 
@@ -128,7 +128,7 @@ Environmental burdens and benefits have a profound impact on people’s capabili
 
 It's about concentrating on **actual opportunities** rather than the means of living.
 
-On such a basis, justice is **not** focused on individuals' happiness or pleasure ([[Utilitarianism]]) or their income and wealth (resource based approach), but on their **freedom** and **capabilities**.
+On such a basis, justice is **not** focused on individuals' happiness or pleasure ([[Utilitarianism\|Utilitarianism]]) or their income and wealth (resource based approach), but on their **freedom** and **capabilities**.
 
 Justice is the capacity of people to function in the lives they choose for themselves.
 

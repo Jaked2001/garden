@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/liveable-cities-and-urban-mobility/notes/2025-15-05-urbanization-of-public-shared-spaces/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/liveable-cities-and-urban-mobility/notes/2025-15-05-urbanization-of-public-shared-spaces/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"LC","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Liveable Cities & Urban Mobility/🌿 Liveable Cities & Urban Mobility|🌿 LC]]"],"Children":null,"Siblings":null,"Con":["[[Anna Gutiérrez Merin]]"],"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/2° Semestre/Liveable Cities & Urban Mobility/Notes/2025-15-05 - Urbanization of public shared spaces\|2025-15-05 - Urbanization of public shared spaces]]

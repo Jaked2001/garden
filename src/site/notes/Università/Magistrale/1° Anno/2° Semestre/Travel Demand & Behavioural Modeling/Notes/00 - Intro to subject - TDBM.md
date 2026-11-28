@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/notes/00-intro-to-subject-tdbm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"TDBM","Tipo":"T","Stato":"🟢 Fatto","Slide":["[0 - Intro to the subject - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Notes/Allegati/0%20-%20Intro%20to%20the%20subject%20-%20TDBM.pdf)"],"PDF":null,"Parents":["[[🧠 Travel Demand & Behavioural Modeling|🧠 TDBM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/notes/00-intro-to-subject-tdbm/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"TDBM","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[0 - Intro to the subject - TDBM.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling|🧠 TDBM]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM\|00 - Intro to subject - TDBM]]
@@ -7,21 +7,21 @@
 ```table-of-contents
 ```
 
-In this course we will study the UTP ([[Urban Transportation Planning]]) 4 stage framework:
-- [[#1 - Data Collection]]
-1. [[#2 - Modeling]]
-2. [[#3 - Forecasting]]
-3. [[#4 - Evaluation]]
+In this course we will study the UTP ([[Urban Transportation Planning\|Urban Transportation Planning]]) 4 stage framework:
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#1 - Data Collection\|#1 - Data Collection]]
+1. [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#2 - Modeling\|#2 - Modeling]]
+2. [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#3 - Forecasting\|#3 - Forecasting]]
+3. [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#4 - Evaluation\|#4 - Evaluation]]
 
 ## Classic 4 stage framework
 
-The classic 4 stage framework is also called **trip-based approach**. This is because it relies trip as unit of analysis. This approach is described in the following paragraph but is becoming more and more limited in the ability to model people mobility as it cannot account for [[Intermodality]] (using more than one mode of transportation for one trip). Therefore, a new approach has been proposed and is gaining popularity: the [[#Activity-based modeling]].
+The classic 4 stage framework is also called **trip-based approach**. This is because it relies trip as unit of analysis. This approach is described in the following paragraph but is becoming more and more limited in the ability to model people mobility as it cannot account for [[Intermodality\|Intermodality]] (using more than one mode of transportation for one trip). Therefore, a new approach has been proposed and is gaining popularity: the [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#Activity-based modeling\|#Activity-based modeling]].
 
 As the name suggests, the framework is made of 4 stages:
-- [[#1 - Data Collection]]
-- [[#2 - Modeling]]
-- [[#3 - Forecasting]]
-- [[#4 - Evaluation]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#1 - Data Collection\|#1 - Data Collection]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#2 - Modeling\|#2 - Modeling]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#3 - Forecasting\|#3 - Forecasting]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#4 - Evaluation\|#4 - Evaluation]]
 
 
 ### 1 - Data Collection
@@ -30,18 +30,18 @@ This is the first stage of the UTP  4 stage framework.
 
 At this stage we need:
 - Socio-economic and land use data
-- Define [[Transport Analysis Zones]] (see [[08. Studio della domanda di trasporto#Zonizzazione|zonizzazione]])
+- Define [[Transport Analysis Zones\|Transport Analysis Zones]] (see [[Università/Triennale/3° Anno/1° Semestre/Tecnica ed Economia dei Trasporti/Appunti/08. Studio della domanda di trasporto#Zonizzazione\|zonizzazione]])
 - Define transportation infrastructure (network)
 
 All the data that is available needs to be grouped by TAZ
 
 ### 2 - Modeling
 
-In the modeling stage, we apply a **4 steps modeling process** (see also: [[08. Studio della domanda di trasporto#Modello a 4 stadi|modello a 4 stadi]]). This is actually the union of 4 models that describe different aspects of transportation:
-- [[#I - Trip generation]]
-- [[#II - Trip Distribution]]
-- [[#III - Mode choice]]
-- [[#IV - Route choice]]
+In the modeling stage, we apply a **4 steps modeling process** (see also: [[Università/Triennale/3° Anno/1° Semestre/Tecnica ed Economia dei Trasporti/Appunti/08. Studio della domanda di trasporto#Modello a 4 stadi\|modello a 4 stadi]]). This is actually the union of 4 models that describe different aspects of transportation:
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#I - Trip generation\|#I - Trip generation]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#II - Trip Distribution\|#II - Trip Distribution]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#III - Mode choice\|#III - Mode choice]]
+- [[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/00 - Intro to subject - TDBM#IV - Route choice\|#IV - Route choice]]
 
 ```ad-warning
 title: Purpose

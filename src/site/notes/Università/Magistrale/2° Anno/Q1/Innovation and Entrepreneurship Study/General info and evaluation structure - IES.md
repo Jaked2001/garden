@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/general-info-and-evaluation-structure-ies/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/general-info-and-evaluation-structure-ies/","dg-note-properties":{"aliases":null,"Tipo":"Note","Stato":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/🚀 Innovation & Entrepreneurship Study|🚀 IES]]"],"Children":null,"Siblings":null,"Cover":null,"tags":null}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/General info and evaluation structure - IES\|General info and evaluation structure - IES]]

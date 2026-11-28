@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w6-when-does-unequal-become-unfair-judging-claims-of-environmental-injustice/","tags":["STRI/PreKnowledge"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w6-when-does-unequal-become-unfair-judging-claims-of-environmental-injustice/","tags":["STRI/PreKnowledge"],"dg-note-properties":{"aliases":["When Does Unequal become Unfair? Judging Claims of Environmental Injustice","(Davoudi & Brooks, 2014)"],"Titolo":"When Does Unequal become Unfair? Judging Claims of Environmental Injustice","Autore":["[[Simin Davoudi|S. Davoudi]]","[[Elizabeth Brooks|E. Brooks]]"],"URL":"https://doi.org/10.1068/a130346p","PDF":["[[Davoudi S. - When does unequal become unfair? - STRI.pdf]]"],"Canale":null,"Tipo":"Articolo","Stato":"✅","Cite":null,"Progetto":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/06 - Environmental Justice - STRI]]"],"Children":null,"Siblings":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - Justice in Energy Transitions]]"],"tags":["STRI/PreKnowledge"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice\|(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice]]
@@ -13,11 +13,11 @@ The author distinguishes 3 layers to justice:
  - **Procedural Justice**: How the distribution is decided upon
 
 Justice is then analysed under 5 lenses:
-- [[#Distribution]]
-- [[#Recognition]]
-- [[#Participation]]
-- [[#Capabilities]]
-- [[#Responsability]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice#Distribution\|#Distribution]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice#Recognition\|#Recognition]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice#Participation\|#Participation]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice#Capabilities\|#Capabilities]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W6) - When Does Unequal become Unfair? Judging Claims of Environmental Injustice#Responsability\|#Responsability]]
 
 ## The 5 lenses of justice
 

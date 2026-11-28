@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/problems/02-data-and-space-problems-tdbm/","dg-note-properties":{"aliases":null,"Materia":"TDBM","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[2 - Data And Space - Problems - TDBM.pdf](/img/user/Universit%C3%A0/Magistrale/1%C2%B0%20Anno/2%C2%B0%20Semestre/Travel%20Demand%20&%20Behavioural%20Modeling/Problems/Allegati/2%20-%20Data%20And%20Space%20-%20Problems%20-%20TDBM.pdf)"],"Data":null,"Parents":["[[🧠 Travel Demand & Behavioural Modeling|🧠 TDBM]]","[[02 - Data and Space - TDBM]]"],"Children":null,"Siblings":null,"tags":null}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/travel-demand-and-behavioural-modeling/problems/02-data-and-space-problems-tdbm/","dg-note-properties":{"aliases":null,"Materia":"TDBM","Tipo":"Es","Stato":"🟢 Fatto","PDF":["[[2 - Data And Space - Problems - TDBM.pdf]]"],"Data":null,"Parents":["[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/🧠 Travel Demand & Behavioural Modeling|🧠 TDBM]]","[[Università/Magistrale/1° Anno/2° Semestre/Travel Demand & Behavioural Modeling/Notes/02 - Data and Space - TDBM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 

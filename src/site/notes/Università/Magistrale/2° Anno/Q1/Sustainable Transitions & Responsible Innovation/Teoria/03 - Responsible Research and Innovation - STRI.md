@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/03-responsible-research-and-innovation-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟠 Studiare","Slide":["[L3 - Responsible Research and Innovation - Slides - STRI.pdf](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Teoria/Allegati/L3%20-%20Responsible%20Research%20and%20Innovation%20-%20Slides%20-%20STRI.pdf)"],"PDF":null,"Parents":["[🌞 STRI]]"],"Children":null,"Siblings":null,"Cover":"[[Image-3.png](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/%F0%9F%8C%9E%20Sustainable%20Transitions%20&%20Responsible%20Innovation.md)","tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/03-responsible-research-and-innovation-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[L3 - Responsible Research and Innovation - Slides - STRI.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]"],"Children":null,"Siblings":null,"Cover":"[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/Allegati/Image-3.png]]","tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/03 - Responsible Research and Innovation - STRI\|03 - Responsible Research and Innovation - STRI]]
@@ -14,13 +14,13 @@
 
 During this lecture the Responsible Research and Innovation Framework will be introduced and discussed.
 
-- [[(W3) Developing a framework for responsible innovation]]
-- [[(W3) Responsible Innovation and Responsible Research and Innovation - Owen & Pansera]]
-- [[(W3) Reviewing responsible research and innovation - lessons for a sustainable innovation research agenda?]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W3) Developing a framework for responsible innovation\|(W3) Developing a framework for responsible innovation]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W3) Responsible Innovation and Responsible Research and Innovation - Owen & Pansera\|(W3) Responsible Innovation and Responsible Research and Innovation - Owen & Pansera]]
+- [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W3) Reviewing responsible research and innovation - lessons for a sustainable innovation research agenda?\|(W3) Reviewing responsible research and innovation - lessons for a sustainable innovation research agenda?]]
 
 # Lecture
 
-by [[Johanna Höffken]]
+by [[Johanna Höffken\|Johanna Höffken]]
 
 It's a framework, a critique...
 
@@ -86,9 +86,9 @@ There are dangers on relying on a purely evidential and **Consequentialist** app
 
 
 
-# [[Collingridge Dilemma]]
+# [[Collingridge Dilemma\|Collingridge Dilemma]]
 
-```ad-Teo
+```ad-teo
 title: Collingridge Dilemma
 
 When a new technology is introduced (*Technology Ideation*), it is easy to **control** but very hard to know or **predict** its future implications.
@@ -153,13 +153,13 @@ Aim to combine innovation as a profit-driven, competitive, market-based activity
 
 ## The emergence of RRI in the EU context
 
-[[Commissione Europea|European Commission]] (EC) (not elected by us). It has the right to propose new laws and regulations...
+[[Commissione Europea\|European Commission]] (EC) (not elected by us). It has the right to propose new laws and regulations...
 
 A content of the EC is Research and Innovation.
 
-According to [[🇪🇺 European Union|EU]]: 
+According to [[Università/Magistrale/_Sapienza/Road Safety/Teoria/🇪🇺 European Union\|EU]]: 
 
-```ad-Definizione
+```ad-definizione
 title: Responsible Research and Innovation
 
 RRI It's an approach that anticipates and assesses potential implications and societal expectations with regard to research and innovation, with the aim to foster the design of inclusive and sustainable research and innovation.
@@ -218,7 +218,7 @@ this means engaging more people:
 - education community
 - business 
 
-```ad-Definizione
+```ad-definizione
 title: Responsible Research and Innovation (RRI)
 **Responsible Research and Innovation** is a transparent, interactive process by which societal actors and innovators become mutually responsive to each other with a view to the (ethical) acceptability, sustainability and societal desirability of the innovation process and its marketable products (in order to allow a proper embedding of scientific and technological advances in our society).
 

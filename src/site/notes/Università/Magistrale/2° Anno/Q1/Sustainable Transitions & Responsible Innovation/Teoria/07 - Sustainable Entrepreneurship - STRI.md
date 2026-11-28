@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/07-sustainable-entrepreneurship-stri/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/07-sustainable-entrepreneurship-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟠 Studiare","Slide":null,"PDF":["[[L7 - Sustainable entrepreneurship - Slides - STRI 1.pdf]]"],"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/07 - Sustainable Entrepreneurship - STRI\|07 - Sustainable Entrepreneurship - STRI]]
 
 ```table-of-contents
 ```
-Slides: [[L7 - Sustainable entrepreneurship - Slides - STRI 1.pdf]]
+Slides: [L7 - Sustainable entrepreneurship - Slides - STRI 1.pdf](/img/user/Universit%C3%A0/Magistrale/2%C2%B0%20Anno/Q1/Sustainable%20Transitions%20&%20Responsible%20Innovation/Teoria/Allegati/L7%20-%20Sustainable%20entrepreneurship%20-%20Slides%20-%20STRI%201.pdf)
 
 # Home readings
 

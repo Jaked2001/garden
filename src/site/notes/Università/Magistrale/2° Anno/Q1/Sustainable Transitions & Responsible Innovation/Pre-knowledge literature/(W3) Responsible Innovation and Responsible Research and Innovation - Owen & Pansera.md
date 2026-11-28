@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w3-responsible-innovation-and-responsible-research-and-innovation-owen-and-pansera/","tags":["STRI/PreKnowledge"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w3-responsible-innovation-and-responsible-research-and-innovation-owen-and-pansera/","tags":["STRI/PreKnowledge"],"dg-note-properties":{"aliases":["(Owen & Pansera, 2019)"],"Titolo":"Responsible Innovation and Responsible Research and Innovation","URL":"https://china.elgaronline.com/view/edcoll/9781784715939/9781784715939.00010.xml","PDF":["[[Owen et al. - RI and RRI - STRI.pdf]]"],"Canale":null,"Tipo":"Articolo","Stato":"✅","Cite":"Owen, R., & Pansera, M. (2019). Responsible Innovation and Responsible Research and Innovation. In D. Simon, S. Kuhlmann, J. Stamm, & W. Canzler (Eds), Handbook on Science and Public Policy. Edward Elgar Publishing. https://doi.org/10.4337/9781784715946.00010","Progetto":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/03 - Responsible Research and Innovation - STRI]]"],"Children":null,"Siblings":null,"tags":["STRI/PreKnowledge"],"Autore":["[[Richard Owen|R. Owen]]","[[Mario Pansera|M. Pansera]]"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W3) Responsible Innovation and Responsible Research and Innovation - Owen & Pansera\|(W3) Responsible Innovation and Responsible Research and Innovation - Owen & Pansera]]
@@ -10,7 +10,7 @@ Pag 35-48
 
 RRI is born the European Commission, differently from RI
 
-```ad-Definizione
+```ad-definizione
 title: Responsible Research and Innovation (RRI)
 **Responsible Research and Innovation** is a transparent, interactive process by which societal actors and innovators become mutually responsive to each other with a view to the (ethical) acceptability, sustainability and societal desirability of the innovation process and its marketable products (in order to allow a proper embedding of scientific and technological advances in our society).
 

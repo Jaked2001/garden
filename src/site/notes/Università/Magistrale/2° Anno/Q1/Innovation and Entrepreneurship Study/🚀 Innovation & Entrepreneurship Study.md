@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/innovation-and-entrepreneurship-study/","tags":["UNI"],"dg-note-properties":{"aliases":["🚀 IES"],"Materia":"IES","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"7.1","Anno":2,"Semestre":1.1,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/innovation-and-entrepreneurship-study/","tags":["UNI"],"dg-note-properties":{"aliases":["🚀 IES"],"Materia":"IES","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"7.1","Anno":2,"Semestre":1.1,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -35,16 +35,16 @@ sort by description
 
 ## Evaluation Structure
 
-[[General info and evaluation structure - IES]]
+[[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/General info and evaluation structure - IES\|General info and evaluation structure - IES]]
 
 Only Group assignment: project report
 
 ### 🗣 Projects 
 
 
-- [x] [[2025-10-02]] - **Midterm Pitch** 🔼 ✅ 2025-10-02
-- [x] [[2025-10-23]] - **Final Pitch** 🔼 ✅ 2025-10-23
-- [x] [[2025-10-24]] - **Final Report** ⏫ ✅ 2025-10-24
+- [x] [[2025-10-02\|2025-10-02]] - **Midterm Pitch** 🔼 ✅ 2025-10-02
+- [x] [[2025-10-23\|2025-10-23]] - **Final Pitch** 🔼 ✅ 2025-10-23
+- [x] [[2025-10-24\|2025-10-24]] - **Final Report** ⏫ ✅ 2025-10-24
 
 
 Report layout:
@@ -66,8 +66,8 @@ Report layout:
 
 | Part         | Date           | Grade |
 | ------------ | -------------- | ----- |
-| Final Pitch  | [[2025-10-23]] |       |
-| Final report | [[2025-10-24]] |       |
+| Final Pitch  | [[2025-10-23\|2025-10-23]] |       |
+| Final report | [[2025-10-24\|2025-10-24]] |       |
 | **TOTAL**    |                |       |
 
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/teoria/01-impact-of-technology-ies/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/innovation-and-entrepreneurship-study/teoria/01-impact-of-technology-ies/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"IES","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/🚀 Innovation & Entrepreneurship Study|🚀 IES]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/01 - Impact of technology - IES\|01 - Impact of technology - IES]]
@@ -13,7 +13,7 @@
 
 
 
-# [[01.1 - Technology Delta and Barriers - IES]]
+# [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/01.1 - Technology Delta and Barriers - IES\|01.1 - Technology Delta and Barriers - IES]]
 
 ```table-of-contents
 ```
@@ -25,7 +25,7 @@ Steps:
 
 ## Introduction
 
-```ad-Definizione
+```ad-definizione
 title: Technology Delta
 
 How much better the new technology is compared to the one we are currently use.
@@ -140,7 +140,7 @@ Sometimes it takes time to build
 
 
 
-# [[01.2 - Foresight - IES]]
+# [[Università/Magistrale/2° Anno/Q1/Innovation and Entrepreneurship Study/Teoria/01.2 - Foresight - IES\|01.2 - Foresight - IES]]
 
 ```table-of-contents
 ```

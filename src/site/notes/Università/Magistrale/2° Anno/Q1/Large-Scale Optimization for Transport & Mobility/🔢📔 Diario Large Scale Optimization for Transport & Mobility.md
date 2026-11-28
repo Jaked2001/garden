@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/large-scale-optimization-for-transport-and-mobility/diario-large-scale-optimization-for-transport-and-mobility/","dg-note-properties":{"aliases":null,"Tipo":"Diario","Materia":"LSO","Parents":["[[🔢 Large Scale Optimization for Transport & Mobility|🔢 LSO]]"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/large-scale-optimization-for-transport-and-mobility/diario-large-scale-optimization-for-transport-and-mobility/","dg-note-properties":{"aliases":null,"Tipo":"Diario","Materia":"LSO","Parents":["[[Università/Magistrale/2° Anno/Q1/Large-Scale Optimization for Transport & Mobility/🔢 Large Scale Optimization for Transport & Mobility|🔢 LSO]]"]}}
 ---
 
 

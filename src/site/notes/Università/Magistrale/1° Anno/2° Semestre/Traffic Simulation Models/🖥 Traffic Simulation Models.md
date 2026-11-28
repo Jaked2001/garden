@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/traffic-simulation-models/traffic-simulation-models/","tags":["UNI"],"dg-note-properties":{"aliases":["🖥 TSM","TSM"],"Materia":"TSM","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"9.60","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/1-anno/2-semestre/traffic-simulation-models/traffic-simulation-models/","tags":["UNI"],"dg-note-properties":{"aliases":["🖥 TSM","TSM"],"Materia":"TSM","Professore":null,"Tipo":"Corso","Stato":"🟢","Voto":"9.60","Anno":1,"Semestre":2,"Laurea":"Master","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 
@@ -51,30 +51,30 @@ sort by description
 
 ### Partial Exam
 
-- [x] [[2025-04-10]] - Partial test ✅ 2025-04-11
+- [x] [[_Giornaliera/2025-04-10\|2025-04-10]] - Partial test ✅ 2025-04-11
 
 ### 🗣 Projects 
 
 #### Car following
 
 We will have to read a paper and then explain it to the class. We will also need to write a report on the paper
-- [x] [[2025-03-28]] - Car following model lesson ✅ 2025-04-04
-- [x] [[2025-04-25]] - Car following model report ✅ 2025-04-25
+- [x] [[2025-03-28\|2025-03-28]] - Car following model lesson ✅ 2025-04-04
+- [x] [[_Giornaliera/2025-04-25\|2025-04-25]] - Car following model report ✅ 2025-04-25
 
 Report also containing our opinions.
 
 #### Final project
 
 Report to present all the things of the last part of the course plus [[AIMSUM\|AIMSUM]]
-- [x] [[2025-06-13]] - **Final Project** ✅ 2025-06-13
+- [x] [[2025-06-13\|2025-06-13]] - **Final Project** ✅ 2025-06-13
 
 ## 💯 Grade
 
 | Parte         | Data           | Voto |
 | ------------- | -------------- | ---- |
-| Mideterm      | [[2025-04-11]] | 8.55 |
-| CFM           | [[2025-04-04]] |      |
-| Final project | [[2025-06-13]] |      |
+| Mideterm      | [[2025-04-11\|2025-04-11]] | 8.55 |
+| CFM           | [[2025-04-04\|2025-04-04]] |      |
+| Final project | [[2025-06-13\|2025-06-13]] |      |
 | **TOTAL**     |                |      |
 
 

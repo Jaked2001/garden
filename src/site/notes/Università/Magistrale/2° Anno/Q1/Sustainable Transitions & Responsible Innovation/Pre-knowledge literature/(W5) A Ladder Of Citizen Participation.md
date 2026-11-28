@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w5-a-ladder-of-citizen-participation/","tags":["STRI/PreKnowledge"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/pre-knowledge-literature/w5-a-ladder-of-citizen-participation/","tags":["STRI/PreKnowledge"],"dg-note-properties":{"aliases":null,"Titolo":null,"Autore":["[[Sherry Arnstein|S. Arnstein]]"],"URL":"http://www.tandfonline.com/doi/abs/10.1080/01944366908977225","PDF":["[[Arnstein S. - A Ladder Of Citizen Participation - STRI.pdf]]"],"Canale":"[[Taylor & Francis]]","Tipo":"Articolo","Stato":"✅","Cite":null,"Progetto":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/05 - Participation - STRI]]"],"Children":null,"Siblings":null,"tags":["STRI/PreKnowledge"]}}
 ---
 
 
@@ -11,7 +11,7 @@ Participation is, in theory, the **cornerstone of democracy**.
 
 ## Citizen participation is citizen power
 
-```ad-Definizione
+```ad-definizione
 title: Citizen participation
 
 **Citizen participation** is a categorical term for citizen power. It is the redistribution of power that enables the have-not citizens, presently excluded from the political and economic processes, to be deliberately included in the future.
@@ -27,20 +27,20 @@ Participation without redistribution of power is an empty and frustrating proces
 ### Types of participation and non-participation
 
 We can distinguish 8 levels of participation. They are ordered from less influence/power to more influence/power:
-1. [[#Manipulation]]
-2. [[#Therapy]]
-3. [[#Informing]]
-4. [[#Consultation]]
-5. [[#Placation]]
-6. [[#Partnership]]
-7. [[#Delegated power]]
-8. [[#Citizen control]]
+1. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Manipulation\|#Manipulation]]
+2. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Therapy\|#Therapy]]
+3. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Informing\|#Informing]]
+4. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Consultation\|#Consultation]]
+5. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Placation\|#Placation]]
+6. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Partnership\|#Partnership]]
+7. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Delegated power\|#Delegated power]]
+8. [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Citizen control\|#Citizen control]]
 
-Some are basically non-participation ([[#Manipulation]] and [[#Therapy]]): citizens don't really have any power, they are just being educated or cured by power-holders.
+Some are basically non-participation ([[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Manipulation\|#Manipulation]] and [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Therapy\|#Therapy]]): citizens don't really have any power, they are just being educated or cured by power-holders.
 
-Some are considered levels of **tokenism** ([[#Informing]], [[#Consultation]], [[#Placation]]): have-nots (citizens, participants) are allowed to hear and be heard but they lack the power to ensure that their views will be taken into account.
+Some are considered levels of **tokenism** ([[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Informing\|#Informing]], [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Consultation\|#Consultation]], [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Placation\|#Placation]]): have-nots (citizens, participants) are allowed to hear and be heard but they lack the power to ensure that their views will be taken into account.
 
-Finally, we find levels that actually give power to the participants in the decision-making process ([[#Partnership]], [[#Delegated power]], [[#Citizen control]]).
+Finally, we find levels that actually give power to the participants in the decision-making process ([[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Partnership\|#Partnership]], [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Delegated power\|#Delegated power]], [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Pre-knowledge literature/(W5) A Ladder Of Citizen Participation#Citizen control\|#Citizen control]]).
 
 They can all be arranged on a ladder, representing the amount of influence/power they have:
 

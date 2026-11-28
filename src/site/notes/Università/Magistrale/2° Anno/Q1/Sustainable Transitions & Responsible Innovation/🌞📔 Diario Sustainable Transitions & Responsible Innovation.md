@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/diario-sustainable-transitions-and-responsible-innovation/"}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/diario-sustainable-transitions-and-responsible-innovation/","dg-note-properties":{"aliases":["🌞📔 Diario STRI"],"Tipo":"Diario","Materia":"STRI","Parents":null}}
 ---
 
 

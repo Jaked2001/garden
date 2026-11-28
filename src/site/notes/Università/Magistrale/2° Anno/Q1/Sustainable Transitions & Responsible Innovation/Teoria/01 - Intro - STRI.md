@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/01-intro-stri/","tags":["UNI"]}
+{"dg-publish":true,"permalink":"/universita/magistrale/2-anno/q1/sustainable-transitions-and-responsible-innovation/teoria/01-intro-stri/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"STRI","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[L1 - Intro - STRI.pdf]]"],"PDF":null,"Parents":["[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/🌞 Sustainable Transitions & Responsible Innovation|🌞 STRI]]"],"Children":null,"Siblings":null,"Cover":"[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/Allegati/Intro to STRI cover.png]]","tags":["UNI"]}}
 ---
 
 
@@ -29,10 +29,10 @@
 
 
 
-# [[Technology]]
+# [[Technology\|Technology]]
 
 
-```ad-Definizione
+```ad-definizione
 title: Technology
 
 **Technology** is knowledge/methods embedded in the objects we use.
@@ -49,11 +49,11 @@ Is technology enough to solve problems?
 - We also need **behavioural change**
 	- Society is giving meaning to technology
 
-Every technology implementation brings with it **[[#Dilemmas]]**
+Every technology implementation brings with it **[[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/01 - Intro - STRI#Dilemmas\|#Dilemmas]]**
 
 ### Dilemmas
 
-Every [[#Technology]] implementation brings with it dilemmas.
+Every [[Università/Magistrale/2° Anno/Q1/Sustainable Transitions & Responsible Innovation/Teoria/01 - Intro - STRI#Technology\|#Technology]] implementation brings with it dilemmas.
 
 For example, we are collecting huge quantities of data. What if the data is leaked?
 
@@ -64,7 +64,7 @@ There are risks associated with implementing new technologies, which raises the 
 **Technological innovation** can be transformative, beneficial and changing the world. But it is also full of risks, *controversies*, ethical dilemmas and higly uncertain.
 ## Societal challenges
 
-```ad-Definizione
+```ad-definizione
 title: Societal challenges
 
 **Societal challenges** are problems that is experienced by a bigger part of society.
@@ -95,9 +95,9 @@ Testing the proposal in a village, with real people. Testing things out in real 
 
 
 
-# [[Collingridge Dilemma]]
+# [[Collingridge Dilemma\|Collingridge Dilemma]]
 
-```ad-Teo
+```ad-teo
 title: Collingridge Dilemma
 
 When a new technology is introduced (*Technology Ideation*), it is easy to **control** but very hard to know or **predict** its future implications.
@@ -122,7 +122,7 @@ As the technology becomes more establish (*technology diffusion*), its effects b
 
 System change is often called a **transition**.
 
-```ad-Definizione
+```ad-definizione
 title: Sustainability transitions
 
 Sustainability transition is the process of going from the status quo (Incumbent regime) to a new regime where we can keep functioning 
