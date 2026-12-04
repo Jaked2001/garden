@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/07b-infiltrazione-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["7b - Infiltrazione","Infiltrazione"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[7b. Infiltrazione 1 - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/7b.%20Infiltrazione%201%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/07b-infiltrazione-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["7b - Infiltrazione","Infiltrazione"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[7b. Infiltrazione 1 - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07b - Infiltrazione - Idro\|07b - Infiltrazione - Idro]]
 
-```ad-Definizione
+```ad-definizione
 title: Infiltrazione
 
 L'**infiltrazione** ha luogo attraverso la superficie del suolo durante e dopo gli eventi meteorici.
@@ -63,7 +63,7 @@ La [[Università/Triennale/3° Anno/1° Semestre/Fondamenti di Geotecnica/Appunt
 
 #### Porosità
 
-```ad-Teo
+```ad-teo
 title: Porosità ($n$)
 
 Rapporto tra il volume dei vuoti e il volume totale
@@ -208,14 +208,14 @@ q = - \left( D \frac{\partial\theta }{\partial z} +k\right)
 $$
 Sostituisco la $q$ così trovata nell'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07b - Infiltrazione - Idro#Equazione di continuità\|#Equazione di continuità]] e ottengo l'**equazione del moto**:
 
-```ad-Teo
+```ad-teo
 title: Equazione di Richards - Equazione del moto
 
 L'equazione del moto monodimensionale nei **mezzi porosi NON saturi** in condizioni **non stazionarie**, detta anche *Equazione di Richards* è:
 
-$
+$$
 \frac{\partial \theta}{\partial t} = \frac{\partial}{\partial z}  \left( D \frac{\partial\theta }{\partial z} +k\right)
-$
+$$
 
 Che tiene conto della *[[09. Elementi di idrogeologia#Permeabilità|permeabilità]] del terreno* e della *diffusività dell'umidità*
 ```
@@ -228,13 +228,13 @@ Per la non linearità l'equazione di Richards è molto difficile da risolvere. P
 
 L'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07b - Infiltrazione - Idro#Equazione del moto - Equazione di Richards\|Equazione di Richards]] può essere integrata abbastanza facilmente supponendo $D$ e $k$ costanti.
 
-```ad-Teo
+```ad-teo
 title: Equazione di Horton
 
 Si ottiene l'Equazione di Horton:
-$
+$$
 f^{*}(t) = f^{*}_{\infty}+(f^{*}_{i}-f_{\infty}^{*}) e^{-kt}
-$
+$$
 dove:
 - $f_\infty^{*}:$ Valore limite ($t \to \infty$)
 - $f_{i}^{*}:$ Valore iniziale ($t = 0$)
@@ -324,7 +324,7 @@ title: Attenzione
 
 In realtà, il [[#Modello di Green-Ampt]] così come è stato descritto fino ad ora non tiene conto di un effetto di cui però si ha conto empiricamente.
 
-![Schermata 2024-07-22 alle 16.42.08.png](/img/user/Schermata%202024-07-22%20alle%2016.42.08.png)
+![[Schermata 2024-07-22 alle 16.42.08.png]]
 
 Quando inizia a piovere solitamente l'intensità di pioggia è minore all'[[#Intensità di infiltrazione potenziale]]. Come detto l'acqua si infiltra tutta, MA NON SOLO: essa si infiltra più velocemente di quanto previsto dal modello. Pertanto, anche quando, in virtù del modello, l'intensità di pioggia supera l'[[#Intensità di infiltrazione potenziale]], per un certo intervallo di tempo $t_{0}$ l'acqua che precipita continuerà comunque a infiltrarsi tutta. Solo dopo $t_{0}$ si ottiene ruscellamento. È pertanto fondamentale, nell'applicazione del modello, tenere conto di questo fenomeno e traslare la curva di infiltrazione teorica.
 
@@ -355,7 +355,7 @@ dove:
 
 L'ente statunitense [[Soil Conservation Service - SCS\|Soil Conservation Service - SCS]] ha introdotto, per la valutazione dell'infiltrazione e delle piogge nette, il Curve Number
 
-```ad-Definizione
+```ad-definizione
 title: Curve Number
 
 Il **Curve Number** è un parametro usato per stimare la quantità d'acqua che defluisce rispetto a tutta quella che tocca terra.

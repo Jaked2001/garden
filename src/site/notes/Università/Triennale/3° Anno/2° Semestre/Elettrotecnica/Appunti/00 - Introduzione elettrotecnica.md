@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/00-introduzione-elettrotecnica/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🪶 Scrivere","Slide":null,"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":["[[Giovanni De Bellis]]"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/00-introduzione-elettrotecnica/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🪶 Scrivere","Slide":null,"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":["[[Personale/Contatti/Giovanni De Bellis]]"]}}
 ---
 
 

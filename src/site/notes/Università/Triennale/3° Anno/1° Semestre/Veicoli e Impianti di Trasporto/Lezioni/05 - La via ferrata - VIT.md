@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/05-la-via-ferrata-vit/"}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/05-la-via-ferrata-vit/","dg-note-properties":{"aliases":["5. La via ferrata"],"Materia":"VIT","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[[5. La via Ferrata - VIT.pdf]]"],"Parents":["[[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/🚲 Veicoli e impianti di trasporto]]"]}}
 ---
 
 leggere dispense
@@ -10,7 +10,7 @@ leggere dispense
 
 ### Corpo stradale
 
-```ad-Definizione
+```ad-definizione
 title: 
 
 L'insieme delle opere civili che predispongono la sede stradale vera e propria e realizzano le opere d'arte, di difesa e protezione, di confine e di integrazione fra l'ambiente esterno e  quello in cui avviene la circolazione ferroviaria.
@@ -24,7 +24,7 @@ Il complesso della massicciata. e dell'armamento, di cui l'elemento fondamentale
 
 ### Tracciato
 
-Grandezza del [[#Corpo stradale]].
+Grandezza del [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/05 - La via ferrata - VIT#Corpo stradale\|#Corpo stradale]].
 
 ## Andamento altimetrico
 

@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/03-introduzione-allo-studio-delle-reti-elettriche-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[Elettrotecnica 1 - Principi - G. Chitarin, page 36](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Appunti/allegati/Elettrotecnica%201%20-%20Principi%20-%20G.%20Chitarin.pdf)"],"Parents":["[[🔌 Elettrotecnica]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/03-introduzione-allo-studio-delle-reti-elettriche-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[[Elettrotecnica 1 - Principi - G. Chitarin.pdf#page=36&selection=1,0,10,10|Elettrotecnica 1 - Principi - G. Chitarin, page 36]]"],"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/03 - Introduzione allo studio delle reti elettriche - ET\|03 - Introduzione allo studio delle reti elettriche - ET]]
 
 ## Rete elettrica
 
-```ad-Definizione
+```ad-definizione
 title: Rete elettrica
 
 Una **rete elettrica** o **circuito elettrico** costituisce il modello semplificato di un qualsiasi sistema in cui avvengono fenomeni di tipo elettrico.
@@ -26,7 +26,7 @@ title: Ipotesi di una rete elettrica
 
 ## Bipolo
 
-```ad-Definizione
+```ad-definizione
 title: Bipolo
 
 Il **bipolo** è un componente accessibile da due poli che gode delle seguenti proprietà:

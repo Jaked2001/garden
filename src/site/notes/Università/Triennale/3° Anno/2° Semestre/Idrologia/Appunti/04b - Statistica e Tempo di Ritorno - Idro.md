@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/04b-statistica-e-tempo-di-ritorno-idro/","dg-note-properties":{"aliases":["4 - Statistica e Tempo di Ritorno","Statistica e Tempo di Ritorno"],"Materia":"Idro","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[4a. Statistica e Tempo di Ritorno - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/4a.%20Statistica%20e%20Tempo%20di%20Ritorno%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/04b-statistica-e-tempo-di-ritorno-idro/","dg-note-properties":{"aliases":["4 - Statistica e Tempo di Ritorno","Statistica e Tempo di Ritorno"],"Materia":"Idro","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[4a. Statistica e Tempo di Ritorno - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/04b - Statistica e Tempo di Ritorno - Idro\|04b - Statistica e Tempo di Ritorno - Idro]]
 
 ## Tempo di Ritorno
 
-```ad-Definizione
+```ad-definizione
 title: Tempo di Ritorno $(T)$
 
 Il **tempo di ritorno** è il tempo medio che intercorre tra il verificarsi di due eventi successivi di entità uguale o superiore ad un valore di assegnata intensità.

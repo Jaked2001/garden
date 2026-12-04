@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/08-motori-vit/"}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/08-motori-vit/","dg-note-properties":{"aliases":["8. VIT"],"Materia":"VIT","Tipo":"T","Stato":"🟡 Finire","Slide":null,"PDF":["[[8. Motori ed equipaggiamenti per la trazione endotermica - VIT.pdf]]"],"Backlink":["[[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/🚲 Veicoli e impianti di trasporto]]"]}}
 ---
 
 
@@ -8,10 +8,10 @@
 # Motore endotermico
 
 Esistono in generale 2 tipi di motori endotermici che sfruttano due diversi cicli:
-- [[#Motore a Ciclo Otto]] - Combustione comandata
-- [[#Motore a Ciclo Diesel]] - Combustione spontanea
+- [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore a Ciclo Otto\|#Motore a Ciclo Otto]] - Combustione comandata
+- [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore a Ciclo Diesel\|#Motore a Ciclo Diesel]] - Combustione spontanea
 
-```ad-Definizione
+```ad-definizione
 title: Motore a combustione interna
 Il **motore a combustione interna** o **motore endotermico** è un particolare motore termico nel quale avviene combustione tramite reazione tra un **carburante** (o **combustibile**: benzina, gasolio, metano, GPL, cherosene...) e un **comburente** (aria).
 ```
@@ -19,10 +19,10 @@ Il **motore a combustione interna** o **motore endotermico** è un particolare m
 Possono essere classificati a seconda della modalità con cui la miscela viene apportata all'interno del motore:
 - Motori **volumetrici** - il fluido motore agisce in maniera intermittente
 	- Motori a movimento **alternativo dei pistoni**
-		- [[#Motore a Ciclo Otto]]
-		- [[#Motore a Ciclo Diesel]]
+		- [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore a Ciclo Otto\|#Motore a Ciclo Otto]]
+		- [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore a Ciclo Diesel\|#Motore a Ciclo Diesel]]
 	- Motori a movimento **rotativo del pistone**
-		- [[#Motore Wankel]]
+		- [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore Wankel\|#Motore Wankel]]
 - Motori **continui** - il fluido motore agisce in maniera continua
 	- Motori a moto **rotativo** rappresentati dalla **turbina a gas**
 
@@ -30,7 +30,7 @@ Possono essere classificati a seconda della modalità con cui la miscela viene a
 
 ## Motore a Ciclo Otto
 
-```ad-Definizione
+```ad-definizione
 title: Motore a Ciclo Otto o ad Accensione Comandata
 
 Nei motori ad **accensione comandata** l'accensione è comandata attraverso una scintilla ad alta tensione che scocca nella miscela aria-combustibile all'interno del cilindro.
@@ -44,7 +44,7 @@ In alcuni motori l'alimentazione avviene tramite iniezione tramite un iniettore 
 
 La caratteristica meccanica è raffigurata nella figura sotto:
 
-![Pasted image 20240207174106.png|650](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/Pasted%20image%2020240207174106.png)
+![Pasted image 20240207174106.png\|650](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/Pasted%20image%2020240207174106.png)
 
 dove:
 - $N=$ Potenza
@@ -89,7 +89,7 @@ $$
 \eta = \frac{1}{qH_{i}}
 \end{align}
 $$
-Si trova, usando valori realistici di consumo e potere energetico, che il rendimento di un [[#Motore a Ciclo Otto]] si aggira intorno a valori
+Si trova, usando valori realistici di consumo e potere energetico, che il rendimento di un [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore a Ciclo Otto\|#Motore a Ciclo Otto]] si aggira intorno a valori
 $$
 \eta_{m} = 25\div 30 \%
 $$
@@ -97,7 +97,7 @@ $$
 
 ## Motore a Ciclo Diesel
 
-```ad-Definizione
+```ad-definizione
 title: Motori a Ciclo Diesel o ad Accensione Spontanea
 Nei motori ad **accensione spontanea** il combustibile è iniettato nell'aria compressa presente nei cilindri del motore e la combustione si innesca a causa delle condizioni di pressione e di temperatura dell'aria stessa.
 ```
@@ -118,7 +118,7 @@ La potenza invece, cresce linearmente (o quasi) con la velocità.
 
 Al fine di realizzare caratteristiche stabili a regime però i costruttori tendono a rendere la curva di coppia più pendente.
 
-Come i [[#Motore a Ciclo Otto]], anche quelli a Diesel hanno bisogno di un motorino di avviamento non essendo capaci di operare a bassi valori di giri.
+Come i [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/08 - Motori - VIT#Motore a Ciclo Otto\|#Motore a Ciclo Otto]], anche quelli a Diesel hanno bisogno di un motorino di avviamento non essendo capaci di operare a bassi valori di giri.
 
 Questi motori, rispetto a quelli a ciclo Otto, presentano rendimenti maggiori, nell'ordine di $35 \div 40\%$.
 

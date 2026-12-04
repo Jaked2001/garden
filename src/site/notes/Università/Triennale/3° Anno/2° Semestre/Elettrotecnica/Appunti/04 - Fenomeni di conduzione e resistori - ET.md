@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/04-fenomeni-di-conduzione-e-resistori-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[Elettrotecnica 1 - Principi - G. Chitarin, page 42](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Appunti/allegati/Elettrotecnica%201%20-%20Principi%20-%20G.%20Chitarin.pdf)"],"Parents":["[[🔌 Elettrotecnica]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/04-fenomeni-di-conduzione-e-resistori-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[[Elettrotecnica 1 - Principi - G. Chitarin.pdf#page=42&selection=1,0,4,9|Elettrotecnica 1 - Principi - G. Chitarin, page 42]]"],"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/04 - Fenomeni di conduzione e resistori - ET\|04 - Fenomeni di conduzione e resistori - ET]]
@@ -9,17 +9,17 @@
 Dato un conduttore cilindrico omogeneo di una certa sezione $S$ collegato ad un generatore, questo sarà attraversato da una certa corrente $I$.
 Tra i due capi del conduttore si può misurare una differenza di potenziale (d.d.p.) $V$.
 
-```ad-Definizione
+```ad-definizione
 title: Resistena Elettrica
 
 In condizioni stazionarie, si osserva proporzionalità diretta tra i valori di $I$ e $V$. Pertanto, il loro rapporto è costante:
-$
+$$
 R = \frac{V}{I}
-$
+$$
 Il parametro di proporzionalità $R$ è detto **resistenza elettrica** e ha le dimensioni fisiche di ohm:
-$
+$$
 [\Omega] = \rm \left[  \frac{V}{A}  \right]
-$
+$$
 
 ```
 
@@ -29,13 +29,13 @@ Quella appena enunciata è la [[I Legge di Ohm\|I Legge di Ohm]]
 
 L'esperienza di Joule dimostra che un conduttore attraversato da corrente si riscalda. Dissipa pertanto energia.
 
-```ad-Teo
+```ad-teo
 title: Potenza dissipata per Effetto Joule ($P_{d}$)
 
 La potenza dissipata per effetto Joule è
-$
+$$
 P_{d} = RI^{2} \qquad \rm [W]
-$
+$$
 
 ```
 
@@ -54,7 +54,7 @@ $$
 
 # [[I Legge di Ohm\|I Legge di Ohm]]
 
-```ad-Teo
+```ad-teo
 title: I Legge di Ohm
 
 La **legge di Ohm** è una formula matematica che descrive la relazione di proporzionalità diretta tra la tensione elettrica $V$ (misurata in [[Volt]]) applicata ai capi di un conduttore elettrico, e la [[Corrente elettrica]] $I$ (espressa in [[Ampere]] che scorre nel conduttore stesso; essa deriva da evidenze empiriche ed è valida per molti materiali conduttori
@@ -79,13 +79,13 @@ dove G prende il nome di [[Università/Triennale/3° Anno/2° Semestre/Elettrote
 
 È possibile definire anche un altro parametro come inverso della [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/04 - Fenomeni di conduzione e resistori - ET#Resistenza elettrica\|#Resistenza elettrica]]:
 
-```ad-Definizione
+```ad-definizione
 title: Conduttanza ($G$)
 
-La **conduttanza** è l'inverso della [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/04 - Fenomeni di conduzione e resistori - ET#Resistenza elettrica\|#Resistenza elettrica]]:
-$
+La **conduttanza** è l'inverso della [[#Resistenza elettrica]]:
+$$
 G = \frac{1}{R} \qquad [S]
-$
+$$
 e si misura in *siemens* ($S$).
 
 ```
@@ -102,7 +102,7 @@ La [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/04 - Fen
 
 # [[II Legge di Ohm\|II Legge di Ohm]]
 
-```ad-Teo
+```ad-teo
 title: Teorema
 
 La **seconda legge di Ohm** lega la resistenza alle dimensioni del conduttore (sezione $S$ e lunghezza $l$).
@@ -110,7 +110,7 @@ $$
 R = \rho \frac{l}{S}
 $$
 dove:
-- $\rho = \rm [\Omega\cdot m]$ - [[Resistività\|Resistività]]
+- $\rho = \rm [\Omega\cdot m]$ - [[Resistività]]
 - $l$ - Lunghezza del conduttore
 - $S$ - Sezione del conduttore
 
@@ -128,7 +128,7 @@ In realtà la resistività dipende anche dalla temperatura:
 
 # [[Resistività\|Resistività]]
 
-```ad-Definizione
+```ad-definizione
 title: Resistività ($\rho$)
 
 La resistività è una caratteristica dei materiali conduttori elettrici che misura la loro capacità di condurre, o meglio, di ostacolare il passaggio di corrente.
@@ -137,7 +137,7 @@ La resistività è una caratteristica dei materiali conduttori elettrici che mis
 
 ## Dipendenza della resistività dalla temperatura
 
-```ad-Teo
+```ad-teo
 title: Dipendenza di $\rho$ dalla temperatura
 La [[resistività]] di un conduttore $\rho$ è funzione della temperatura del conduttore stesso. In prima approssimazione si può considerare la relazione come lineare:
 $$

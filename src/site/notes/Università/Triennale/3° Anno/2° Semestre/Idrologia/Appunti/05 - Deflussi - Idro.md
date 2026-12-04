@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/05-deflussi-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["5 - Deflussi - Idro","Deflussi"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[5. Deflussi - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/5.%20Deflussi%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/05-deflussi-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["5 - Deflussi - Idro","Deflussi"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[5. Deflussi - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/05 - Deflussi - Idro\|05 - Deflussi - Idro]]
@@ -15,7 +15,7 @@
 
 ### Livello idrico
 
-```ad-Definizione
+```ad-definizione
 title: Livello idrico
 Il **livello idrico** è la quota della superficie libera della corrente, misurata a partire da una quota di riferimento arbitraria.
 
@@ -26,7 +26,7 @@ Il **livello idrico** è la quota della superficie libera della corrente, misura
 
 ### Deflusso
 
-```ad-Definizione
+```ad-definizione
 title: Deflusso ($D(t)$)
 
 Il **deflusso** è definito come il volume d'acqua che transita da una sezione in un tempo $\Delta t$
@@ -37,14 +37,14 @@ Il **deflusso** è definito come il volume d'acqua che transita da una sezione i
 
 ### Portata
 
-```ad-Definizione
+```ad-definizione
 title: Portata ($Q(t)$)
 
-$
+$$
 Q(t) = \frac{\partial D(t)}{\partial t}
-$
+$$
 dove:
-- $D(t):$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/05 - Deflussi - Idro#Deflusso\|#Deflusso]]
+- $D(t):$ [[#Deflusso]]
 ```
 
 #### Portata media
@@ -55,7 +55,7 @@ $$
 
 ## Altezza idrometrica
 
-```ad-Definizione
+```ad-definizione
 title: Altezza idrometrica
 
 L'**altezza idrometrica** è la quota idrica misurata a partire dallo *zero idrometrico*.
@@ -76,7 +76,7 @@ La misura dell'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/0
 ```ad-note
 title: Osservazione
 
-Sotto a un ponte il [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/05 - Deflussi - Idro#Livello idrico\|#Livello idrico]] cambia. Si usa pertanto l'[[#Asta idrometrica]] per trovare il sensore.
+Sotto a un ponte il [[#Livello idrico]] cambia. Si usa pertanto l'[[#Asta idrometrica]] per trovare il sensore.
 
 Quando la portata cambia, l'asta e il sensore non registrano più lo stesso livello idrometrico.
 

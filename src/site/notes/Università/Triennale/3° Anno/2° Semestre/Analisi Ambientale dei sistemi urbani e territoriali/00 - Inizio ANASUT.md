@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/00-inizio-anasut/","dg-note-properties":{"aliases":["00 - Inizio ANASUT"],"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[0 - Intro Corso Analisi - ANASUT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/0%20-%20Intro%20Corso%20Analisi%20-%20ANASUT.pdf)"],"PDF":null,"Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/00-inizio-anasut/","dg-note-properties":{"aliases":["00 - Inizio ANASUT"],"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[0 - Intro Corso Analisi - ANASUT.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/00 - Inizio ANASUT\|00 - Inizio ANASUT]]
@@ -15,7 +15,7 @@ Ci sono 2 tipologia di conoscenza differenti:
 ## Conoscenza ordinaria e professionale
 ### Conoscenza professionale
 
-```ad-Definizione
+```ad-definizione
 title: Conoscenza professionale
 La **conoscenza professionale** è una [[#Conoscenza]] che si basa sull'uso di metodoogie scientifiche. È prodotta da professionisti.
 ```
@@ -28,7 +28,7 @@ Il linguaggio tecnico scientifico appare sempre un linguaggio portatore di una v
 
 ### Conoscenza ordinaria
 
-```ad-Definizione
+```ad-definizione
 title: Conoscenza ordinaria
 La **conoscenza ordinaria** è una [[#Conoscenza]] non prodotta attraverso metodologie scientifiche. Deriva dalla frequentazione quotidiana col luogo, dal senso comune, dalla riflessione e dalla meditazione attenta.
 ```

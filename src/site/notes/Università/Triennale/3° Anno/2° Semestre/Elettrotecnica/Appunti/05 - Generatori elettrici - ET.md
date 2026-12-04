@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/05-generatori-elettrici-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[Elettrotecnica 1 - Principi - G. Chitarin, page 54](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Appunti/allegati/Elettrotecnica%201%20-%20Principi%20-%20G.%20Chitarin.pdf)"],"Parents":["[[🔌 Elettrotecnica]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/05-generatori-elettrici-et/","dg-note-properties":{"aliases":null,"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":null,"PDF":["[[Elettrotecnica 1 - Principi - G. Chitarin.pdf#page=54&selection=1,0,3,9|Elettrotecnica 1 - Principi - G. Chitarin, page 54]]"],"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/05 - Generatori elettrici - ET\|05 - Generatori elettrici - ET]]
@@ -55,7 +55,7 @@ dove:
 # [[Generatore ideale di tensione\|Generatore ideale di tensione]]
 
 
-```ad-Definizione
+```ad-definizione
 title: Generatore ideale di tensione
 
 Il **generatore ideale di tensione** è un [[00 - Introduzione elettrotecnica#Dipolo|dipolo]] attivo che verifica la relazione:

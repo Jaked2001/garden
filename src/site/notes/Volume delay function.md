@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/volume-delay-function/"}
+{"dg-publish":true,"permalink":"/volume-delay-function/","dg-note-properties":{"aliases":null,"Tipo":"Definizione","Stato":null,"Parents":["[[Università/Magistrale/1° Anno/1° Semestre/Mobility Modeling/📐 Mobility Modeling|📐 MM]]"],"Children":null,"Siblings":null,"tags":null}}
 ---
 
 # [[Volume delay function\|Volume delay function]]

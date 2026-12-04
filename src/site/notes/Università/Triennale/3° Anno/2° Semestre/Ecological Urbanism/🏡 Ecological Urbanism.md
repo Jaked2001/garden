@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/ecological-urbanism/ecological-urbanism/"}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/ecological-urbanism/ecological-urbanism/","dg-note-properties":{"aliases":["🏡 EU","Ecological Urbanism"],"Materia":"EU","Professore":"[[Tom Rankin]]","Tipo":"Corso","Stato":"🟢","Voto":"I","Anno":3,"Semestre":2,"Parents":["[[Università/Esami]]"],"Children":null,"Laurea":"Triennale"}}
 ---
 
 
@@ -8,7 +8,7 @@
 **🧑🏻‍🏫 Prof:** [[Tom Rankin\|Tom Rankin]]
 **📔 Diario del corso:** [[Università/Triennale/3° Anno/2° Semestre/Ecological Urbanism/🏡📔 Diario Ecological Urbanism\|🏡📔 Diario Ecological Urbanism]]
 **🌐 Sito Web:** 
-**🅿️ Programma:** [[Programma Urbanistico Ecologico 2024.pdf]]
+**🅿️ Programma:** [Programma Urbanistico Ecologico 2024.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/allegati/Programma%20Urbanistico%20Ecologico%202024.pdf)
 **🔑 Classroom:** 2n26pm7
 
 **🕰 Orario:**
@@ -43,7 +43,7 @@ Data 3: III appello
 
 ## Struttura esame
 
-Solo [[#🗣 Orale]]
+Solo [[Università/Triennale/3° Anno/2° Semestre/Ecological Urbanism/🏡 Ecological Urbanism#🗣 Orale\|#🗣 Orale]]
 
 
 ### 🗣 Orale

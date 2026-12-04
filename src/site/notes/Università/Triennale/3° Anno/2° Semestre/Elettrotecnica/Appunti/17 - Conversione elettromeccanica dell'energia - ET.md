@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/17-conversione-elettromeccanica-dell-energia-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Conversione elettromeccanica dell'energia"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":["[17 - Conversione Elettromeccanica dell’energia - ET.pdf](/img/user/17%20-%20Conversione%20Elettromeccanica%20dell%E2%80%99energia%20-%20ET.pdf)"],"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/17-conversione-elettromeccanica-dell-energia-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Conversione elettromeccanica dell'energia"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[17 - Conversione Elettromeccanica dell’energia - ET.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/17 - Conversione elettromeccanica dell'energia - ET\|17 - Conversione elettromeccanica dell'energia - ET]]

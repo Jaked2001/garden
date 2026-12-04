@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/analisi-ambientale-dei-sistemi-urbani-e-territoriali/","dg-note-properties":{"aliases":["Analisi Ambientale","ANASUT"],"Materia":"ANASUT","Tipo":"Corso","Voto":"30","Stato":"🟢","Anno":3,"Semestre":2,"Professore":"[[Personale/Contatti/Giovanni Attili\|Giovanni Attili]]","Parents":["[[Esami]]"],"Children":null,"Siblings":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/🧑‍🌾📔 Diario di Analisi Ambientale dei sistemi urbani e territoriali\|🧑‍🌾📔 Diario di Analisi Ambientale dei sistemi urbani e territoriali]]"],"Laurea":"Triennale"}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/analisi-ambientale-dei-sistemi-urbani-e-territoriali/","dg-note-properties":{"aliases":["Analisi Ambientale","ANASUT"],"Materia":"ANASUT","Tipo":"Corso","Voto":"30","Stato":"🟢","Anno":3,"Semestre":2,"Professore":"[[Personale/Contatti/Giovanni Attili]]","Parents":["[[Università/Esami]]"],"Children":null,"Siblings":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/🧑‍🌾📔 Diario di Analisi Ambientale dei sistemi urbani e territoriali]]"],"Laurea":"Triennale"}}
 ---
 
 
@@ -122,7 +122,7 @@ ___
 
 | File                                                                                                                                                                                  | Stato    | PDF                                                                                                                                                                              | Data          |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [Progetto Orti urbani - (P)orto felicità]] | 🟢 Fatto | <ul><li>[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/allegati/Porto felicità_testo.pdf\\|Porto felicità_testo.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/Progetto%20Orti%20urbani%20-%20(P)orto%20felicit%C3%A0.md)</li></ul> | June 05, 2024 |
+| [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/Progetto Orti urbani - (P)orto felicità\|Progetto Orti urbani - (P)orto felicità]] | 🟢 Fatto | <ul><li>[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/allegati/Porto felicità_testo.pdf\\|Porto felicità_testo.pdf]]</li></ul> | June 05, 2024 |
 
 { .block-language-dataview}
 

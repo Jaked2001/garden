@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/01-atmosfera/","dg-note-properties":{"aliases":["1 - Atmosfera","Atmosfera"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[1. Atmosfera - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/1.%20Atmosfera%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/01-atmosfera/","dg-note-properties":{"aliases":["1 - Atmosfera","Atmosfera"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[1. Atmosfera - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"]}}
 ---
 
 
@@ -55,7 +55,7 @@ Nei primi $10\div15 \,\rm km$ ([[Troposfera\|Troposfera]]) che costituiscono la 
 
 ```ad-note
 title: Osservazione
-Il fatto che nella [[Troposfera\|Troposfera]] l'aria abbia una composizione praticamente è dovuto al fatto che a queste quote sono presenti rilevanti agitazioni che metteno in moto i gas miscelandoli. Si tratta di correnti atmosferiche.
+Il fatto che nella [[Troposfera]] l'aria abbia una composizione praticamente è dovuto al fatto che a queste quote sono presenti rilevanti agitazioni che metteno in moto i gas miscelandoli. Si tratta di correnti atmosferiche.
 
 ```
 
@@ -111,7 +111,7 @@ Quasi la totalità dello spettro è compreso nel campo delle radiazioni a piccol
 
 #### Insolazione
 
-```ad-Definizione
+```ad-definizione
 title: Insolazione
 
 L'**insolazione** è l'intensità dell'irraggiamento su una superficie orizzonale. 
@@ -139,7 +139,7 @@ Essendo la superficie terrestre riscaldata per irraggiamento, emette a sua volta
 
 ##### Albedo
 
-```ad-Definizione
+```ad-definizione
 title: Albedo
 
 L'**albedo** è la quota-parte dell'energia incidente riflessa nello spazio dal sistema Terra-atmosfera.
@@ -159,13 +159,13 @@ La distribuzione della temperatura è variabile nel tempo. Presenta però delle 
 
 ### Gradiente termico verticale
 
-```ad-Teo
+```ad-teo
 title: Gradiente Termico Verticale
 
 Si definisce **Gradiente termico verticale** il rapporto:
-$
+$$
 \gamma = - \frac{dT}{dz}
-$
+$$
 dove:
 - $z$: altitudine
 - $T$: temperatura
@@ -186,7 +186,7 @@ L'atmosfera può essere suddivisa in quattro zone principali:
 
 
 
-```ad-Definizione
+```ad-definizione
 title: Troposfera
 
 La troposfera è la parte dell'atmosfera interessata dai moti turbolenti che **mantengono costante la composizione dell'aria** in tutta la massa e tengono in sospensione le goccioline d'acqua e la polvere.
@@ -214,9 +214,9 @@ La Troposfera termina con la [[Tropopausa\|Tropopausa]], in cui la temperatura �
 
 
 
-```ad-Definizione
+```ad-definizione
 title: Stratosfera
-La **Stratosfera** è lo strato immediatamente sovrastante la [[Troposfera\|Troposfera]].
+La **Stratosfera** è lo strato immediatamente sovrastante la [[Troposfera]].
 ```
 
 Il gradiente termico verticale in questo strato è praticamente nullo essendo i movimenti verticali trascurabili
@@ -235,10 +235,10 @@ La stratosfera si estende fino ai $25\div35 \,\rm km$ d'altitudine e termina con
 
 
 
-```ad-Definizione
+```ad-definizione
 title: Mesosfera
 
-La **mesosfera** è lo strato al di sopra della [[Stratosfera\|Stratosfera]]. È caratterizzata dalla presenza di [[Ozono]], generato dalla radiazione solare nella banda ultravioletta
+La **mesosfera** è lo strato al di sopra della [[Stratosfera]]. È caratterizzata dalla presenza di [[Ozono]], generato dalla radiazione solare nella banda ultravioletta
 
 ```
 
@@ -256,10 +256,10 @@ L'ozono assorbe le radiazioni ultraviolette dell'irraggiamento solare, per cui l
 
 
 
-```ad-Definizione
+```ad-definizione
 title: Termosfera
 
-La termosfera è lo strato sopra la [[Mesosfera\|Mesosfera]]. È la fascia più esterna dell'atmosfera costituita principalmente da idrogeno e ioni prodotti dalla radiazione a bassa lunghezza d'onda.
+La termosfera è lo strato sopra la [[Mesosfera]]. È la fascia più esterna dell'atmosfera costituita principalmente da idrogeno e ioni prodotti dalla radiazione a bassa lunghezza d'onda.
 
 ```
   
@@ -309,7 +309,7 @@ Definiremo dell'aria alcune proprietà:
 
 ### Pressione atmosferica
 
-```ad-Definizione
+```ad-definizione
 title: Pressione atmosferica ($p$)
 
 Si definisce pressione atmosferica la forza esercitata dall'aria libera in quiete sull'unità di area di una superficie con cui è a contatto.
@@ -333,19 +333,19 @@ La pressione, anche in una data quota, varia nello spazio e nel tempo. Si defini
 
 #### Superficie isobarica
 
-```ad-Definizione
+```ad-definizione
 title: Superficie isobarica
 
-La **superficie isobarica** è il luogo dei punti dell'atmosfera che hanno la stessa [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Pressione atmosferica\|#Pressione atmosferica]]. 
+La **superficie isobarica** è il luogo dei punti dell'atmosfera che hanno la stessa [[#Pressione atmosferica]]. 
 
 ```
 
 ##### Isobara
 
-```ad-Definizione
+```ad-definizione
 title: Isobara
 
-L'**isobara** è una linea, intersezione di una [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Superficie isobarica\|#Superficie isobarica]] con una altitudine assegnata.
+L'**isobara** è una linea, intersezione di una [[#Superficie isobarica]] con una altitudine assegnata.
 
 ```
 
@@ -355,7 +355,7 @@ Le isobare relative ad una determinata altitudine sono quindi le linee luogo dei
 
 #### Tensione del vapor d'acqua
 
-```ad-Definizione
+```ad-definizione
 title: Tensione del vapor d'acqua ($\tau$)
 
 La **tensione del vapor d'acqua** ($\tau$) o più semplicemente **vapor d'acqua** è la pressione parziale del vapor d'acqua nell'atmosfera.
@@ -369,9 +369,9 @@ $$
 
 ##### Umidità assoluta
 
-```ad-Definizione
+```ad-definizione
 title: Umidità assoluta ($\rho_{v}$)
-L'**umidità assoluta** è la densità del [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Vapor d'acqua\|#Vapor d'acqua]] nell'atmosfera.
+L'**umidità assoluta** è la densità del [[#Vapor d'acqua]] nell'atmosfera.
 ```
 
 Indicata con $\rho_{d}$ la densità dell'aria secca, la densità dell'aria umida risulta
@@ -395,19 +395,19 @@ Quando l'aria ad una determinata temperatura contiene la massima quantità di va
 
 #### Tensione di saturazione
 
-```ad-Definizione
+```ad-definizione
 title: Tensione di saturazione ($\tau_{s}$)
 
-La **tensione di saturazione** è la [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Tensione del vapor d'acqua\|#Tensione del vapor d'acqua]] quando si guarda ad un [[#Volume d'aria saturo]].
+La **tensione di saturazione** è la [[#Tensione del vapor d'acqua]] quando si guarda ad un [[#Volume d'aria saturo]].
 
 ```
 
 #### Punto di rugiada
 
-```ad-Definizione
+```ad-definizione
 title: Punto di rugiada ($T_{u}$)
 
-Il punto di rugiada o temperatura di rugiada è la temperatura $T_{u}$, per una data [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Umidità assoluta\|#Umidità assoluta]], per cui si ha la saturazione.
+Il punto di rugiada o temperatura di rugiada è la temperatura $T_{u}$, per una data [[#Umidità assoluta]], per cui si ha la saturazione.
 
 ```
 
@@ -418,25 +418,25 @@ La condensazione di un grammo di vapor d'acqua fa aumentare la temperatura di un
 
 ### Umidità relativa
 
-```ad-Definizione
+```ad-definizione
 title: Umidità relativa ($u$)
 
-L'**umidità relativa** è il rapporto tra la [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Tensione del vapor d'acqua\|#Tensione del vapor d'acqua]] di un volume d'aria e la [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Tensione di saturazione\|#Tensione di saturazione]] dello stesso volume d'aria.
-$
+L'**umidità relativa** è il rapporto tra la [[#Tensione del vapor d'acqua]] di un volume d'aria e la [[#Tensione di saturazione]] dello stesso volume d'aria.
+$$
 u = \frac{\tau}{\tau_{s}}
-$
+$$
 
 ```
 
 ### Deficit igrometrico
 
-```ad-Definizione
+```ad-definizione
 title: Deficit igrometrico
 
 Il **deficit igrometrico** è definito come
-$
+$$
 \tau_{d} = \tau_{s}-\tau
-$
+$$
 
 ```
 
@@ -473,17 +473,17 @@ $$
 
 ##### Gradiente adiabatico secco
 
-```ad-Definizione
+```ad-definizione
 title: Gradiente adiabatico secco ($\Gamma_{s}$)
-Il gradiente adiabatico secco è il decremento della temperatura per unità di altitudine ([[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Gradiente termico verticale\|#Gradiente termico verticale]]) che l'aria subisce innalzandosi adiabaticamente, senza che abbia luogo la condensazione.
+Il gradiente adiabatico secco è il decremento della temperatura per unità di altitudine ([[#Gradiente termico verticale]]) che l'aria subisce innalzandosi adiabaticamente, senza che abbia luogo la condensazione.
 
 ```
 
 ##### Gradiente adiabatico umido
 
-```ad-Definizione
+```ad-definizione
 title: Gradiente adiabatico umido ($\Gamma_{u}$)
-Il **gradiente adiabatico umido** è il decremento della temperatura per unità di altitudine ([[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Gradiente termico verticale\|#Gradiente termico verticale]]) che l'aria subisce innalzandosi adiabaticamente, quando il processo è accompagnato dalla condensazione del vapor d'acqua.
+Il **gradiente adiabatico umido** è il decremento della temperatura per unità di altitudine ([[#Gradiente termico verticale]]) che l'aria subisce innalzandosi adiabaticamente, quando il processo è accompagnato dalla condensazione del vapor d'acqua.
 
 ```
 
@@ -502,7 +502,7 @@ A seconda che un volume d'aria, spostato in senso verticale, tenda o meno a torn
 
 ##### Atmosfera stabile
 
-```ad-Definizione
+```ad-definizione
 title: Atmosfera stabile
 L'atmosfera si dice **stabile** quando un volume elementare d'aria, spostato in senso verticale, tende a tornare nella posizione d'origine.
 
@@ -514,10 +514,10 @@ A sua volta l'atmosfera stabile può essere
 
 ###### Atmosfera assolutamente stabile
 
-```ad-Definizione
+```ad-definizione
 title: Atmosfera assolutamente stabile
 
-L'atmosfera si dice **assolutamente stabile** se il [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Gradiente termico verticale\|#Gradiente termico verticale]] $\gamma$ è minore (anche, quindi, se si è in presenza di un'[[#inversione]]) sia di $\Gamma_{s}$ sia di $\Gamma_{u}$.
+L'atmosfera si dice **assolutamente stabile** se il [[#Gradiente termico verticale]] $\gamma$ è minore (anche, quindi, se si è in presenza di un'[[#inversione]]) sia di $\Gamma_{s}$ sia di $\Gamma_{u}$.
 
 
 Se si solleva una massa d'aria la sua temperatura risulta minore e la sua densità maggiore di quella dell'aria che la circonda ed essa tende a scendere e a riassumere la sua posizione iniziale.
@@ -527,10 +527,10 @@ Se si solleva una massa d'aria la sua temperatura risulta minore e la sua densit
 
 ###### Atmosfera condizionalmente stabile
 
-```ad-Definizione
+```ad-definizione
 title: Atmosfera condizionatamente stabile
 
-L'atmosfera si dice **condizionatamente stabile** se il [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Gradiente termico verticale\|#Gradiente termico verticale]] $\gamma$ è minore di $\Gamma_{s}$ ma **NON** di $\Gamma_{u}$.
+L'atmosfera si dice **condizionatamente stabile** se il [[#Gradiente termico verticale]] $\gamma$ è minore di $\Gamma_{s}$ ma **NON** di $\Gamma_{u}$.
 
 In questo caso l'aria è stabile *finché* non vi è condensazione.
 
@@ -540,7 +540,7 @@ Se ha luogo la condensazione, l'aria, spostandosi verticalmente, cambia temperat
 
 ##### Atmosfera instabile
 
-```ad-Definizione
+```ad-definizione
 title: Atmosfera instabile
 
 L'atmosfera si dice **instabile** quando un volume elementare d'aria, spostato in senso verticale, tende ad allontanarsi ulteriormente.
@@ -550,10 +550,10 @@ L'atmosfera si dice **instabile** quando un volume elementare d'aria, spostato i
 
 ###### Atmosfera assolutamente instabile
 
-```ad-Definizione
+```ad-definizione
 title: Atmosfera assolutamente instabile
 
-L'atmosfera si dice **assolutamente instabile** se il [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Gradiente termico verticale\|#Gradiente termico verticale]] $\gamma$ è maggiore sia di $\Gamma_{s}$, sia di $\Gamma_{u}$.
+L'atmosfera si dice **assolutamente instabile** se il [[#Gradiente termico verticale]] $\gamma$ è maggiore sia di $\Gamma_{s}$, sia di $\Gamma_{u}$.
 
 In questo caso l'aria non è mai in equilibrio stabile, sia che avvenga, sia che non avvenga la condensazine del vapor d'acqua durante l'ascesa.
 
@@ -571,14 +571,14 @@ Possiamo quindi definire un [[Università/Triennale/3° Anno/2° Semestre/Idrolo
 
 #### Gradiente barico orizzontale
 
-```ad-Definizione
+```ad-definizione
 title: Gradiente barico orizzontale ($- \vec{G}$)
 Il gradiente barico orizzontale è il vettore
-$
+$$
 -\vec{G} = \text{grad} (p)
-$
+$$
 dove:
-- $p:$ [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Pressione atmosferica\|#Pressione atmosferica]] ad una certa quota
+- $p:$ [[#Pressione atmosferica]] ad una certa quota
 
 ```
 
@@ -591,7 +591,7 @@ Per via della rotazione terrestre, sul vento agisce anche la [[Forza di Coriolis
 
 In queste condizioni, il vento prende il nome di **vento geostrofico** e segue la [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/01 - Atmosfera#Legge di Buys-Ballot\|#Legge di Buys-Ballot]]
 
-```ad-Teo
+```ad-teo
 title: Legge di Buys-Ballot
 
 Il vento geostrofico è diretto parallelamente alle isobare, con verso tale da lasciare a destra, nell'emisfero settentrionale, ed a sinistra in quello medidionale, le pressioni più elevate
@@ -729,7 +729,7 @@ Le precipitazioni iniziano quando le goccioline - dapprima tanto minute da riman
 
 ### Precipitazioni occulte
 
-```ad-Definizione
+```ad-definizione
 title: Precipitazioni occulte
 
 Le precipitazioni occulte consistono nel passaggio di acqua dall'atmosfera al terreno, senza che si generi una vera e propria precipitazione.

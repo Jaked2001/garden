@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/06-metodologie-di-analisi-anasut/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Tipo":"T","Materia":"ANASUT","Stato":"🟢 Fatto","Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"Slide":["[[06 - Metodologie di analisi - slide - ANASUT.pdf]]"],"PDF":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/06-metodologie-di-analisi-anasut/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Tipo":"T","Materia":"ANASUT","Stato":"🟢 Fatto","Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":null,"Slide":["[[06 - Metodologie di analisi - slide - ANASUT.pdf]]"],"PDF":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/06 - Metodologie di analisi - ANASUT\|06 - Metodologie di analisi - ANASUT]]
@@ -7,7 +7,7 @@
 
 
 ```ad-quote
-title: by [[Popper\|Popper]]
+title: by [[Popper]]
 
 "La credenza che ci siano cose come la fisica, la biologia o l'archeologia e che questi campi di studio siano distinguibili dall'oggetto delle loro indagini, mi sembra un residuo del tempo in cui si credeva che una teoria dovesse procedere da una definizione del suo peculiare oggetto.
 Ma tale oggetto, o specie di cose, non costituisce a mio avviso, una base per distinguere le discipline. Le discipline sono distinte, in parte, per ragioni storiche, per motivi di convenienza nell'amministrazione (si pensi alla organizzazione dell'insegnamento e degli impegni) e, in parte, perché le teorie che si costruiscono per risolvere i nostri problemi tendono ad accrescersi all'interno di sistemi unificati. Tuttavia, tutta questa classificazione, e le relative distinzioni, costituiscono una questione relativamente priva di importanza e superficiale. **Noi non siamo studiosi di certe materie, bensì di problemi.** E i problemi possono passare attraverso i confini di qualsiasi materia o disciplina" 
@@ -42,7 +42,7 @@ Nel risolvere un problema mi rendo disponibile ad altri strumenti di indagine ri
 ## Metodologie qualitative
 
 
-```ad-Definizione
+```ad-definizione
 title: Metodologia qualitativa
 
 Metodologie di analisi sono basate su tutto ciò che non è quantificabile ma che risulta essere importante. La dimensione percettiva (ad es. la percezione di sicurezza di un luogo).
@@ -60,7 +60,7 @@ Dimensione ermeneutica: scienza dell'interpretazione.
 
 ## Metodologie quantitative
 
-```ad-Definizione
+```ad-definizione
 title: Metodologie quantitative
 
 Il linguaggio delle metodologie quantitative è un linguaggio matematico.

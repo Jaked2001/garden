@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/01-ruolo-dell-analisi-nella-pianificazione-urbana-e-territoriale-anasut/","dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[1. Problem solving - slide - ANASUT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/1.%20Problem%20solving%20-%20slide%20-%20ANASUT.pdf)","[1b. Territorio - slide - ANASUT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/1b.%20Territorio%20-%20slide%20-%20ANASUT.pdf)"],"PDF":null,"Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/01-ruolo-dell-analisi-nella-pianificazione-urbana-e-territoriale-anasut/","dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[1. Problem solving - slide - ANASUT.pdf]]","[[1b. Territorio - slide - ANASUT.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/01 - Ruolo dell'analisi nella pianificazione urbana e territoriale - ANASUT\|01 - Ruolo dell'analisi nella pianificazione urbana e territoriale - ANASUT]]
@@ -60,7 +60,7 @@ Non c'è scaglionamento: c'è azione e produzione di conoscenza che deriva da qu
 
 ## Etimologia di territorio
 
-```ad-Teo
+```ad-teo
 title: Etimologia di Territorio
 
 L'etimologia della parola rimanda alle attività agricole:
@@ -84,7 +84,7 @@ Il concetto di territorio è un concetto estremamente vago. Viene usato in manie
 
 Definizione di [[Alberto Magnaghi\|Alberto Magnaghi]]:
 
-```ad-Definizione
+```ad-definizione
 title: Territorio
 
 Il **territorio** è il prodotto storico dei processi di coevoluzione di lunga durata fra insediamento umano e ambiente, natura e cultura, e quindi, come esio della trasformazione dell'ambiente ad opera di successivi e stratificati cicli di civilizzazione.
@@ -125,7 +125,7 @@ La pianificazione deve pertanto saper leggere non solo i segni evidenti, ma anch
 
 
 
-```ad-Definizione
+```ad-definizione
 title: Palinsesto
 Il termine **palinsesto** indica in origine una tipologia di manoscritto: questo veniva raschiato per poter ospitare nuove scritture. La nuova scrittura veniva posizionata nell'interlinea, oppure ortogonalmente.
 ```

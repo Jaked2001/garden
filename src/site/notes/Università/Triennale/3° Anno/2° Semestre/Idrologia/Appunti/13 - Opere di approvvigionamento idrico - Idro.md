@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/13-opere-di-approvvigionamento-idrico-idro/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟠 Studiare","Slide":["[13 - Domanda idrica - Idro.pdf](/img/user/13%20-%20Domanda%20idrica%20-%20Idro.pdf)"],"PDF":null,"Parents":null,"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/13-opere-di-approvvigionamento-idrico-idro/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[13 - Domanda idrica - Idro.pdf]]"],"PDF":null,"Parents":null,"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/13 - Opere di approvvigionamento idrico - Idro\|13 - Opere di approvvigionamento idrico - Idro]]

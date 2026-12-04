@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/02-il-consumo-di-suolo-anasut/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[2 - Consumo di suolo - slide - ANASUT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Analisi%20Ambientale%20dei%20sistemi%20urbani%20e%20territoriali/allegati/2%20-%20Consumo%20di%20suolo%20-%20slide%20-%20ANASUT.pdf)"],"PDF":null,"Parents":["[[👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":["[[6. Uso Suolo]]"],"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/analisi-ambientale-dei-sistemi-urbani-e-territoriali/02-il-consumo-di-suolo-anasut/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"ANASUT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[2 - Consumo di suolo - slide - ANASUT.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Analisi Ambientale dei sistemi urbani e territoriali/👨‍🌾 Analisi ambientale dei sistemi urbani e territoriali]]"],"Children":null,"Siblings":["[[Università/Triennale/2° anno/2° Semestre/GIS/GIS 1/6. Uso Suolo]]"],"tags":["UNI"]}}
 ---
 
 
@@ -8,7 +8,7 @@
 
 ## Suolo
 
-```ad-Definizione
+```ad-definizione
 title: Suolo
 
 Il **suolo** è un organismo vivente complesso e dinamico che può essere considerato la **pelle viva della Terra**.

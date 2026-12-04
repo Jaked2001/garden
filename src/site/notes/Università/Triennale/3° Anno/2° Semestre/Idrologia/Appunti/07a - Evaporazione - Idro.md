@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/07a-evaporazione-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["7a - Evaporazione - Idro"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[7a. Evaporazione - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/7a.%20Evaporazione%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/07a-evaporazione-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["7a - Evaporazione - Idro"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[7a. Evaporazione - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07a - Evaporazione - Idro\|07a - Evaporazione - Idro]]
@@ -76,12 +76,12 @@ dove:
 
 Si ricava quindi che:
 
-```ad-Teo
+```ad-teo
 title: Metodo dell'Evaporazione
 
-$
+$$
 E = \frac{E_{r}}{1+\beta}
-$
+$$
 dove:
 - $E_{r}$ è un termine che deriva dall'irraggiamento: è l'evaporazione che avrebbe luogo se il flusso di calore sensibile fosse trascurabile ($H_{s} = 0$). Con $H_{s}=0$, $\beta= 0$
 ```

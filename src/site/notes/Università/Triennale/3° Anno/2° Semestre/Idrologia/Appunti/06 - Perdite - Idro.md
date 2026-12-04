@@ -1,18 +1,18 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/06-perdite-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["6 - Perdite - Idro","6 - Perdite"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[6. Perdite - slide - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/6.%20Perdite%20-%20slide%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":["[[07a - Evaporazione - Idro]]","[[07b - Infiltrazione - Idro]]"],"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/06-perdite-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["6 - Perdite - Idro","6 - Perdite"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[6. Perdite - slide - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07a - Evaporazione - Idro]]","[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/07b - Infiltrazione - Idro]]"],"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro\|06 - Perdite - Idro]]
 
 # Perdite idrogeologiche
 
-```ad-Definizione
+```ad-definizione
 title: Perdite idrogeologiche
 
 Le **perdite idrogeologiche** sono l'insieme dei volumi di portata che entra nel bacino e si perde durante il [[05 - Deflussi - Idro|Deflusso]] senza mai raggiungere la sezione finale.
 
 Costituiscono perdita idrogeologica:
-- [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|#Evapotraspirazione]]
+- [[#Evapotraspirazione]]
 - [[#Intercettazione della vegetazione]]
 - [[#Invaso nelle depressioni]]
 - [[07b - Infiltrazione - Idro|Infiltrazione nel suolo]]
@@ -23,17 +23,17 @@ Il calcolo delle perdite idrologiche ci permette di sapere qual è la quotaparte
 
 ### Pioggia netta
 
-```ad-Definizione
+```ad-definizione
 title: Pioggia netta
 
 La **pioggia netta** è la differenza tra la pioggia e le [[#Perdite idrogeologiche]]:
-$
+$$
 p(t) = i(t) - e(t) - v(t)- s(t) - f(t)
-$
+$$
 dove:
 - $p(t):$ [[02 - Piogge Intense - Idro#Intensità di pioggia|intensità di pioggia]] netta
 - $i(t):$ [[02 - Piogge Intense - Idro#Intensità istantanea di pioggia|Intensità di pioggia]] lorda
-- $e(t):$ Intensità di [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|#Evapotraspirazione]]
+- $e(t):$ Intensità di [[#Evapotraspirazione]]
 - $\nu(t):$ Intensità di [[#Intercettazione della vegetazione]]
 - $s(t):$ Intensità di [[#Invaso nelle depressioni]]
 - $f(t):$ Intensità di [[07b - Infiltrazione - Idro|Infiltrazione]]
@@ -67,7 +67,7 @@ L'evaporazione è un fatto statistico.
 
 #### Intensità di evaporazione
 
-```ad-Definizione
+```ad-definizione
 title: Intensità di evaporazione
 
 L'**intensità di evaporazione** è pari alla differenza del flusso volumetrico d'acqua che passa allo stato di vapore e quello dell'acqua che passa allo stato liquido.
@@ -83,13 +83,13 @@ Questi due flussi sono uguali quando l'aria è **satura**: in questo caso non c'
 
 L'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evaporazione\|#Evaporazione]] si misura in termini di altezza di evaporazione:
 
-```ad-Definizione
+```ad-definizione
 title: Altezza di evaporazione ($E$)
 
 L'**altezza di evaporazione** in un intervallo di tempo $\Delta t$ è il rapporto tra il volume d'acqua evaporato e l'area della superficie evaporante:
-$
+$$
 E = \frac{W_{e}}{A}
-$
+$$
 dove:
 - $W_{e}:$ Volume d'acqua evaporato
 - $A:$ Area della superficie evaporante
@@ -160,10 +160,10 @@ Si tratta dell'acqua usata per:
 
 ### Evapotraspirazione (Evaporazione + Traspirazione)
 
-```ad-Definizione
+```ad-definizione
 title: Evapotraspirazione
 
-L'**evapotraspirazione** è quindi la somma dei contributi di [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evaporazione\|#Evaporazione]] e [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Traspirazione\|#Traspirazione]].
+L'**evapotraspirazione** è quindi la somma dei contributi di [[#Evaporazione]] e [[#Traspirazione]].
 
 ```
 
@@ -175,27 +175,27 @@ Distinguiamo tra
 
 #### Evapotraspirazione potenziale
 
-```ad-Definizione
+```ad-definizione
 title: Evapotraspirazione potenziale
 
-L'**evapotraspirazione potenziale** è l'altezza di [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|#Evapotraspirazione]] che si verificherebbe nel periodo considerato se la *disponibilità idrica fosse talmente elevata da non costituire un fattore limitante*
+L'**evapotraspirazione potenziale** è l'altezza di [[#Evapotraspirazione]] che si verificherebbe nel periodo considerato se la *disponibilità idrica fosse talmente elevata da non costituire un fattore limitante*
 
 ```
 
 
 #### Evapotraspirazione effettiva
 
-```ad-Definizione
+```ad-definizione
 title: Evapotraspirazione effettiva
 
-L'**evapotraspirazione effettiva** è l'altezza di [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|#Evapotraspirazione]] che si verifica nel periodo considerato, limitata da
+L'**evapotraspirazione effettiva** è l'altezza di [[#Evapotraspirazione]] che si verifica nel periodo considerato, limitata da
 - condizioni metereologiche
 - disponibilità idrica
 - stato della vegetazione
 
-$
+$$
 \text{evapotraspirazione}  = \text{pioggia} - \text{acqua drenata} - \text{variazione di umidità nel terreno}
-$
+$$
 
 ```
 
@@ -203,7 +203,7 @@ $
 
 ```ad-note
 title: Osservazione
-L'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|#Evapotraspirazione]] è un fenomeno influenzato dal vento. 
+L'[[#Evapotraspirazione]] è un fenomeno influenzato dal vento. 
 
 Infatti, in presenza di vento vi è un continuo ricambio d'aria al di sopra della superficie evapotraspirante. 
 
@@ -216,10 +216,10 @@ Senza vento, di contro, l'aria arriva a saturazione impedendo il processo.
 
 ##### Lisimetro
 
-```ad-Definizione
+```ad-definizione
 title: Lisimetro
 
-Il **lisimetro** è lo strumento adibito alla misura dell'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|#Evapotraspirazione]].
+Il **lisimetro** è lo strumento adibito alla misura dell'[[#Evapotraspirazione]].
 
 ```
 
@@ -265,7 +265,7 @@ Intercettazione della vegetazione è il volume d'acqua che cade sulla vegetazion
 
 ## Invaso nelle depressioni
 
-```ad-Definizione
+```ad-definizione
 title: Invaso delle depressioni
 
 L'**invaso delle depressioni** è costituito dal volume d'acqua che si accumula nelle depressioni del terreno e non defluisce, ma dopo l'evento evapora o s'infiltra gradualmente.

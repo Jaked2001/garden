@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/00-presentazione-corso-idrologia/","dg-note-properties":{"aliases":["Presentazione corso idrologia"],"Materia":"Idro","Tipo":"T","Stato":"🪶🟡 Scrivere","Slide":["[0. Presentazione Corso - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/0.%20Presentazione%20Corso%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/00-presentazione-corso-idrologia/","dg-note-properties":{"aliases":["Presentazione corso idrologia"],"Materia":"Idro","Tipo":"T","Stato":"🪶🟡 Scrivere","Slide":["[[0. Presentazione Corso - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"]}}
 ---
 
 
@@ -35,7 +35,7 @@ Sezione II - Ingegneria dei sistemi idraulici
 
 ## Idrologia
 
-```ad-Definizione
+```ad-definizione
 title: Idrologia
 
 L'**idrologia** è la scienza che studia la circolazione idrica terrestre, ossia quella fase del ciclo dell'acqua che inizia dall'atmosfera con le precipitazioni e termina nel mare.
@@ -205,7 +205,7 @@ Facciamo 2 ipotesi:
 
 Processo **ergodico**. Ergodicità è un'ipotesi non dimostrabile. 
 
-```ad-Definizione
+```ad-definizione
 title: Ergodico
 
 Che si riferisce a un sistema o a un processo i cui valori medi calcolati nel tempo coincido­no statisticamente con i valori medi calcolati su un grande numero di sistemi o processi uguali.

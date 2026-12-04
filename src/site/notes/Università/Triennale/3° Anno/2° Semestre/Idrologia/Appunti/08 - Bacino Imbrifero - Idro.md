@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/08-bacino-imbrifero-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["Bacino Imbrifero","Bacino Idrografico"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[8. Bacino Imbrifero - slide - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/8.%20Bacino%20Imbrifero%20-%20slide%20-%20Idro.pdf)","[8. Bacino Imbrifero - slide-app - Idro.pdf](/img/user/8.%20Bacino%20Imbrifero%20-%20slide-app%20-%20Idro.pdf)","[598_2009_174_5677.pdf](/img/user/598_2009_174_5677.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/08-bacino-imbrifero-idro/","tags":["UNI"],"dg-note-properties":{"aliases":["Bacino Imbrifero","Bacino Idrografico"],"Materia":"Idro","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[8. Bacino Imbrifero - slide - Idro.pdf]]","[[8. Bacino Imbrifero - slide-app - Idro.pdf]]","[[598_2009_174_5677.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/08 - Bacino Imbrifero - Idro\|08 - Bacino Imbrifero - Idro]]
 
-```ad-Definizione
+```ad-definizione
 title: Bacino Imbrifero o Idrografico
 
 Il **Bacino Imbrifero** è l'enetità geografica costituita dalla proiezione su un piano orizzontale della superficie scolante sottesa alla suddetta sezione
@@ -32,7 +32,7 @@ Il bacino idrogeologico è quello sotterraneo. Individuata una sezione di chiusu
 
 O linea di displuvio o displuviale o crinale
 
-```ad-Definizione
+```ad-definizione
 title: Spartiacque
 
 Lo spartiacque è il luogo dei punti da cui hanno origine le linee di massima pendenza che finiscono tutte per raggiungere la [[#sezione di chiusura]].
@@ -121,13 +121,13 @@ La linea disegnata rappresenta **l'altezza MEDIANA**: Altezza alla quale corrisp
 
 #### Densità di drenaggio
 
-```ad-Definizione
+```ad-definizione
 title: Densità di drenaggio
 
 La **densità di drenaggio** è il rapporto tra la lunghezza totale del [[#Rete idrografica|reticolo idrografico]] e la superficie del bacino.
-$
+$$
 D_{w} = \frac{\sum L}{A}
-$
+$$
 
 ```
 
@@ -155,14 +155,14 @@ L'ordinamento gerarchico di Horton funziona come segue:
 
 #### I Legge di Horton - Legge del numero di canali
 
-```ad-Teo
+```ad-teo
 title: I Legge di Horton
 
 Il numero dei corsi d’acqua di un dato ordine diminuisce secondo una legge geometrica man mano che l’ordine aumenta.
 
-$
+$$
 N_{\omega} = R_{b}^{\Omega - \omega}
-$
+$$
 dove:
 - $\omega:$ Ordine di un ramo
 - $N_\omega:$ numero di canali con ordine $\omega$
@@ -180,13 +180,13 @@ $$
 
 #### II Legge di Horton - Legge delle lunghezze dei canali
 
-```ad-Teo
+```ad-teo
 title: II Legge di Horton
 
 La lunghezza media dei corsi d’acqua di un dato ordine aumenta secondo una legge geometrica man mano che l’ordine aumenta.
-$
+$$
 L^{*}_{\omega}= L_{1}R_{L}^{\omega - 1} 
-$
+$$
 dove:
 - $L_{1}$ è la lunghezza media dei canali di ordine 1
 - $R_{L}:$ è il rapporto delle lunghezze
@@ -198,26 +198,26 @@ R_{L} = \frac{L_\omega}{L_{\omega -1}}
 $$
 #### III Legge di Horton - Legge delle pendenze dei corsi d'acqua
 
-```ad-Teo
+```ad-teo
 title: III Legge di Horton
 
 L'area media dei bacini di drenaggio di un dato ordine aumenta secondo una legge geometrica man mano che l'ordine aumenta.
-$
+$$
 A_{\omega} = A_{1}R_{A}^{\omega -1}
-$
+$$
 ```
 
 Area $\nearrow$ con Ordine $\nearrow$
 
 #### IV Legge di Horton
 
-```ad-Teo
+```ad-teo
 title: IV Legge di Horton
 
 La pendenza media dei corsi d’acqua di un dato ordine diminuisce secondo una legge geometrica man mano che l’ordine aumenta.
-$
+$$
 S_{\omega} = S_{1}R_{s}^{\omega -1}
-$
+$$
 
 ```
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/elettrotecnica/","dg-note-properties":{"aliases":["Elettrotecnica"],"Materia":"ET","Tipo":"Corso","Voto":"22","Stato":"🟢","Anno":3,"Semestre":2,"Professore":null,"Parents":["[[Esami]]"],"Children":null,"Laurea":"Triennale"}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/elettrotecnica/","dg-note-properties":{"aliases":["Elettrotecnica"],"Materia":"ET","Tipo":"Corso","Voto":"22","Stato":"🟢","Anno":3,"Semestre":2,"Professore":null,"Parents":["[[Università/Esami]]"],"Children":null,"Laurea":"Triennale"}}
 ---
 
 
@@ -158,7 +158,7 @@ ___
 
 | File                                                                                                                | Stato    | PDF                                                                   | Data           |
 | ------------------------------------------------------------------------------------------------------------------- | -------- | --------------------------------------------------------------------- | -------------- |
-| [Es 5 - Esercizi ET]] | 🟢 Fatto | <ul><li>[[Es 5 - Esercizi ET.pdf\\|Es 5 - Esercizi ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Esercitazioni/Es%205%20-%20Esercizi%20ET.md)</li></ul> | April 23, 2024 |
+| [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Esercitazioni/Es 5 - Esercizi ET\|Es 5 - Esercizi ET]] | 🟢 Fatto | <ul><li>[[Es 5 - Esercizi ET.pdf\\|Es 5 - Esercizi ET.pdf]]</li></ul> | April 23, 2024 |
 
 { .block-language-dataview}
 
@@ -172,12 +172,12 @@ ___
 | File                                                                                                                   | Tipologia | PDF                                                                                                                                                       | Stato     |
 | ---------------------------------------------------------------------------------------------------------------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
 | [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex - 2023-09-09 - ET\|Ex - 2023-09-09 - ET]] | \-        | \-                                                                                                                                                        | 🟢 Fatto  |
-| [Ex 2020-09-09 - ET]]     | Monofase  | <ul><li>[[9-09-2020 - Esame - ET.pdf\\|9-09-2020 - Esame - ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Temi%20d'esame/Ex%202020-09-09%20-%20ET.md)</li><li>[[9-09-2020 - Soluzione - ET.pdf\\|9-09-2020 - Soluzione - ET.pdf]]</li></ul> | 🟢 Fatto  |
+| [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex 2020-09-09 - ET\|Ex 2020-09-09 - ET]]     | Monofase  | <ul><li>[[9-09-2020 - Esame - ET.pdf\\|9-09-2020 - Esame - ET.pdf]]</li><li>[[9-09-2020 - Soluzione - ET.pdf\\|9-09-2020 - Soluzione - ET.pdf]]</li></ul> | 🟢 Fatto  |
+| [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex 2023-01-11 - ET\|Ex 2023-01-11 - ET]]     | Trifase   | <ul><li>[[11-01-2023 - Esame - ET.pdf\\|11-01-2023 - Esame - ET.pdf]]</li></ul>                                                                           | 🟢 Fatto  |
 | [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex 2021-07-14 - ET\|Ex 2021-07-14 - ET]]     | \-        | \-                                                                                                                                                        | 🔴 Fare   |
-| [Ex 2023-01-11 - ET]]     | Trifase   | <ul><li>[[11-01-2023 - Esame - ET.pdf\\|11-01-2023 - Esame - ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Temi%20d'esame/Ex%202023-01-11%20-%20ET.md)</li></ul>                                                                           | 🟢 Fatto  |
-| [Ex 2023-03-15 - ET]]     | Trifase   | <ul><li>[[2023-03-15 - Esame - ET.pdf\\|2023-03-15 - Esame - ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Temi%20d'esame/Ex%202023-03-15%20-%20ET.md)</li></ul>                                                                           | 🟢 Fatto  |
-| [Ex 2023-07-13 - ET]]     | Trifase   | <ul><li>[[2023-07-13 - Esame - ET.pdf\\|2023-07-13 - Esame - ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Temi%20d'esame/Ex%202023-07-13%20-%20ET.md)</li></ul>                                                                           | 🟡 Finire |
-| [Ex 2023-09-08 - ET]]     | Monofase  | <ul><li>[[2023-09-08 - Esame - ET.pdf\\|2023-09-08 - Esame - ET.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Elettrotecnica/Temi%20d'esame/Ex%202023-09-08%20-%20ET.md)</li></ul>                                                                           | 🟢 Fatto  |
+| [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex 2023-03-15 - ET\|Ex 2023-03-15 - ET]]     | Trifase   | <ul><li>[[2023-03-15 - Esame - ET.pdf\\|2023-03-15 - Esame - ET.pdf]]</li></ul>                                                                           | 🟢 Fatto  |
+| [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex 2023-07-13 - ET\|Ex 2023-07-13 - ET]]     | Trifase   | <ul><li>[[2023-07-13 - Esame - ET.pdf\\|2023-07-13 - Esame - ET.pdf]]</li></ul>                                                                           | 🟡 Finire |
+| [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Temi d'esame/Ex 2023-09-08 - ET\|Ex 2023-09-08 - ET]]     | Monofase  | <ul><li>[[2023-09-08 - Esame - ET.pdf\\|2023-09-08 - Esame - ET.pdf]]</li></ul>                                                                           | 🟢 Fatto  |
 
 { .block-language-dataview}
 

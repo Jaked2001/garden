@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/07-energia-necessaria-al-moto-per-veicoli-terrestri-vit/","dg-note-properties":{"aliases":null,"Materia":"VIT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[7. Energia necessaria al moto per veicoli terrestri - VIT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/7.%20Energia%20necessaria%20al%20moto%20per%20veicoli%20terrestri%20-%20VIT.pdf)"],"PDF":["[7. Il moto dei veicoli terrestri - VIT.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/1%C2%B0%20Semestre/Veicoli%20e%20Impianti%20di%20Trasporto/Lezioni/allegati/7.%20Il%20moto%20dei%20veicoli%20terrestri%20-%20VIT.pdf)"],"Backlink":["[[🚲 Veicoli e impianti di trasporto]]"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/1-semestre/veicoli-e-impianti-di-trasporto/lezioni/07-energia-necessaria-al-moto-per-veicoli-terrestri-vit/","dg-note-properties":{"aliases":null,"Materia":"VIT","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[7. Energia necessaria al moto per veicoli terrestri - VIT.pdf]]"],"PDF":["[[7. Il moto dei veicoli terrestri - VIT.pdf]]"],"Backlink":["[[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/🚲 Veicoli e impianti di trasporto]]"]}}
 ---
 
 # [[Università/Triennale/3° Anno/1° Semestre/Veicoli e Impianti di Trasporto/Lezioni/07 - Energia necessaria al moto per veicoli terrestri - VIT\|07 - Energia necessaria al moto per veicoli terrestri - VIT]]
@@ -21,7 +21,7 @@ Altri libri di riferimento:
 
  [[_Giornaliera/2023-10-16\|2023-10-16]] - [[Personale/Contatti/Luca Rizzetto\|Luca Rizzetto]]
 ![[Recording 20231016185602.webm\|Recording 20231016185602.webm]]
-[🖋 Edit in Excalidraw]], and the [[04. Diagramma Elementare del Moto e Prestazioni del Veicolo Isolato 2023-10-22 19.46.55.excalidraw.dark.png\|dark exported image](/img/user/Excalidraw/Caratteristica%20meccanica%20e%20resistenza%20al%20moto%20-%2004.%20Diagramma%20Elementare%20del%20Moto%20e%20Prestazioni%20del%20Veicolo%20Isolato%202023-10-22%2019.46.55.excalidraw.md)%%
+[[Excalidraw/Caratteristica meccanica e resistenza al moto - 04. Diagramma Elementare del Moto e Prestazioni del Veicolo Isolato 2023-10-22 19.46.55.excalidraw\|🖋 Edit in Excalidraw]], and the [[04. Diagramma Elementare del Moto e Prestazioni del Veicolo Isolato 2023-10-22 19.46.55.excalidraw.dark.png\|dark exported image]]%%
 
 ### Metodo $\Delta v$
 
@@ -102,7 +102,7 @@ che non posso calcolare se $v_{i} = 0$.
 
 ## Curve caratteristiche dei motori
 
-```ad-Definizione
+```ad-definizione
 title: Curve caratteristiche dei motori
 
 Le **curve caratteristiche dei motori** sono le curve che rappresentano l'andamento di

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/20-cenni-di-impianti-elettrici-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Cenni di impianti elettrici"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":["[20 - Cenni di impianti elettrici - ET.pdf](/img/user/20%20-%20Cenni%20di%20impianti%20elettrici%20-%20ET.pdf)"],"PDF":null,"Parents":["[[🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/elettrotecnica/appunti/20-cenni-di-impianti-elettrici-et/","tags":["UNI"],"dg-note-properties":{"aliases":["Cenni di impianti elettrici"],"Materia":"ET","Tipo":"T","Stato":"🟢 Fatto","Slide":["[[20 - Cenni di impianti elettrici - ET.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/🔌 Elettrotecnica]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/20 - Cenni di impianti elettrici - ET\|20 - Cenni di impianti elettrici - ET]]
@@ -149,7 +149,7 @@ Durante l'operazione di apertura, tra i due elettrodi si forma un arco elettrico
 
 ###### Tensione nominale di esercizio
 
-```ad-Definizione
+```ad-definizione
 title: Tensione nominale di esercizio ($V_{n}$)
 
 La **tensione nominale di esercizio** è la tensione applicabile tra gli elettrodi **aperti** nelle normali condizioni di funzionamento
@@ -158,7 +158,7 @@ La **tensione nominale di esercizio** è la tensione applicabile tra gli elettro
 
 ###### Tensione nominale di isolamento
 
-```ad-Definizione
+```ad-definizione
 title: Tensione nominale di isolamento ($V_{i}$)
 
 La **tensione nominale di isolamento** è la tensione alla quale è comunque garantito l'isolamento dell'apparecchio
@@ -167,7 +167,7 @@ La **tensione nominale di isolamento** è la tensione alla quale è comunque gar
 
 ###### Corrente nominale
 
-```ad-Definizione
+```ad-definizione
 title: Corrente nominale ($I_{n}$)
 
 La **corrente nominale** è la corrente che l'interruttore può condurre a regime (**chiuso**).
@@ -177,7 +177,7 @@ A seconda che i servizio sia continuo o discontinuo può assumere valori diversi
 
 ###### Potere nominale di interruzione
 
-```ad-Definizione
+```ad-definizione
 title: Potere nominale di interruzione ($I_{in}$)
 
 Il **potere nominale di interruzione** è la corrente massima di corto circuito che l'interruttore può interrompere a una tensione superiore non oltre il $10\%\, V_{n}$.
@@ -186,7 +186,7 @@ Il **potere nominale di interruzione** è la corrente massima di corto circuito 
 
 ###### Potere nominale di chiusura su corto circuito
 
-```ad-Definizione
+```ad-definizione
 title: Potere nominale di chiusura su corto circuito ($I_{cn}$)
 Il **Potere nominale di chiusura su corto circuito** è la corrente di corto circuito sulla quale l'interruttore può essere chiuso ad una tensione superiore non oltre il $10\%\, V_{n}$.
 
@@ -217,7 +217,7 @@ Servono a garantire una **assicurazione visiva** dell'apertura del circuito. Son
 
 #### Fusibili
 
-```ad-Definizione
+```ad-definizione
 title: Fusibile
 
 I **fusibili** sono dispositivi di protezione dalle [[#Sovracorrenti]] **non reversibili**. Una volta che entra in funzione, va sostituito.
@@ -298,7 +298,7 @@ Il **relè magneto-termico** è costituito da un accoppiamento di [[Università/
 
 ```ad-note
 title: Osservazione
-I [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/20 - Cenni di impianti elettrici - ET#Relè elettromagnetico\|#Relè elettromagnetico]], [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/20 - Cenni di impianti elettrici - ET#Relè termico\|#Relè termico]] e [[#Relè magneto-termico]] intervengono per correnti Superiori alla corrente nominale dell'impianto (dalle 4 alle 10 volte superiore).
+I [[#Relè elettromagnetico]], [[#Relè termico]] e [[#Relè magneto-termico]] intervengono per correnti Superiori alla corrente nominale dell'impianto (dalle 4 alle 10 volte superiore).
 
 In un'utenza domestica ad esempio, dove la corrente nominale è di $15\,\rm A$, il relè interviene solo per correnti di almeno $60\,\rm A$.
 
@@ -351,7 +351,7 @@ I possibili effetti della corrente sul corpo umano sono:
 
 ##### Tetanizzazione
 
-```ad-Definizione
+```ad-definizione
 title: Tetanizzazione
 
 La **tetanizzazione** è uno degli [[#Effetti fisiologici della corrente sul corpo umano]] che porta i muscoli a rimanere contratti indipendentemente dalla volontà della persona.
@@ -361,7 +361,7 @@ La **tetanizzazione** è uno degli [[#Effetti fisiologici della corrente sul cor
 
 ##### Blocco respiratorio
 
-```ad-Definizione
+```ad-definizione
 title: Blocco respiratorio
 
 Il **blocco respiratorio** è uno degli [[#Effetti fisiologici della corrente sul corpo umano]] che porta, per correnti sufficientemente elevate ($>50\,\rm mA$) nella zona toracica, a provocare la *paralisi* dei muscoli respiratori. Questa, protratta per oltre 2/3 min, può portare a danni cerebrali irreversibili.
@@ -371,7 +371,7 @@ Il **blocco respiratorio** è uno degli [[#Effetti fisiologici della corrente su
 
 ##### Fibrillazione ventricolare
 
-```ad-Definizione
+```ad-definizione
 title: Fibrillazione ventricolare
 
 La **fibrillazione ventricolare** è uno degli [[#Effetti fisiologici della corrente sul corpo umano]] per cui il cuore perde la sua capacità di contrarsi ritmicamente
@@ -380,7 +380,7 @@ La **fibrillazione ventricolare** è uno degli [[#Effetti fisiologici della corr
 
 ##### Ustione
 
-```ad-Definizione
+```ad-definizione
 title: Ustione
 
 L'**ustione** è uno degli [[#Effetti fisiologici della corrente sul corpo umano]]. Il corpo umano può essere visto come una [[04 - Fenomeni di conduzione e resistori - ET#Resistenza elettrica|resistenza elettrica]] molto elevata. Pertanto, c'è dissipazione di calore per effetto Joule e conseguentemente un aumento della temperatura corporea (la carbonizzazione dei tessuti avviene già per valori $40\div50\,\rm \frac{mA}{mm^{2}}$).
@@ -398,7 +398,7 @@ La **corrente alternata** a **frequenza elevata** ($>100\,\rm Hz$) invece non pr
 
 #### Corrente di rilascio
 
-```ad-Definizione
+```ad-definizione
 title: Corrente di rilascio
 
 La **corrente di rilascio** è la massima intensità di corrente per la quale la vittima è in grado di interrompere autonomamente il contatto elettrico.
@@ -431,7 +431,7 @@ Si può arrivare alla [[Università/Triennale/3° Anno/2° Semestre/Elettrotecni
 
 #### Contatto diretto
 
-```ad-Definizione
+```ad-definizione
 title: Contatto diretto
 
 Per **contatto diretto** si intende quello in cui la persona entra in contatto con un conduttore parte attiva dell'impianto (conduttori normalmente in tensione).
@@ -445,7 +445,7 @@ Dal contatto diretto ci si può difendere evitando di avvicinarsi ai conduttori.
 
 #### Contatto indiretto
 
-```ad-Definizione
+```ad-definizione
 title: Contatto indiretto
 
 Per **contatto indiretto** si intende quello in cui la persona entra in contatto con una parte dell'impianto che **NON** dovrebbe essere in tensione (massa) ma che per qualche motivo lo è essendo venuto meno l'isolamento.
@@ -510,10 +510,10 @@ Il Potenziale è:
 
 #### Tensione di terra
 
-```ad-Definizione
+```ad-definizione
 title: Tensione di terra $(V_{t})$
 
-La **tensione di terra** $V_{t}$ è la tensione che si stabilisce tra il [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/20 - Cenni di impianti elettrici - ET#Dispersore\|#Dispersore]] e punti a infinito. 
+La **tensione di terra** $V_{t}$ è la tensione che si stabilisce tra il [[#Dispersore]] e punti a infinito. 
 
 ```
 
@@ -521,10 +521,10 @@ La **tensione di terra** $V_{t}$ è la tensione che si stabilisce tra il [[Unive
 
 ![Schermata 2024-07-08 alle 17.11.05.png](/img/user/Schermata%202024-07-08%20alle%2017.11.05.png)
 
-```ad-Definizione
+```ad-definizione
 title: Tensione di contatto $(V_{cont})$
 
-La **tensione di contatto** $V_{cont}$ è quella alla quale può essere soggetta una persona per [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/20 - Cenni di impianti elettrici - ET#Contatto indiretto\|#Contatto indiretto]] (Di solito tra una mano che tocca una [[Università/Triennale/3° Anno/2° Semestre/Elettrotecnica/Appunti/20 - Cenni di impianti elettrici - ET#Massa\|#Massa]] e i piedi a contatto col terreno)
+La **tensione di contatto** $V_{cont}$ è quella alla quale può essere soggetta una persona per [[#Contatto indiretto]] (Di solito tra una mano che tocca una [[#Massa]] e i piedi a contatto col terreno)
 
 ```
 
@@ -538,7 +538,7 @@ $$
 
 ![Schermata 2024-07-08 alle 17.11.05.png](/img/user/Schermata%202024-07-08%20alle%2017.11.05.png)
 
-```ad-Definizione
+```ad-definizione
 title: Tensione di passo $(V_{p})$
 
 La **tensione di passo** $V_{p}$ è la tensione applicata ai piedi di una persona convenzionalmente a $1\,\rm m$ l'uno dall'altro.
@@ -558,7 +558,7 @@ $$
 
 ###### Massa
 
-```ad-Definizione
+```ad-definizione
 title: Massa
 
 Si definisce **massa** ogni conduttore, accessibile dalle persone, separato dai conduttori attivi per mezzo di un isolamento principale e che normalmente non è in tensione rispetto al terreno.

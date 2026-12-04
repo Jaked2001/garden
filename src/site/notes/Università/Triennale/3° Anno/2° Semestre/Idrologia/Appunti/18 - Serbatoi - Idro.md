@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/18-serbatoi-idro/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[18 - Serbatoi - Slide-app - Idro.pdf](/img/user/18%20-%20Serbatoi%20-%20Slide-app%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/18-serbatoi-idro/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🪶 Scrivere","Slide":["[[18 - Serbatoi - Slide-app - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null,"Siblings":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/18 - Serbatoi - Idro\|18 - Serbatoi - Idro]]

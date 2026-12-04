@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/03a-misure-radar-idro/","dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟠 Studiare","Slide":["[4. Misure radar - Idro.pdf](/img/user/Universit%C3%A0/Triennale/3%C2%B0%20Anno/2%C2%B0%20Semestre/Idrologia/Appunti/allegati/4.%20Misure%20radar%20-%20Idro.pdf)"],"PDF":null,"Parents":["[[💧 Idrologia]]"],"Children":null}}
+{"dg-publish":true,"permalink":"/universita/triennale/3-anno/2-semestre/idrologia/appunti/03a-misure-radar-idro/","dg-note-properties":{"aliases":null,"Materia":"Idro","Tipo":"T","Stato":"🟠 Studiare","Slide":["[[4. Misure radar - Idro.pdf]]"],"PDF":null,"Parents":["[[Università/Triennale/3° Anno/2° Semestre/Idrologia/💧 Idrologia]]"],"Children":null}}
 ---
 
 # [[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/03a - Misure Radar - Idro\|03a - Misure Radar - Idro]]
@@ -19,7 +19,7 @@ Questo metodo ha sia vantaggi che svantaggi:
 	- Questo permette di ridurre i tempi di gestione di un evento potenzialmente pericoloso 
 - [c] Commettiamo un errore maggiore perché misuriamo una grandezza per via indiretta
 
-```ad-Definizione
+```ad-definizione
 title: Radar
 
 **RADAR** = **RA**dio **D**etection **A**nd **R**anging
@@ -92,13 +92,13 @@ Dobbiamo trovare un modo di trasformare quello che misuriamo effettivamente e la
 
 Applichiamo un filtro.
 
-```ad-Teo
+```ad-teo
 title: Formula Z-R di Marshall & Palmer
 
 La **Formula Z-R di Marshall & Palmer** è una legge di potenza:
-$
+$$
 Z = aR^{b}
-$
+$$
 
 dove:
 - $Z:$ Fattore di reflittività
