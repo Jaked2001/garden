@@ -55,16 +55,17 @@ sort by description
 
 # ✔️ To-Do
 
-| File                                                                                                                                                                           | Tipo  | Stato       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- | ----------- |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Assginments/Assgm 04 - Draw Design Speed Diagram - TI\|Assgm 04 - Draw Design Speed Diagram - TI]]               | Assgm | 🟡 Finire   |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Assginments/Assgm 06 - Cross Section and Sight Distance - TI\|Assgm 06 - Cross Section and Sight Distance - TI]] | Assgm | 🟡 Finire   |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Assginments/Assgm 09 - Cross Section Design - TI\|Assgm 09 - Cross Section Design - TI]]                         | Assgm | 🔴 Fare     |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/00 - Intro - TI\|00 - Intro - TI]]                                                                        | T     | 🪶 Scrivere |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/01 - Fundamentals of Road Infrastructures - TI\|01 - Fundamentals of Road Infrastructures - TI]]          | T     | 🪶 Scrivere |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/05 - Vertical Alignment - TI\|05 - Vertical Alignment - TI]]                                              | T     | 🔴 Fare     |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/07 - Railway tracks - TI\|07 - Railway tracks - TI]]                                                      | T     | 🪶 Scrivere |
-| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/11 - Road Construction - TI\|11 - Road Construction - TI]]                                                | T     | 🪶 Scrivere |
+| File                                                                                                                                                                           | Tipo  | Stato             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----- | ----------------- |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Assginments/Assgm 04 - Draw Design Speed Diagram - TI\|Assgm 04 - Draw Design Speed Diagram - TI]]               | Assgm | 🟡 Finire         |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Assginments/Assgm 06 - Cross Section and Sight Distance - TI\|Assgm 06 - Cross Section and Sight Distance - TI]] | Assgm | 🟡 Finire         |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Assginments/Assgm 09 - Cross Section Design - TI\|Assgm 09 - Cross Section Design - TI]]                         | Assgm | 🔴 Fare           |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/00 - Intro - TI\|00 - Intro - TI]]                                                                        | T     | 🪶 Scrivere       |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/01 - Fundamentals of Road Infrastructures - TI\|01 - Fundamentals of Road Infrastructures - TI]]          | T     | 🪶 Scrivere       |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/05 - Vertical Alignment - TI\|05 - Vertical Alignment - TI]]                                              | T     | 🔴 Fare           |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/07 - Railway tracks - TI\|07 - Railway tracks - TI]]                                                      | T     | 🪶 Scrivere       |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/08 - Mobility In Palestine - TI\|08 - Mobility In Palestine - TI]]                                        | T     | 🟢 Fatto/scrivere |
+| [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/11 - Road Construction - TI\|11 - Road Construction - TI]]                                                | T     | 🪶 Scrivere       |
 
 { .block-language-dataview}
 

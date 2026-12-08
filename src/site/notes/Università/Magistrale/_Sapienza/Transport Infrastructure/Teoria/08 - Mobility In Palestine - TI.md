@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/universita/magistrale/sapienza/transport-infrastructure/teoria/08-mobility-in-palestine-ti/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"TI","Tipo":"T","Stato":"🟠 Studiare","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/_Sapienza/Transport Infrastructure/🛣️ Transport Infrastructures|🛣️ TI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
+{"dg-publish":true,"permalink":"/universita/magistrale/sapienza/transport-infrastructure/teoria/08-mobility-in-palestine-ti/","tags":["UNI"],"dg-note-properties":{"aliases":null,"Materia":"TI","Tipo":"T","Stato":"🟢 Fatto/scrivere","Slide":null,"PDF":null,"Parents":["[[Università/Magistrale/_Sapienza/Transport Infrastructure/🛣️ Transport Infrastructures|🛣️ TI]]"],"Children":null,"Siblings":null,"Cover":null,"tags":["UNI"]}}
 ---
 
 # [[Università/Magistrale/_Sapienza/Transport Infrastructure/Teoria/08 - Mobility In Palestine - TI\|08 - Mobility In Palestine - TI]]
