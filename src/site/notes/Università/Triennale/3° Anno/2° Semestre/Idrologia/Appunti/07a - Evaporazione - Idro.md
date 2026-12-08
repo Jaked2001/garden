@@ -99,7 +99,7 @@ Il metodo energetico tiene conto dell'effetto che ha l'irragiamento. All'aumenta
 
 ## Metodo aerodinamico
 
-![Pasted image 20240724155719.png](/img/user/Pasted%20image%2020240724155719.png)
+![[Pasted image 20240724155719.png\|Pasted image 20240724155719.png]]
 
 Il metodo aerodinamico modella l'[[Università/Triennale/3° Anno/2° Semestre/Idrologia/Appunti/06 - Perdite - Idro#Evapotraspirazione\|evapotraspirazione]] studiando l'effetto che ha lo spostamento d'aria sulla superficie dell'acqua.
 
