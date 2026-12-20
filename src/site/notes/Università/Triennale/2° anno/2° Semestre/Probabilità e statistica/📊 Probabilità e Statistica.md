@@ -70,29 +70,35 @@ fausto.colantoni@uniroma1.it
 - [x] Creare formulario A4 per esame
 
 
-| File                                                                                                                                            | Tipo    | Stato    |
-| ----------------------------------------------------------------------------------------------------------------------------------------------- | ------- | -------- |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 02 - Probabilità\|Esercitazione 02 - Probabilità]]   | Es      | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 03 - Probabilità\|Esercitazione 03 - Probabilità]]   | Es      | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 04 - Probabilità\|Esercitazione 04 - Probabilità]]   | Es      | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 05 - Probabilità\|Esercitazione 05 - Probabilità]]   | Es      | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 06 - Probabilità\|Esercitazione 06 - Probabilità]]   | Es      | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 08 - Probabilità\|Esercitazione 08 - Probabilità]]   | Es      | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2015-03 Esame 1\|2015-03 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2017-07 Esame 1\|2017-07 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-06 Esame 1\|2018-06 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-07 Esame 1\|2018-07 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-09 Esame 2\|2018-09 Esame 2]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-10 Esame 1-2\|2018-10 Esame 1-2]]                             | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2019-06 Esame 1\|2019-06 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2019-07 Esame 1\|2019-07 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2019-10 Esame 1\|2019-10 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2020-06 Esame 1\|2020-06 Esame 1]]                                 | Ex      | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Ricevimento Mirko D'Ovidio\|Ricevimento Mirko D'Ovidio]]                 | Meeting | 🔴 Fare  |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/01. Osservazione e probabilità\|01. Osservazione e probabilità]] | T       | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/02. Misura e Probabilità\|02. Misura e Probabilità]]             | T       | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/03. Variabili Aleatorie\|03. Variabili Aleatorie]]               | T       | 🟢 Fatto |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/04. Inferenza Statistica\|04. Inferenza Statistica]]             | T       | 🟢 Fatto |
+
+
+
+| File                                                                                                                                            | Tipo    | Stato                                          |
+| ----------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ---------------------------------------------- |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 01 - Probabilità\|Esercitazione 01 - Probabilità]]   | Es      | <ul><li>🪶 Scrivere</li><li>🟢 Fatto</li></ul> |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 02 - Probabilità\|Esercitazione 02 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 03 - Probabilità\|Esercitazione 03 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 04 - Probabilità\|Esercitazione 04 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 05 - Probabilità\|Esercitazione 05 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 06 - Probabilità\|Esercitazione 06 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 07 - Probabilità\|Esercitazione 07 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 08 - Probabilità\|Esercitazione 08 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 10 - Probabilità\|Esercitazione 10 - Probabilità]]   | Es      | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2015-03 Esame 1\|2015-03 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2017-07 Esame 1\|2017-07 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-06 Esame 1\|2018-06 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-07 Esame 1\|2018-07 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-09 Esame 2\|2018-09 Esame 2]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2018-10 Esame 1-2\|2018-10 Esame 1-2]]                             | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2019-06 Esame 1\|2019-06 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2019-07 Esame 1\|2019-07 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2019-10 Esame 1\|2019-10 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Esami/2020-06 Esame 1\|2020-06 Esame 1]]                                 | Ex      | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Ricevimento Mirko D'Ovidio\|Ricevimento Mirko D'Ovidio]]                 | Meeting | 🔴 Fare                                        |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/01. Osservazione e probabilità\|01. Osservazione e probabilità]] | T       | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/02. Misura e Probabilità\|02. Misura e Probabilità]]             | T       | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/03. Variabili Aleatorie\|03. Variabili Aleatorie]]               | T       | 🟢 Fatto                                       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Appunti/04. Inferenza Statistica\|04. Inferenza Statistica]]             | T       | 🟢 Fatto                                       |
 
 { .block-language-dataview}
 
@@ -125,14 +131,17 @@ Discussione sulle somme di variabili aleatorie, media campionaria e v.a. degener
 
 
 ## ✍️ Esercitazioni
-| File                                                                                                                                          | Stato   | PDF                                                                                                                                                                                                   |
-| --------------------------------------------------------------------------------------------------------------------------------------------- | ------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 02 - Probabilità\|Esercitazione 02 - Probabilità]] | 🔴 Fare | [Foglio 2 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/Tutor/allegati/Foglio%202%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf) |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 03 - Probabilità\|Esercitazione 03 - Probabilità]] | 🔴 Fare | [Foglio 3 - Esercizi  & Sol- Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/Tutor/allegati/Foglio%203%20-%20Esercizi%20%20&%20Sol-%20Prob%20e%20Stat%20-%20Colantoni.pdf) |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 04 - Probabilità\|Esercitazione 04 - Probabilità]] | 🔴 Fare | [Foglio 4 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%204%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf)       |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 05 - Probabilità\|Esercitazione 05 - Probabilità]] | 🔴 Fare | [Foglio 5 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%205%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf)       |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 06 - Probabilità\|Esercitazione 06 - Probabilità]] | 🔴 Fare | \-                                                                                                                                                                                                    |
-| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 08 - Probabilità\|Esercitazione 08 - Probabilità]] | 🔴 Fare | [Foglio 8 - Esercizi - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%208%20-%20Esercizi%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf)                   |
+| File                                                                                                                                          | Stato                                          | PDF                                                                                                                                                                                                   |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 01 - Probabilità\|Esercitazione 01 - Probabilità]] | <ul><li>🪶 Scrivere</li><li>🟢 Fatto</li></ul> | [Foglio 1 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/Tutor/allegati/Foglio%201%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf) |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 02 - Probabilità\|Esercitazione 02 - Probabilità]] | 🔴 Fare                                        | [Foglio 2 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/Tutor/allegati/Foglio%202%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf) |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 03 - Probabilità\|Esercitazione 03 - Probabilità]] | 🔴 Fare                                        | [Foglio 3 - Esercizi  & Sol- Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/Tutor/allegati/Foglio%203%20-%20Esercizi%20%20&%20Sol-%20Prob%20e%20Stat%20-%20Colantoni.pdf) |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 04 - Probabilità\|Esercitazione 04 - Probabilità]] | 🔴 Fare                                        | [Foglio 4 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%204%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf)       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 05 - Probabilità\|Esercitazione 05 - Probabilità]] | 🔴 Fare                                        | [Foglio 5 - Esercizi & Sol - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%205%20-%20Esercizi%20&%20Sol%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf)       |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 06 - Probabilità\|Esercitazione 06 - Probabilità]] | 🔴 Fare                                        | \-                                                                                                                                                                                                    |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 07 - Probabilità\|Esercitazione 07 - Probabilità]] | 🔴 Fare                                        | \-                                                                                                                                                                                                    |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 08 - Probabilità\|Esercitazione 08 - Probabilità]] | 🔴 Fare                                        | [Foglio 8 - Esercizi - Prob e Stat - Colantoni.pdf](/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%208%20-%20Esercizi%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf)                   |
+| [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 10 - Probabilità\|Esercitazione 10 - Probabilità]] | 🔴 Fare                                        | \-                                                                                                                                                                                                    |
 
 { .block-language-dataview}
 
@@ -144,7 +153,7 @@ Discussione sulle somme di variabili aleatorie, media campionaria e v.a. degener
 ### [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 06 - Probabilità\|Esercitazione 6]]
 ### [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 07 - Probabilità\|Esercitazione 7]]
 ### [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 08 - Probabilità\|Esercitazione 8]]
-### [[Esercitazione 09 - Probabilità\|Esercitazione 9]]
+
 ### [[Università/Triennale/2° anno/2° Semestre/Probabilità e statistica/Tutor/Esercitazione 10 - Probabilità\|Esercitazione 9]]
 
 

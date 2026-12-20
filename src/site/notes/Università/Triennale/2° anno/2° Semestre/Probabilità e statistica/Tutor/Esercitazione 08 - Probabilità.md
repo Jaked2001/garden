@@ -1,0 +1,9 @@
+---
+{"dg-publish":true,"permalink":"/universita/triennale/2-anno/2-semestre/probabilita-e-statistica/tutor/esercitazione-08-probabilita/","dg-note-properties":{"aliases":["Esercitazione 8"],"Tipo":"Es","Stato":"🔴 Fare","Materia":"PS","PDF":"[[Foglio 8 - Esercizi - Prob e Stat - Colantoni.pdf]]"}}
+---
+
+
+# Esercitazione 8 - Probabilità
+
+
+<iframe src="/img/user/Universit%C3%A0/Triennale/2%C2%B0%20anno/2%C2%B0%20Semestre/Probabilit%C3%A0%20e%20statistica/allegati/Foglio%208%20-%20Esercizi%20-%20Prob%20e%20Stat%20-%20Colantoni.pdf" width="100%" height="900px" title="Foglio 8 - Esercizi - Prob e Stat - Colantoni.pdf" style="border:1px solid #ccc;"></iframe>

@@ -13,7 +13,8 @@ QGis è un software per l'analisi geospaziale. È un cosiddetto [[GIS\|GIS]] (Ge
 ```base
 filters:
   and:
-    - file.hasLink("Personale/Contatti/Paolo Soleri.md")
+    - Tipo == "Plugin"
+    - Parents.contains(link("QGIS"))
 views:
   - type: table
     name: View

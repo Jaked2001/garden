@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/personale/media/libri/civita-senza-aggettivi-e-senza-altre-specificazioni/","tags":["daProcessare"],"dg-note-properties":{"Titolo":"Civita - Senza aggettivi e senza altre specificazioni","Tipo":"Libro","Autore":"[[Personale/Contatti/Giovanni Attili]]","Genere":null,"tags":["daProcessare"],"anno":2022}}
+{"dg-publish":true,"permalink":"/personale/media/libri/civita-senza-aggettivi-e-senza-altre-specificazioni/","tags":["daProcessare"],"dg-note-properties":{"Titolo":"Civita - Senza aggettivi e senza altre specificazioni","Tipo":"Libro","Autore":"[[Personale/Contatti/Giovanni Attili]]","Genere":null,"tags":["daProcessare"],"anno":2022,"Cover":"[[Personale/Media/Libri/allegati/9788822904744_0_0_536_0_75.jpg]]","Stato":"✅"}}
 ---
 
 
